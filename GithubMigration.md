@@ -7,7 +7,7 @@ As the usability and performance of SF has constantly decreased the core service
 * Convert eclemmasite with svn2git
 * Adapt eclemma.org site generator for git
 * Move all open Tracker and Trac items to Github
-* Move all wiki pages to Guthub
+* ~~Move all wiki pages to Github~~
 * Find alternative for SF forums (Google Groups?)
 
 ## Prio 2
