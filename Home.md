@@ -1,1 +1,1 @@
-Welcome to the jacoco wiki!
+Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers. For users please see the latest documentation at www.eclemma.org/jacoco.
