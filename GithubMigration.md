@@ -1,5 +1,3 @@
-# Steps for Github Migration
-
 ## Prio 1
 
 As the usability and performance of SF has constantly decreased the core services needs to be moved first:
