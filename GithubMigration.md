@@ -12,7 +12,7 @@
 * Adapt eclemma.org site generator for git
 * Move all open Tracker items to Github
 
-## Web and Downlaod infrastructure
+## Web and Download infrastructure
 
 To complete the migration these services needs to be moved also:
 
