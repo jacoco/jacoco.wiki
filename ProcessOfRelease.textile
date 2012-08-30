@@ -1,0 +1,34 @@
+# modify org.jacoco.doc/docroot/doc/changes.html (replace "Trunk Build" by "Release")
+# modify versions in POMs
+qualifier=date -u +%Y%m%d%H%M
+mvn org.eclipse.tycho:tycho-versions-plugin:set-version -Dtycho.mode=maven -DnewVersion=$releaseVersion.$qualifier
+# modify scm in parent POM (replace "trunk" by "tags/v$releaseVersion")
+# commit (should be exactly 27 modified files, verify by "svn st | wc -l")
+svn ci -m "Prepare release $releaseVersion"
+# create tag
+svn copy https://eclemma.svn.sourceforge.net/svnroot/eclemma/jacoco/trunk https://eclemma.svn.sourceforge.net/svnroot/eclemma/jacoco/tags/v$releaseVersion -m "Release $releaseVersion"
+# modify versions in POMs
+mvn org.eclipse.tycho:tycho-versions-plugin:set-version -Dtycho.mode=maven -DnewVersion=$nextVersion-SNAPSHOT
+# modify scm in parent POM (replace "tags/v$releaseVersion" by "trunk")
+# modify org.jacoco.doc/docroot/doc/changes.html (add "Trunk Build")
+# commit (should be exactly 27 modified files, verify by "svn st | wc -l")
+svn ci -m "Prepare for next development iteration"
+# checkout tag
+svn co https://eclemma.svn.sourceforge.net/svnroot/eclemma/jacoco/tags/v$releaseVersion
+# verify build from tag
+mvn clean install
+# deploy from tag
+mvn deploy -Prelease -Djarsigner.keystore=... -Djarsigner.alias=... -Djarsigner.storepass=... -Djarsigner.tsa=... -Djarsigner.tsacert=...
+# close staging repository ( https://oss.sonatype.org/ )
+# verify staging repository, following artifacts should be available:
+## jacoco-maven-plugin
+## org.jacoco.agent
+## org.jacoco.ant
+## org.jacoco.build
+## org.jacoco.core
+## org.jacoco.report
+# release staging repository
+# upload zip to sourceforge
+scp org.jacoco.doc/target/jacoco-*.zip mandrikov,eclemma@web.sourceforge.net:/home/frs/project/e/ec/eclemma/07_JaCoCo/trunk/
+# update site
+svn co https://eclemma.svn.sourceforge.net/svnroot/eclemma/eclemmasite
