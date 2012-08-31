@@ -17,7 +17,7 @@ git co v$releaseVersion
 mvn clean install
 # push
 git push --tags master
-# deploy from tag
+# deploy from tag (important to use Java 5 or 6, because of SSL handshake problems in Java 7)
 mvn deploy -Prelease -Djarsigner.keystore=... -Djarsigner.alias=... -Djarsigner.storepass=... -Djarsigner.tsa=... -Djarsigner.tsacert=...
 # close staging repository ( https://oss.sonatype.org/ )
 # verify staging repository, following artifacts should be available:
