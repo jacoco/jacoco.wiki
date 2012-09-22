@@ -8,3 +8,7 @@
 
 * [Code Coverage](http://en.wikipedia.org/wiki/Code_coverage)
 * [Linear Code Sequence and Jump](http://en.wikipedia.org/wiki/Linear_Code_Sequence_and_Jump)
+
+## Blog Entries
+
+* [JSR 292 Goodness: Fast code coverage tool in less than 10k](http://weblogs.java.net/blog/forax/archive/2011/02/12/jsr-292-goodness-fast-code-coverage-tool-less-10k)
