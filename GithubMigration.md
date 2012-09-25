@@ -7,8 +7,8 @@
 
 ## EclEmma Migration
 
-* Move SF forums to Google Groups
-* Convert EclEmma source tree with svn2git
+* ~~Move SF forums to Google Groups~~
+* ~~Convert EclEmma source tree with svn2git~~
 * Convert eclemmasite with svn2git
 * Adapt eclemma.org site generator for git
 * Move all open Tracker items to Github
