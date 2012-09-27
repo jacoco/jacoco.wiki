@@ -9,8 +9,8 @@
 
 * ~~Move SF forums to Google Groups~~
 * ~~Convert EclEmma source tree with svn2git~~
-* Convert eclemmasite with svn2git
-* Adapt eclemma.org site generator for git
+* ~~Convert eclemmasite with svn2git~~
+* ~~Adapt eclemma.org site generator for git~~
 * Move all open Tracker items to Github
 
 ## Web and Download infrastructure
