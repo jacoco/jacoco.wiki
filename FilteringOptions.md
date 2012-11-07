@@ -35,6 +35,14 @@ Filters might parse source code to find lines with with special tags like
 
 In such a case all blocks overlapping with the tagged line could be ignored.
 
+## Filters based on excludes configuration
+
+Agent "excludes" property should manage the '#' separator to exclude some members.
+
+    com.sample.MyEnum#valueOf(String)
+    com.sample.MyEnum#valueOf(*)
+    com.sample.MyEnum#values()
+
 ## Exception exit from synchronized block
 
     public final void reset() {
