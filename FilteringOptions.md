@@ -8,7 +8,8 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * Synthetic accessor methods
 * Synthetic bridge methods
 * try/catch blocks for class literals  like `Example.class`
-* Control flow for synchronized statements
+* Implicit code for synchronized statements
+* Duplicate code of finally statements
 * Generated enum methods `values()` and `valueOf()`
 * Private no arg constructors (probably with no code) in abstract class (see {{{org.jacoco.core.JaCoCo@728}}})
 * Anonymous class created for Enum switch (seems to be javac only). See `org.jacoco.report.html.resources.Resources#getElementStyle@1006`
