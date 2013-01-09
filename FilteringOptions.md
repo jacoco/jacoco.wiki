@@ -2,7 +2,7 @@ The JaCoCo Analyzer should allow to hook-in filters, that filters synthetic comp
 
 ## Filters for Synthetic Compiler Constructs
 
-For technical reasons the Java compiler sometimes creates additional byte code, that seems to have no relation to the source code. Highlighting such code in coverage reports is confusing should be filtered out.
+For technical reasons the Java compiler sometimes creates additional byte code, that seems to have no relation to the source code. Highlighting such code in coverage reports is confusing and therefore should be filtered out.
 
 * Synthetic Classes
 * Synthetic accessor methods
