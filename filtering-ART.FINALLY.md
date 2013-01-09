@@ -26,15 +26,17 @@ The two identical should be merged blocks into a single one. Also probe informat
 
     label_1:
       <associated code block>
-      GOTO label_3
+      GOTO label_4
     label_2:
+      ...
+    label_3:
       ASTORE n
       <finally code>
       ALOAD n
       ATHROW
-    label_3:
+    label_4:
       <finally code>
 
 
     Exception Table:
-      [pc: label_1, label_2] -> label_2 when : any
+      [pc: label_1, label_2] -> label_3 when : any
