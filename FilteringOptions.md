@@ -11,7 +11,6 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * Implicit code for synchronized statements
 * [ART.FINALLY](filtering-ART.FINALLY) - finally block emitted twice
 * Generated enum methods `values()` and `valueOf()`
-* Private no arg constructors (probably with no code) in abstract class (see {{{org.jacoco.core.JaCoCo@728}}})
 * Anonymous class created for Enum switch (seems to be javac only). See `org.jacoco.report.html.resources.Resources#getElementStyle@1006`
 * static initializer/constructor created for enum classes - can be merged with real code if there is an existing static initializer or constructor
 * JAVA7 - Try with resource (implied call to close and exception trapping)
