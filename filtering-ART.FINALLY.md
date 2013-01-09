@@ -23,3 +23,18 @@ The two identical should be merged blocks into a single one. Also probe informat
 	}
 
 ## Bytecode Pattern
+
+    label_1:
+      <associated code block>
+      GOTO label_3
+    label_2:
+      ASTORE n
+      <finally code>
+      ALOAD n
+      ATHROW
+    label_3:
+      <finally code>
+
+
+    Exception Table:
+      [pc: label_1, label_2] -> label_2 when : any
