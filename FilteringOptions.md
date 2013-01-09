@@ -4,13 +4,12 @@ The JaCoCo Analyzer should allow to hook-in filters, that filters synthetic comp
 
 For technical reasons the Java compiler sometimes creates additional byte code, that seems to have no relation to the source code. Highlighting such code in coverage reports is confusing and therefore should be filtered out.
 
-* Synthetic Classes
-* Synthetic accessor methods
-* Synthetic bridge methods
-* [ART.CLASS](filtering-ART.CLASS) - try/catch blocks for class literals
-* [ART.SYNC](filtering-ART.SYNC) - release lock code
-* [ART.FINALLY](filtering-ART.FINALLY) - finally block emitted twice
-* [ART.ENUM](filtering-ART.ENUM) - static methods generated for enum types
+* [JAVAC.SYNTHCLASS](filtering-JAVAC.SYNTHCLASS) - synthetic classes
+* [JAVAC.SYNTHMETH](filtering-JAVAC.SYNTHMETH) - synthetic methods
+* [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals
+* [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements
+* [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted twice
+* [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods generated for enum types
 * Anonymous class created for Enum switch (seems to be javac only). See `org.jacoco.report.html.resources.Resources#getElementStyle@1006`
 * static initializer/constructor created for enum classes - can be merged with real code if there is an existing static initializer or constructor
 * JAVA7 - Try with resource (implied call to close and exception trapping)
