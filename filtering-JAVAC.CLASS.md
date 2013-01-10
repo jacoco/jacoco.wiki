@@ -14,6 +14,8 @@ All caching and exception handling code should be filtered.
 
 ## Bytecode Pattern
 
+For class files ranging from version 45 (Java 1.1) to 48 (Java 1.4):
+
       GETSTATIC <Owner>.class$<n>
       DUP
       IFNONNULL label_4
