@@ -4,7 +4,7 @@ Synthetic class have no direct relationship to the classes defined in source cod
 
 ## Filtering
 
-Synthetic classes are completely removed
+Synthetic classes are completely removed.
 
 ## Source Example
 
