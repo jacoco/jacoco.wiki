@@ -6,8 +6,35 @@ Since Java 5 class types can be directly loaded from `CONSTANT_Class_info` entri
 
 ## Filtering
 
+All caching and exception handling code should be filtered.
+
 ## Source Example
 
     java.lang.Integer.class
 
 ## Bytecode Pattern
+
+      GETSTATIC <Owner>.class$<n>
+      DUP
+      IFNONNULL label_4
+      POP
+    label_1:
+      LDC <String "<classname>">
+      INVOKESTATIC java/lang/Class.forName(Ljava/lang/String;)
+    label_2:
+      DUP
+      PUTSTATIC <Owner>.class$<n>
+      GOTO label_4
+    label_3:
+      NEW java/lang/NoClassDefFoundError
+      DUP_X1
+      SWAP
+      INVOKEVIRTUAL java/lang/Throwable.getMessage()
+      INVOKESPECIAL java/lang/NoClassDefFoundError.<init>(Ljava/lang/String;)
+      ATHROW
+    label_4:
+      ...
+
+
+    Exception Table:
+        [label_1, label_2] -> label_3 when : java/lang/ClassNotFoundException
