@@ -1,7 +1,31 @@
 ## Description
 
+A Java `synchronized` block gets compiled into two bytecode instructions:
+`MONITORENTER` at the beginning and `MONITOREXIT` at the end of the block.
+
+To ensure that the the monitor is released in any case an exception handler is
+installed which points to another `MONITOREXIT` instruction. This exception
+handler block typically causes partial line coverage which doesn't make sense
+from the source code point of view. 
+
 ## Filtering
 
-## Source Example
+The exception handler block with the `MONITOREXIT` instruction should be
+excluded from analysis.
 
-## Bytecode Pattern
+# Source Example
+
+    synchronized (lock) {
+        ...
+    }
+
+# Bytecode Pattern
+
+      ...
+    label_1:
+      ALOAD aload n
+      MONITOREXIT
+      ATHROW
+
+    Exception Table:
+      [pc: label_x, pc: label_y] -> label_1 when : any
