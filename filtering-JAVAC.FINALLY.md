@@ -1,15 +1,20 @@
 ## Description
 
-A `finally` block is executed in two situations:
+A `finally` block is executed in the following situations:
 
 1. The associated code block executes without exception
-2. An exceptions occurs in the associated code block
+2. An exception occurs which has a `catch` block declared
+2. An exceptions occurs in the associated code block which has no `catch` block declared
 
-For this the Java compiler emits the code in the `finally` block twice, which results in unexpected coverage results. E.g. a simple `if` statement within a `finally` block is reported as 4 branches.
+For this the Java compiler emits the code for the `finally` block multiple times:
+
+    2 + (number of catch blocks)
+
+This results in unexpected coverage results. E.g. a simple `if` statement within a `finally` block is reported as 4 branches.
 
 ## Filtering
 
-The two identical should be merged blocks into a single one. Also probe information should be merged. For example if there are two branches A and B where A is covered in the normal case and B is covered in the exceptional case this should be reported as full branch coverage. 
+The identical blocks in exception handles should be merged blocks into a single one. Also probe information should be merged. For example if there are two branches A and B where A is covered in the normal case and B is covered in an exceptional case this should be reported as full branch coverage. 
 
 ## Source Example
 
