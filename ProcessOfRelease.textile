@@ -27,6 +27,7 @@ org.jacoco.build/mvn deploy -Prelease -Djarsigner.keystore=... -Djarsigner.alias
 ## org.jacoco.build
 ## org.jacoco.core
 ## org.jacoco.report
+## jacoco
 # release staging repository
 # upload zip to sourceforge
 scp org.jacoco.doc/target/jacoco-*.zip mandrikov,eclemma@web.sourceforge.net:/home/frs/project/e/ec/eclemma/07_JaCoCo/trunk/
