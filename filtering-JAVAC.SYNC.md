@@ -21,10 +21,25 @@ excluded from analysis.
 
 # Bytecode Pattern
 
+ECJ
+
       ...
     label_1:
-      ALOAD aload n
+      ALOAD n
       MONITOREXIT
+      ATHROW
+
+    Exception Table:
+      [pc: label_x, pc: label_y] -> label_1 when : any
+
+JDK
+
+      ...
+    label_1:
+      ASTORE m
+      ALOAD n
+      MONITOREXIT
+      ALOAD M
       ATHROW
 
     Exception Table:
