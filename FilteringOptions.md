@@ -15,6 +15,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * JAVA7 - Try with resource (implied call to close and exception trapping)
 * JAVA7 - Switch on String (too many branches due to decision tree based on hashcode() and equals())
 * JAVA7 - Multi Catch?
+* [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
