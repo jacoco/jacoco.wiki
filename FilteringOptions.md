@@ -16,7 +16,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * JAVA7 - Switch on String (too many branches due to decision tree based on hashcode() and equals())
 * JAVA7 - Multi Catch?
 * [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
-* SCALAC.CASE - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
+* [SCALAC.CASE](filtering-SCALAC.CASE) - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
