@@ -33,3 +33,4 @@ public scala.Option Foo$.unapply(Foo)
 ```
 
 These can be recognized by the fact that they are emitted on a single line, which is the same as the one of the constructors.
+The auto-generated methods that have the same line number as a constructor can be removed using the SCALAC.MIXIN filter. The other auto-generated methods will be either "curried()" or "tupled()" (neither of which is emitted with a source line number) or will follow the pattern "(\w|$)+$default$\d+". Currently the filter in use in the jacoco-scala-maven-plugin (https://github.com/timezra/jacoco-scala-maven-plugin) can be used as a reference.
