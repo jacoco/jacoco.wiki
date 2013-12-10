@@ -2,7 +2,7 @@
 # modify versions in POMs
 qualifier=date -u +%Y%m%d%H%M
 mvn org.eclipse.tycho:tycho-versions-plugin:set-version -Dtycho.mode=maven -DnewVersion=$releaseVersion.$qualifier
-# commit (should be exactly 29 modified files, verify by "git st -s | wc -l" or "git show --stat")
+# commit (should be exactly 31 modified files, verify by "git st -s | wc -l" or "git show --stat")
 git ci -a -m "Prepare release $releaseVersion"
 # create tag
 git tag -m "Release $releaseVersion" v$releaseVersion
