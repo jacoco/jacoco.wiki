@@ -9,7 +9,7 @@ git tag -m "Release $releaseVersion" v$releaseVersion
 # modify versions in POMs
 mvn org.eclipse.tycho:tycho-versions-plugin:set-version -Dtycho.mode=maven -DnewVersion=$nextVersion-SNAPSHOT
 # modify org.jacoco.doc/docroot/doc/changes.html (add "Trunk Build")
-# commit (should be exactly 29 modified files, verify by "git st -s | wc -l" or "git show --stat")
+# commit (should be exactly 31 modified files, verify by "git st -s | wc -l" or "git show --stat")
 git ci -a -m "Prepare for next development iteration"
 # checkout tag
 git co v$releaseVersion
