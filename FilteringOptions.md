@@ -43,14 +43,6 @@ Agent "excludes" property should manage the '#' separator to exclude some member
     com.sample.MyEnum#valueOf(*)
     com.sample.MyEnum#values()
 
-## Exception exit from synchronized block
-
-    public final void reset() {
-      synchronized (store) {
-        ... do something
-      } // <-- This line shows up as partially covered if the previous line doesn't throw an exception
-    }
-
 # Examples
 
 The following example creates an anonymous class Foo$1 when compiled with JDK 5.0, but does not with ECJ or JDK 6.0. Adding in the constructor also stops creation of the class.
