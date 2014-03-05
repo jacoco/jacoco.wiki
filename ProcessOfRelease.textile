@@ -33,3 +33,4 @@ org.jacoco.build/mvn deploy -Prelease -Djarsigner.keystore=... -Djarsigner.alias
 scp org.jacoco.doc/target/jacoco-*.zip mandrikov,eclemma@web.sourceforge.net:/home/frs/project/e/ec/eclemma/07_JaCoCo/trunk/
 # update site
 svn co https://eclemma.svn.sourceforge.net/svnroot/eclemma/eclemmasite
+# upload zip to corresponding GitHub release and update description with change information
