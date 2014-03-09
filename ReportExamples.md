@@ -12,3 +12,4 @@ Example Reports of Other Code Coverage Tools:
 * [Visual Studio Team System](http://msdn.microsoft.com/en-us/teamsystem/aa718857.aspx)
 * [CTC++](http://www.verifysoft.com/CTCHTML/)
 * [Devel::Cover](http://pjcj.sytes.net/cpancover/)
+* [Saga](timurstrekalov.github.io/saga/downloads/total-report.html)
