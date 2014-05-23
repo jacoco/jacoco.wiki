@@ -12,6 +12,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods generated for enum types
 * Anonymous class created for Enum switch (seems to be javac only). See `org.jacoco.report.html.resources.Resources#getElementStyle@1006`
 * static initializer/constructor created for enum classes - can be merged with real code if there is an existing static initializer or constructor
+* `default` branch in `switch` on an enum type if the other `case`s cover all the possibile enum values
 * JAVA7 - Try with resource (implied call to close and exception trapping)
 * JAVA7 - Switch on String (too many branches due to decision tree based on hashcode() and equals())
 * JAVA7 - Multi Catch?
