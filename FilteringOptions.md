@@ -63,3 +63,7 @@ public class Test {
 ## Pitfalls
 
 The access flags reported by `ClassReader` does not include pseudo access flags that are stored in code attributes. It seems as if the correct access flags are only reported during the visit methods of `ClassVisitor`. To make things more interesting, you only get the right flags for inner classes after visit inner has been called (which happens after visit and visit source).
+
+## Filters based on a SCM changeset
+
+Filtering code coverage only for New and Modified lines on a specific branch can help to determine the coverage of a new feature before merging it on the "main/master/trunk" branch.
