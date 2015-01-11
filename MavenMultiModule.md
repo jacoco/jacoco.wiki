@@ -23,6 +23,10 @@ Aspects:
 * separate vs. combined reports for different test test levels (unit, it)
 * indirect coverage (e.g. test for A causes code coverage on B when A depends on B). 
 
+## Implementation
+
+* [Maven Doc: Guide to Working with Multiple Modules](http://maven.apache.org/guides/mini/guide-multiple-modules.html)
+
 ## Other Maven Goals Supporting Multi-Module Reports
 
 TODO
