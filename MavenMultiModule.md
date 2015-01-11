@@ -1,0 +1,14 @@
+# Maven Multi-Module Builds
+
+Support for Maven multi-module build is a long outstanding feature request for JaCoCo. This page tries to collect all information about this feature.
+
+## Related Feature Requests
+
+* [Issue #18 Multi-report merging](https://github.com/jacoco/jacoco/issues/18)
+* [Issue #69 Multiply repot file merging with multimodule project reports aggregation](https://github.com/jacoco/jacoco/issues/69)
+* [Pull Request #97 Add aggregate-report that reports cross module code coverage for the maven plugin](https://github.com/jacoco/jacoco/pull/97)
+* [Pull Request #217 Allows the report mojo to reference binary/source files in other modules](https://github.com/jacoco/jacoco/pull/217)
+
+## Use Cases
+
+## Other Maven Goals Supporting Multi-Module Reports 
