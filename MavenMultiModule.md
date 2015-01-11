@@ -11,4 +11,18 @@ Support for Maven multi-module build is a long outstanding feature request for J
 
 ## Use Cases
 
-## Other Maven Goals Supporting Multi-Module Reports 
+TODO
+
+* units tests in separate module (e.g. Eclipse/tycho)
+* structured report for multiple modules
+* integration tests covering multiple modules
+
+Aspects:
+
+* parent POM vs. aggregator POM
+* separate vs. combined reports for different test test levels (unit, it)
+* indirect coverage (e.g. test for A causes code coverage on B when A depends on B). 
+
+## Other Maven Goals Supporting Multi-Module Reports
+
+TODO
