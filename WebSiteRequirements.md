@@ -24,7 +24,7 @@ existing publishing system.
  
 # Functionality of Existing Generator
 
- * Fetch Content vom SVN Repository
+ * Fetch Content vom Git Repository
  * Extract formatted content (body) from HTML documents
  * Pull meta data from HTML documents (last modified, revision, source path)
  * Generate page layout from template
