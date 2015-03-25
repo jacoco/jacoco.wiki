@@ -21,7 +21,7 @@ Aspects:
 
 * parent POM vs. aggregator POM
 * separate vs. combined reports for different test test levels (unit, it)
-* indirect coverage (e.g. test for A causes code coverage on B when A depends on B). 
+* transitive coverage (e.g. test for A causes code coverage on B when A depends on B): this might be desireable or not
 
 ## Implementation
 
