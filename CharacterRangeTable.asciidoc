@@ -137,7 +137,7 @@ if branch 2 was taken, then condition 3:09-3:15 (a == 1) evaluates to false.
 
 Ranges with flag CRT_BLOCK (0x0002) could be used to filter synthetic compiler constructs.
 
-==== Finally blocks
+==== Duplicated finally blocks
 
 .Source
 ----
