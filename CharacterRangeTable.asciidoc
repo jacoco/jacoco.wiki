@@ -1,0 +1,1 @@
+CharacterRangeTable is a non-standard attribute (not defined in The Java Virtual Machine Specification).
