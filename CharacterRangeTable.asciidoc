@@ -12,6 +12,7 @@ Support of this attribute is unlikely to disappear soon:
 
 == Format
 
+See com/sun/tools/classfile/CharacterRangeTable_attribute.java
 ----
 CharacterRangeTable_attribute {
   u2 start_pc;
