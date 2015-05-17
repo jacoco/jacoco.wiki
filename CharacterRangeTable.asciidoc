@@ -24,5 +24,7 @@ CharacterRangeTable_attribute {
 ----
 
 Each character_range encodes line and column as following:
+----
 line = character_range >> 10
 column = character_range & 0x3ff
+---
