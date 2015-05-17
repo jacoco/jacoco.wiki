@@ -62,6 +62,8 @@ Ranges with flags CRT_BRANCH_TRUE (0x0080) and CRT_BRANCH_FALSE (0x0100) are of 
   0, 12,    3:05,    4:13, statement
   0, 13,    2:30,    5:03, block
 ----
+if branch 2 was taken, then condition 3:09-3:15 ("a == 1") evaluates to false.
+if branch 7 was taken, then condition 3:09-3:25 ("a == 1 && b == 1") evaluates to false.
 
 .Source:
 ----
