@@ -1,1 +1,5 @@
-CharacterRangeTable is a non-standard attribute (not defined in The Java Virtual Machine Specification).
+The CharacterRangeTable is a non-standard (not defined in The Java Virtual Machine Specification) optional variable-length attribute in the attributes table of a Code attribute.
+
+== Compilers
+
+Can be produced by javac from OracleJDK 1.5 - 1.9 and IBM JDK 1.5 - 1.8 with help of non-standard option "-Xjcov".
