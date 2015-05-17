@@ -9,3 +9,15 @@ Support of this attribute is unlikely to disappear soon:
 * OpenJDK JCov can use it for some scenarios
 * javap starting from OpenJDK 7 decodes content of this attribute
 * it receives fixes in recent versions of OpenJDK - https://bugs.openjdk.java.net/browse/JDK-8059453[JDK-8059453]
+
+== Format
+
+----
+CharacterRangeTable_attribute {
+  u2 start_pc;
+  u2 end_pc;
+  u4 character_range_start;
+  u4 character_range_end;
+  u2 flags;
+}
+----
