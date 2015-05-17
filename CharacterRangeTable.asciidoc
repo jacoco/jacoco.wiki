@@ -29,6 +29,8 @@ line = character_range >> 10
 column = character_range & 0x3ff
 ----
 
+Seems that flags CRT_ASSIGNMENT (0x0004), CRT_INVOKE (0x0020) and CRT_CREATE (0x0040) are never produced.
+
 == How can be used
 
 === Condition coverage
