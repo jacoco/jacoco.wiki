@@ -33,6 +33,7 @@ column = character_range & 0x3ff
 
 Ranges with flags CRT_BRANCH_TRUE (0x0080) and CRT_BRANCH_FALSE (0x0100) are of particular interest, because could be used to map bytecode branches back to conditions in source code.
 
+Source:
 ----
   void example(int a, int b) {
     if (a == 1 && b == 1)
@@ -40,8 +41,8 @@ Ranges with flags CRT_BRANCH_TRUE (0x0080) and CRT_BRANCH_FALSE (0x0100) are of 
   }
 ----
 
+Code:
 ----
-    Code:
          0: iload_1       
          1: iconst_1      
          2: if_icmpne     13
@@ -50,13 +51,16 @@ Ranges with flags CRT_BRANCH_TRUE (0x0080) and CRT_BRANCH_FALSE (0x0100) are of 
          7: if_icmpne     13
         10: invokestatic  #2
         13: return
-      CharacterRangeTable:
-             0,  1,    c09,    c0f,    8        //  0,  1,    3:09,    3:15, flow-controller
-             2,  4,    c09,    c0f,  100        //  2,  4,    3:09,    3:15, branch-false
-             5,  6,    c13,    c19,   10        //  5,  6,    3:19,    3:25, flow-target
-             0,  6,    c09,    c19,    8        //  0,  6,    3:09,    3:25, flow-controller
-             7,  9,    c09,    c19,  100        //  7,  9,    3:09,    3:25, branch-false
-            10, 12,   1007,   100d,   11        // 10, 12,    4:07,    4:13, statement, flow-target
-             0, 12,    c05,   100d,    1        //  0, 12,    3:05,    4:13, statement
-             0, 13,    81e,   1403,    2        //  0, 13,    2:30,    5:03, block
+----
+
+CharacterRangeTable:
+----
+  0,  1,    3:09,    3:15, flow-controller
+  2,  4,    3:09,    3:15, branch-false
+  5,  6,    3:19,    3:25, flow-target
+  0,  6,    3:09,    3:25, flow-controller
+  7,  9,    3:09,    3:25, branch-false
+ 10, 12,    4:07,    4:13, statement, flow-target
+  0, 12,    3:05,    4:13, statement
+  0, 13,    2:30,    5:03, block
 ----
