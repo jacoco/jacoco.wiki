@@ -2,4 +2,9 @@ The CharacterRangeTable is a non-standard (not defined in The Java Virtual Machi
 
 == Compilers
 
-Can be produced by javac from OracleJDK 1.5 - 1.9 and IBM JDK 1.5 - 1.8 with help of non-standard option "-Xjcov".
+Can be produced by javac from OracleJDK 1.5 - 1.9 and IBM JDK 1.5 - 1.8 with help of non-standard undocumented option "-Xjcov".
+
+Support of this attribute is unlikely to disappear soon:
+* OpenJDK JCov uses it
+* javap starting from OpenJDK 7 decodes content of this attribute
+* it receives fixes in recent versions of OpenJDK - https://bugs.openjdk.java.net/browse/JDK-8059453[JDK-8059453]
