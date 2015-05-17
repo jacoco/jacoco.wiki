@@ -132,3 +132,43 @@ if branch 7 was taken, then condition 3:09-3:25 (a == 1 || b == 1) evaluates to 
   0, 13,    2:30,    4:03, block
 ----
 if branch 2 was taken, then condition 3:09-3:15 (a == 1) evaluates to false.
+
+=== Filtering
+
+Ranges with flag CRT_BLOCK (0x0002) could be used to filter synthetic compiler constructs.
+
+==== Finally blocks
+
+.Source
+----
+  void example() {
+    try {
+      nop();
+    } finally {
+      nop();
+    }
+  }
+----
+.Code
+----
+         0: invokestatic  #2
+         3: invokestatic  #2
+         6: goto          15
+         9: astore_1      
+        10: invokestatic  #2
+        13: aload_1       
+        14: athrow        
+        15: return
+----
+.CharacterRangeTable
+----
+  0,  2,    4:07,    4:13, statement
+  0,  2,    3:09,    5:05, block
+  3,  5,    6:07,    6:13, statement
+  3,  5,    5:15,    7:05, block
+ 10, 12,    6:07,    6:13, statement
+ 10, 12,    5:15,    7:05, block
+  0, 14,    3:05,    7:05, statement
+  0, 15,    2:18,    8:03, block
+----
+same source code corresponds to instructions 3-5 and 10-12.
