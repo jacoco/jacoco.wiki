@@ -33,6 +33,7 @@ column = character_range & 0x3ff
 
 Ranges with flags CRT_BRANCH_TRUE (0x0080) and CRT_BRANCH_FALSE (0x0100) are of particular interest, because could be used to map bytecode branches back to conditions in source code.
 
+For example
 .Source:
 ----
   void example(int a, int b) {
