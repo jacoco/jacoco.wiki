@@ -11,6 +11,7 @@ Features
 * Implicit exceptions
 * Instrumentation without addition of field
 * Which branch was missed? (CharacterRangeTable, annotated javap, separated counters, disassembling)
+* Incremental update of stackmap frames
 * Comparison reports
 * Maven Multi-Module Builds
 * Enhanced html report
