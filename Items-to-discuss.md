@@ -4,6 +4,7 @@
 * benchmarks
 * migration of site to GitHub Pages
 * refactoring of build
+* change of version numbering scheme
 * deep comparison with other tools
 
 Features
