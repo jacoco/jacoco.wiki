@@ -9,7 +9,7 @@
 Features
 * Implicit exceptions
 * Instrumentation without addition of field
-* Which branch was missed?
+* Which branch was missed? (CharacterRangeTable, annotated javap, separated counters, disassembling)
 * Comparison reports
 * Maven Multi-Module Builds
 * Filtering
