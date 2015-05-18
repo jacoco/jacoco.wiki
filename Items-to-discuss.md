@@ -12,6 +12,7 @@ Features
 * Which branch was missed? (CharacterRangeTable, annotated javap, separated counters, disassembling)
 * Comparison reports
 * Maven Multi-Module Builds
+* Enhanced html report
 * Filtering
 * Native methods coverage, loop coverage, field coverage, abstract API coverage
 * Per-test coverage ("usefulness of test"), declared scope ("what test covers and what it should"), distance, test base reduction
