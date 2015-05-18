@@ -1,6 +1,6 @@
 * users mailing list
 * beta testing
-* enhanced automated tests (compilers, languages, environments)
+* enhanced automated tests (compilers, languages, environments, other tools such as PowerMock)
 * benchmarks
 * migration of site to GitHub Pages
 * refactoring of build
