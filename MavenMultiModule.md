@@ -16,7 +16,6 @@ TODO
 * units tests in separate module (e.g. Eclipse/tycho)
 * structured report for multiple modules
 * integration tests covering multiple modules
-* enable or disable "cross coverage" 
 
 Aspects:
 
