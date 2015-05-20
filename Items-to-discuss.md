@@ -1,11 +1,16 @@
+Development Process
 * users mailing list
-* beta testing
-* enhanced automated tests (compilers, languages, environments, other tools such as PowerMock)
-* benchmarks
+* feature prioritization
+* more focused work especially on large features
+* collaboration (discussing solutions, reviews)
+
+Development Infrastructure
+* change of version numbering scheme
 * migration of site to GitHub Pages
 * refactoring of build
-* change of version numbering scheme
-* deep comparison with other tools
+* enhanced automated tests (compilers, languages, environments, other tools such as PowerMock)
+* beta testing
+* benchmarks
 
 Features
 * Implicit exceptions
@@ -19,3 +24,6 @@ Features
 * Native methods coverage, loop coverage, field coverage, abstract API coverage
 * Per-test coverage ("usefulness of test"), declared scope ("what test covers and what it should"), distance, test base reduction
 * Attaching agent to a running JVM
+
+Other Tasks
+* deep comparison with other tools
