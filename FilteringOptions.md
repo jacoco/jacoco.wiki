@@ -9,12 +9,11 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals
 * [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements
 * [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted twice
-* [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods generated for enum types
-* JAVAC.ASSERT - Branches created by the Java assert statement
-* static initializer/constructor created for enum classes - can be merged with real code if there is an existing static initializer or constructor
+* [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for enum types
+* [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created by the Java assert statement
+* [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources from try/with statements
+* [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches due to implementation with hashcode and equals comparison
 * `default` branch in `switch` on an enum type if the other `case`s cover all the possibile enum values
-* JAVA7 - Try with resource (implied call to close and exception trapping)
-* JAVA7 - Switch on String (too many branches due to decision tree based on hashcode() and equals())
 * JAVA7 - Multi Catch?
 * Branches created by the not Operator ! on boolean values
 * [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
