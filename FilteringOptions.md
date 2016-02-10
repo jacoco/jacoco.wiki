@@ -14,12 +14,12 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources from try/with statements
 * [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches due to implementation with hashcode and equals comparison
 * `default` branch in `switch` on an enum type if the other `case`s cover all the possibile enum values
-* JAVA7 - Multi Catch?
 * Branches created by the not Operator ! on boolean values
 * [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
 * [SCALAC.CASE](filtering-SCALAC.CASE) - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
 * [GROOVYC.METHODS](filtering-GROOVYC.METHODS) - methods from GroovyObject
 * [GROOVYC.ANNOTATIONS](filtering-GROOVYC.ANNOTATIONS) - methods from AST transformations
+* LOMBOK.DATA - generated getters, setters, equals, hashcode, toString
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
