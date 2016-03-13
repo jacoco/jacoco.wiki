@@ -3,7 +3,7 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 ### Reference
 
 * [Bibliography](Bibliography)
-* [ReportExamples](ReportExamples)
+* [Report Examples](ReportExamples)
 
 ### Developer Documentation
 
@@ -14,4 +14,4 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 ### New Feature (experimental, not released)
 
 * [Filtering Options](FilteringOptions)
-* [MavenMultiModule](MavenMultiModule)
+* [Maven Multi-Module](MavenMultiModule)
