@@ -1,1 +1,15 @@
-Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers. For users please see the latest documentation at www.eclemma.org/jacoco.
+Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to analyze and design new features. For users please see the latest **[documentation](http://www.eclemma.org/jacoco)**.
+
+### Reference
+
+* [Bibliography](Bibliography)
+* [ReportExamples](ReportExamples)
+
+### Developer Documentation
+
+* [Execution Data File Versions](ExecFileVersions)
+* [CharacterRangeTable](CharacterRangeTable)
+
+### New Feature (experimental, not released)
+
+* [Filtering Options](FilteringOptions)
