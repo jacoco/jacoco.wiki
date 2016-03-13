@@ -9,6 +9,14 @@ Support for Maven multi-module build is a long outstanding feature request for J
 * [Pull Request #97 Add aggregate-report that reports cross module code coverage for the maven plugin](https://github.com/jacoco/jacoco/pull/97)
 * [Pull Request #217 Allows the report mojo to reference binary/source files in other modules](https://github.com/jacoco/jacoco/pull/217)
 
+## Current Situation
+
+The current JaCoCo Maven goals work on single modules only: Tests are executed within the module and contribute coverage only to code within the same module. Coverage reports are created for each module separately. There is no built-in support for cross-module coverage or combined reports for multiple modules.
+
+## Work-Arounds 
+
+* TODO  
+
 ## Use Cases
 
 TODO
