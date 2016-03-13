@@ -34,6 +34,7 @@ Aspects:
 ## Implementation
 
 * [Maven Doc: Guide to Working with Multiple Modules](http://maven.apache.org/guides/mini/guide-multiple-modules.html)
+* [StackOverflow: How do I run a Maven Plugin on all modules?](http://stackoverflow.com/questions/5984423/how-do-i-run-a-maven-plugin-on-all-modules)
 
 ## Other Maven Goals Supporting Multi-Module Reports
 
