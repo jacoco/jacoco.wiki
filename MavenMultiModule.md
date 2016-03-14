@@ -15,7 +15,8 @@ The current JaCoCo Maven goals work on single modules only: Tests are executed w
 
 ## Work-Arounds 
 
-* TODO  
+* The JaCoCo Ant `report` task allows to specify arbitrary exec file, class file and source file locations. This task can be embedded with the `maven-antrun-plugin`.
+* Use external tools for report generation like [SonarQube](http://www.sonarqube.org/).
 
 ## Use Cases
 
