@@ -30,13 +30,21 @@ There is a couple of use cases where code coverage needs to be determined across
 More Aspects:
 
 * Separate vs. combined reports for different test test levels (unit, it)
-* Transitive coverage (e.g. test for A causes code coverage on B when A depends on B): this might be desireable or not
+* Transitive coverage (e.g. test for A causes code coverage on B when A depends on B): this might be desirable or not
 
 ## Implementation
 
 ### Strategy: Aggregator
 
+Using a aggregator module seems to be the natural solution as this directly reflects the project hierarchy. Unfortunately this approach comes with a number of drawbacks:
+
+* Aggregator goals are executed **before** its submodules. But to create a combined coverage report the submodules needs to be built and tested first.
+* Aggregator goals cannot be bound to a lifecycle phase, therefore must always be specified manually on the command line.
+* There is very limited documentation for aggregators, some sources suggest that aggregators are deprecated and should not be used.
+
 ### Strategy: Module with Dependencies
+
+This approach requires a separate module to create the coverage report. The report is created for all modules a dependency is declared on. From those projects exec files as well as class and source files are collected. 
 
 ### Web Links
 
