@@ -20,19 +20,25 @@ The current JaCoCo Maven goals work on single modules only: Tests are executed w
 
 ## Use Cases
 
-TODO
+There is a couple of use cases where code coverage needs to be determined across multiple modules:
 
-* units tests in separate module (e.g. Eclipse/tycho)
-* structured report for multiple modules
-* integration tests covering multiple modules
+* Creation of structured, browseable report for multiple modules.
+* A report which shows the overall coverage figures (also check goals for overall coverage)
+* Tests are located in a module separate from the code under test (e.g. Eclipse/Tycho). In this case the execution data is created within another module than the code under test.
+* Integration tests might contribute code coverage to multiple modules.
 
-Aspects:
+More Aspects:
 
-* parent POM vs. aggregator POM
-* separate vs. combined reports for different test test levels (unit, it)
-* transitive coverage (e.g. test for A causes code coverage on B when A depends on B): this might be desireable or not
+* Separate vs. combined reports for different test test levels (unit, it)
+* Transitive coverage (e.g. test for A causes code coverage on B when A depends on B): this might be desireable or not
 
 ## Implementation
+
+### Strategy: Aggregator
+
+### Strategy: Module with Dependencies
+
+### Web Links
 
 * [Maven Doc: Guide to Working with Multiple Modules](http://maven.apache.org/guides/mini/guide-multiple-modules.html)
 * [Maven Doc: Mojo API Spec](https://maven.apache.org/developers/mojo-api-specification.html)
