@@ -33,18 +33,28 @@ More Aspects:
 * Transitive coverage (e.g. test for A causes code coverage on B when A depends on B): this might be desirable or not
 
 ## Implementation
+Maven seems to have no concept to define when build artifacts of a module should be processed in a multi-module project. Every maven project passes all lifecycle phases before the next project is built. In multi-module projects this can be a problem if you want to aggregate build artifacts of subprojects after they are created. 
+
 
 ### Strategy: Aggregator
 
-Using a aggregator module seems to be the natural solution as this directly reflects the project hierarchy. Unfortunately this approach comes with a number of drawbacks:
+An aggregator is a Maven project that contains other Maven projects as modules. Using an aggregator module seems to be the natural solution as this directly reflects the project hierarchy. Unfortunately this strategy comes with a number of drawbacks:
 
-* Aggregator goals are executed **before** its submodules. But to create a combined coverage report the submodules needs to be built and tested first.
-* Aggregator goals cannot be bound to a lifecycle phase, therefore must always be specified manually on the command line.
+* Aggregator goals are executed **before** its submodules, i.e., the build cannot create a combined coverage report in an aggregator as they have to be built and tested first. 
+* Aggregator goals cannot be bound to a lifecycle phase, as they are executed before its submodules. They can be specified manually on the command line to create a combined coverage report.
 * There is very limited documentation for aggregators, some sources suggest that aggregators are deprecated and should not be used.
 
-### Strategy: Module with Dependencies
 
-This approach requires a separate module to create the coverage report. The report is created for all modules a dependency is declared on. From those projects exec files as well as class and source files are collected. 
+In a multi-module Maven project a separate module is defined that does not contribute actual content but creates a combined coverage report. It defines a dependency to all modules that should be included in the combined report. This strategy seems to work best with the current Maven architecture. It also has a number of drawbacks:
+
+* This approach requires a separate module to create the coverage report. The mere purpose of that module is to create a combined coverage report. It would have access to the exec files as well as class and source files from the projects it depends on.
+* The separate module cannot have any submodules from which it should consume exec or class files.
+
+### Strategy: Incremental Reporting
+The coverage report is defined in an aggregator project. All its submodules contribute to the combined coverage report while they are built. The report is augmented with coverage information from all submodules “on-the-fly”. This would show correct coverage data even for partial builds, i.e., builds that failed at some point e.g. in a submodule. An incremental strategy for reporting is not easy to implement and would have a number of drawbacks:
+
+* Most importantly, incremental reporting with the current report generation is not thread-safe. An extra mechanism to update existing HTML reports (with structural navigation) would be needed.
+* An on-the-fly report generation is also expensive. It would have to manipulate existing files, and most likely increase build times.
 
 ### Web Links
 
