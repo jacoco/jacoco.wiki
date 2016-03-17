@@ -20,7 +20,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [GROOVYC.METHODS](filtering-GROOVYC.METHODS) - methods from GroovyObject
 * [GROOVYC.ANNOTATIONS](filtering-GROOVYC.ANNOTATIONS) - methods from AST transformations
 * [LOMBOK.DATA](filtering-LOMBOK.DATA) - generated getters, setters, equals, hashcode, toString
-* [KOTLIN.PROPERTIES](filtering-LOMBOK.DATA) - generated getters and setters
+* [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
