@@ -44,6 +44,7 @@ An aggregator is a Maven project that contains other Maven projects as modules. 
 * Aggregator goals cannot be bound to a lifecycle phase, as they are executed before its submodules. They can be specified manually on the command line to create a combined coverage report.
 * There is very limited documentation for aggregators, some sources suggest that aggregators are deprecated and should not be used.
 
+### Strategy: Module with Dependencies
 
 In a multi-module Maven project a separate module is defined that does not contribute actual content but creates a combined coverage report. It defines a dependency to all modules that should be included in the combined report. This strategy seems to work best with the current Maven architecture. It also has a number of drawbacks:
 
@@ -51,6 +52,7 @@ In a multi-module Maven project a separate module is defined that does not contr
 * The separate module cannot have any submodules from which it should consume exec or class files.
 
 ### Strategy: Incremental Reporting
+
 The coverage report is defined in an aggregator project. All its submodules contribute to the combined coverage report while they are built. The report is augmented with coverage information from all submodules “on-the-fly”. This would show correct coverage data even for partial builds, i.e., builds that failed at some point e.g. in a submodule. An incremental strategy for reporting is not easy to implement and would have a number of drawbacks:
 
 * Most importantly, incremental reporting with the current report generation is not thread-safe. An extra mechanism to update existing HTML reports (with structural navigation) would be needed.
