@@ -61,6 +61,9 @@ The problems with aggregator projects can be solved with an extra "reporting" mo
 * [StackOverflow: How do I run a Maven Plugin on all modules?](http://stackoverflow.com/questions/5984423/how-do-i-run-a-maven-plugin-on-all-modules)
 
 
-## Other Maven Goals Supporting Multi-Module Reports
+## Implementation of Multi-Module Reports
 
-TODO
+TODO:
+* how to declare a reporting module
+* how to find build artifacts (exec, class, source files) from dependencies
+* how to generate a combined coverage report
