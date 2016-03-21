@@ -27,6 +27,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * Private, empty default constructors - assuming no calls to it
 * Plain getters and setters
 * Blocks that throw `AssertionErrors` - Entire block should be ignored if a condition (`if !assertion throw new AssertionError`)
+* For `switch` statements which cover all values of a enum the default branch cannot be covered
 
 ## Filters Based on Manual Tagging
 
