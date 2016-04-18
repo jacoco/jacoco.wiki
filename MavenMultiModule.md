@@ -58,6 +58,7 @@ The problems with aggregator projects can be solved with an extra "reporting" mo
 
 * [Maven Doc: Guide to Working with Multiple Modules](http://maven.apache.org/guides/mini/guide-multiple-modules.html)
 * [Maven Doc: Mojo API Spec](https://maven.apache.org/developers/mojo-api-specification.html)
+* [Maven Doc: A final note on Inheritance v. Aggregation](https://maven.apache.org/pom.html#Inheritance_v)
 * [StackOverflow: How do I run a Maven Plugin on all modules?](http://stackoverflow.com/questions/5984423/how-do-i-run-a-maven-plugin-on-all-modules)
 * [Post: 
 Maven aggregate reports for multi-module projects
