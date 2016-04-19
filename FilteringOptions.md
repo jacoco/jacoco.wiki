@@ -1,3 +1,5 @@
+> **This page discusses a not yet available feature!**
+
 The JaCoCo Analyzer should allow to hook-in filters, that filters synthetic compiler constructs or code, that should not be considered for code coverage. This page is a collection of filters that might be useful.
 
 ## Filters for Synthetic Compiler Constructs
