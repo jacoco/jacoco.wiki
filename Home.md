@@ -9,10 +9,10 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 ### Developer Documentation
 
 * [Execution Data File Versions](ExecFileVersions)
-* [CharacterRangeTable](CharacterRangeTable)
 * [Process of Release](ProcessOfRelease)
 
 ### New Feature (experimental, not released)
 
 * [Filtering Options](FilteringOptions)
 * [Maven Multi-Module](MavenMultiModule)
+* [CharacterRangeTable](CharacterRangeTable)
