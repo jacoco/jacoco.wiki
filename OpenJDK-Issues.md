@@ -7,3 +7,6 @@ This is a list of OpenJDK issues which has been discovered while testing JaCoCo 
 | 2016-04-11 | [JDK-8154017](https://bugs.openjdk.java.net/browse/JDK-8154017) | Shutdown hooks are racing against shutdown sequence, if System.exit()-calling thread is interrupted
 | 2015-09-01 | [JDK-8134862](https://bugs.openjdk.java.net/browse/JDK-8134862) | JVM crash at PhaseIdealLoop::idom_no_update
 | 2015-07-10 | [JDK-8131041](https://bugs.openjdk.java.net/browse/JDK-8131041) | Garbage in output of DecimalFormat
+| 2015-05-15 | [JDK-8080555](https://bugs.openjdk.java.net/browse/JDK-8080555) | Different bytecode between JDK8u45 and JDK8u60-ea-b12
+| 2015-05-15 | [JDK-8073658](https://bugs.openjdk.java.net/browse/JDK-8073658) | Invalid annotations in bridge methods
+| 2015-01-22 | [JDK-8071444](https://bugs.openjdk.java.net/browse/JDK-8071444) | Annotation of argument of enum constructor causes failure of compilation
