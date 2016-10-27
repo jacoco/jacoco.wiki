@@ -11,9 +11,9 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 * [Execution Data File Versions](ExecFileVersions)
 * [OpenJDK Issues](OpenJDKIssues)
 * [Process of Release](ProcessOfRelease)
+* [Maven Multi-Module](MavenMultiModule)
 
 ### New Feature (experimental, not released)
 
 * [Filtering Options](FilteringOptions)
-* [Maven Multi-Module](MavenMultiModule)
 * [CharacterRangeTable](CharacterRangeTable)
