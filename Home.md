@@ -1,4 +1,4 @@
-Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to analyze and design new features. For users please see the latest **[documentation](http://www.eclemma.org/jacoco)**.
+Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to analyze and design new features. For users please see the latest **[documentation](http://www.jacoco.org/jacoco)**.
 
 ### Reference
 
