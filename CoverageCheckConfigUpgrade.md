@@ -5,8 +5,8 @@ With JaCoCo 0.6.3 the configuration for the Maven coverage check has been redesi
 
 The new syntax is documented here including examples:
 
-  * http://www.eclemma.org/jacoco/trunk/doc/check-mojo.html#rules
-  * http://www.eclemma.org/jacoco/trunk/doc/ant.html#report
+  * http://www.jacoco.org/jacoco/trunk/doc/check-mojo.html#rules
+  * http://www.jacoco.org/jacoco/trunk/doc/ant.html#report
 
 ## Migration
 
