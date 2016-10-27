@@ -6,7 +6,7 @@ Do you run a modular build with several separate test suites? In this case set t
 
 ## Group your Reports
 
-Reports may not only be grouped by Java packages. With `group` tags within the `report` Ant task arbitrary hierarchies can be defined above the package level. This allows to reflect your product structure (modules, bundles, features etc.) and results in comparable summaries for the individual groups. The [report](http://www.jacoco.org/jacoco/trunk/coverage/index.html JaCoCo) itself is structures in this way to get separate values for each bundle.
+Reports may not only be grouped by Java packages. With `group` tags within the `report` Ant task arbitrary hierarchies can be defined above the package level. This allows to reflect your product structure (modules, bundles, features etc.) and results in comparable summaries for the individual groups. The [report for JaCoCo](http://www.jacoco.org/jacoco/trunk/coverage/index.html) itself is structures in this way to get separate values for each bundle.
 
 ## Read Class/Source Files from Archives
 
