@@ -4,6 +4,7 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 
 * [Bibliography](Bibliography)
 * [Report Examples](ReportExamples)
+* [Usage Tips and Tricks](UsageTipsAndTricks)
 * [OtherTools](OtherTools)
 
 ### Developer Documentation
