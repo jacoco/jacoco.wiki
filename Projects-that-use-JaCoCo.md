@@ -8,3 +8,4 @@ This page contains a non-inclusive list of projects that use JaCoCo.
 - [RxJava](https://github.com/ReactiveX/RxJava)
 - [Spring Framework](http://projects.spring.io/spring-framework)
 - [Rhino](https://www.mozilla.org/rhino)
+- [Infinitest](http://infinitest.github.io)
