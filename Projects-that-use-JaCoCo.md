@@ -1,0 +1,9 @@
+This page contains a non-inclusive list of projects that use JaCoCo.
+
+- [Mockito](http://mockito.org)
+- [EasyMock](http://easymock.org)
+- [Checkstyle](http://checkstyle.sourceforge.net)
+- [SonarQube](http://www.sonarqube.org)
+- [JOSM](https://josm.openstreetmap.de)
+- [RxJava](https://github.com/ReactiveX/RxJava)
+- [Spring Framework](http://projects.spring.io/spring-framework)
