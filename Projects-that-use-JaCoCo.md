@@ -7,3 +7,4 @@ This page contains a non-inclusive list of projects that use JaCoCo.
 - [JOSM](https://josm.openstreetmap.de)
 - [RxJava](https://github.com/ReactiveX/RxJava)
 - [Spring Framework](http://projects.spring.io/spring-framework)
+- [Rhino](https://www.mozilla.org/rhino)
