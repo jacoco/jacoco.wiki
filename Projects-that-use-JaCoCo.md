@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [ByteBuddy](http://bytebuddy.net/)
 - [Eclipse Collections](https://www.eclipse.org/collections/)
 - [Mockito](http://mockito.org)
 - [EasyMock](http://easymock.org)
