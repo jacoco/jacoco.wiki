@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [Eclipse Jetty](https://www.eclipse.org/jetty/)
 - [TestNG](http://testng.org/)
 - [ByteBuddy](http://bytebuddy.net/)
 - [Eclipse Collections](https://www.eclipse.org/collections/)
