@@ -6,7 +6,7 @@ Example Reports of Other Code Coverage Tools:
 * [CodeCover](http://codecover.org/documentation/tutorials/SimpleJavaAppReport.html)
 * [djUnit](http://works.dgic.co.jp/djunit/coverageview.html)
 * [Clover](http://downloads.atlassian.com/software/clover/samples/backport-util-concurrent/)
-* [rcov](http://eigenclass.org/static/rcov-sample-report/)
+* [rcov](http://www.eigenclass.org/static/rcov_sample_report_full_crossref/)
 * [LTP GCOV](http://gcov.php.net/PHP_HEAD/lcov_html/)
 * [NCover](http://ncover.sourceforge.net/sample-output/NCover-report.html)
 * [Visual Studio Team System](http://msdn.microsoft.com/en-us/teamsystem/aa718857.aspx)
