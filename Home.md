@@ -14,6 +14,7 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 * [OpenJDK Issues](OpenJDKIssues)
 * [Process of Release](ProcessOfRelease)
 * [Maven Multi-Module](MavenMultiModule)
+* [Implicit Exceptions of JVM Opcodes](ImplicitExceptions)
 
 ### New Feature (experimental, not released)
 
