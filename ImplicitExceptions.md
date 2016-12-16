@@ -29,3 +29,17 @@ The following opcodes might throw Excpetions according to the [JVM Spec](https:/
 | `invokestatic`    | _any_                                                                           |
 | `invokevirtual`   | _any_                                                                           |
 | `irem`            | `ArithmeticException`                                                           |
+| `ireturn`         | `IllegalMonitorStateException`                                                  |
+| `laload`          | `NullPointerException`, `ArrayIndexOutOfBoundsException`                        |
+| `lastore`         | `NullPointerException`, `ArrayIndexOutOfBoundsException`                        |
+| `ldiv`            | `ArithmeticException`                                                           |
+| `lrem`            | `ArithmeticException`                                                           |
+| `lreturn`         | `IllegalMonitorStateException`                                                  |
+| `monitorenter`    | `NullPointerException`                                                          |
+| `monitorexit`     | `NullPointerException`, `IllegalMonitorStateException`                          |
+| `multianewarray`  | `NegativeArraySizeException`                                                    |
+| `newarray`        | `NegativeArraySizeException`                                                    |
+| `putfield`        | `NullPointerException`                                                          |
+| `return`          | `IllegalMonitorStateException`                                                  |
+| `saload`          | `NullPointerException`, `ArrayIndexOutOfBoundsException`                        |
+| `sastore`         | `NullPointerException`, `ArrayIndexOutOfBoundsException`                        |
