@@ -4,4 +4,40 @@
 
 ## Source Example
 
+```
+class AssertExample {
+  void example(boolean x) {
+    assert x;
+  }
+}
+```
+
 ## Bytecode Pattern
+
+```
+final static synthetic Z $assertionsDisabled
+
+static <clinit>()V
+  LDC LAssertExample;.class
+  INVOKEVIRTUAL java/lang/Class.desiredAssertionStatus ()Z
+  IFNE L1
+  ICONST_1
+  GOTO L2
+ L1
+  ICONST_0
+ L2
+  PUTSTATIC AssertExample.$assertionsDisabled : Z
+  RETURN
+
+example(Z)V
+  GETSTATIC AssertExample.$assertionsDisabled : Z
+  IFNE L1
+  ILOAD_1
+  IFNE L1
+  NEW class java/lang/AssertionError
+  DUP
+  INVOKESPECIAL java/lang/AssertionError.<init> ()V
+  ATHROW
+ L1:
+  ...
+```
