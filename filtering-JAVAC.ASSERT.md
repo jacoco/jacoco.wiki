@@ -1,5 +1,7 @@
 ## Description
 
+In presence of assertions in class compiler generates synthetic field `$assertionsDisabled`, static initializer for it and additional condition about value of this field for assertion.
+
 ## Filtering
 
 ## Source Example
@@ -18,6 +20,8 @@ class AssertExample {
 final static synthetic Z $assertionsDisabled
 
 static <clinit>()V
+ L0
+  LINENUMBER 1 L0
   LDC LAssertExample;.class
   INVOKEVIRTUAL java/lang/Class.desiredAssertionStatus ()Z
   IFNE L1
