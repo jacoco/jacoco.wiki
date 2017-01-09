@@ -1,3 +1,5 @@
+> **This page discusses a not yet available feature!**
+
 ## Description
 
 Scala allows case classes that generate boilerplate code such as `toString`, `equals` and `hashCode`.
