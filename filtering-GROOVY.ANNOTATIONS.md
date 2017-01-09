@@ -1,3 +1,5 @@
+> **This page discusses a not yet available feature!**
+
 ## Description
 
 Groovy has a feature named AST Transformations (see http://groovy.codehaus.org/Compile-time+Metaprogramming+-+AST+Transformations) that allow developers to instruct the compiler to generate new byte code according to certain conventions. Sometimes these new additions can be skipped from coverage as they represent bridge methods or some other plumbing code.
