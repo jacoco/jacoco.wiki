@@ -1,3 +1,5 @@
+> **This page discusses a not yet available feature!**
+
 ## Description
 
 In presence of assertions in class compiler generates synthetic field `$assertionsDisabled`, static initializer for it and additional condition about value of this field for assertion.
