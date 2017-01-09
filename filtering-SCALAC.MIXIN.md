@@ -1,3 +1,5 @@
+> **This page discusses a not yet available feature!**
+
 ## Description
 
 Scala allows so called _mixin-class composition_. For technical reasons the methods from the mixin-class are copied into the target class.
