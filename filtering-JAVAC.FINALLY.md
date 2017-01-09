@@ -1,3 +1,5 @@
+> **This page discusses a not yet available feature!**
+
 ## Description
 
 A `finally` block is executed in the following situations:
