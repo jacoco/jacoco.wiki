@@ -1,3 +1,5 @@
+> **This page discusses a not yet available feature!**
+
 ## Description
 
 Groovy classes inherit methods from the base `groovy.lang.GroovyObject` interface (see https://github.com/groovy/groovy-core/blob/master/src/main/groovy/lang/GroovyObject.java for reference) that help the Groovy runtime decide how dynamic method dispatch or dynamic property resolution should work. However in many times these methods are never executed or they do not constitute a suitable coverage data point.
