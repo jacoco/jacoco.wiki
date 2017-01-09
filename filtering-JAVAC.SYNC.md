@@ -1,3 +1,5 @@
+> **This page discusses a not yet available feature!**
+
 ## Description
 
 A Java `synchronized` block gets compiled into two bytecode instructions:
