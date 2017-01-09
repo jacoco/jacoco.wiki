@@ -1,3 +1,5 @@
+> **This page discusses a not yet available feature!**
+
 ## Description
 
 Starting from Java 7 possible to use `String` object in the expression of `switch` statement. In such case compiler generates additional switch that uses `hashCode` and additional conditions that use `equals`.
