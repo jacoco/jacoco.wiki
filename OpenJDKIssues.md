@@ -2,6 +2,7 @@ This is a list of OpenJDK issues which has been discovered while testing JaCoCo 
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
+| 2017-01-23 | 9047198 | Some assertions can't be disabled using "-disableassertions"
 | 2016-11-14 | [JDK-8169629](https://bugs.openjdk.java.net/browse/JDK-8169629) | Annotations with lambda expressions cause "java.lang.annotation.AnnotationFormatError: Malformed method on an annotation type"
 | 2016-08-13 | [JDK-8164302](https://bugs.openjdk.java.net/browse/JDK-8164302) | No initialization for super interface with default method
 | 2016-08-12 | [JDK-8163969](https://bugs.openjdk.java.net/browse/JDK-8163969) | Cyclic interface initialization causes JVM crash
