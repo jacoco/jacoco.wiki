@@ -42,6 +42,15 @@ Filters might parse source code to find lines with with special tags like
 
 In such a case all blocks overlapping with the tagged line could be ignored.
 
+### Annotation-Based Filtering
+
+Filtering out methods and classes based on attributes much like [.NET does it](https://msdn.microsoft.com/en-us/library/dd537628.aspx#Anchor_3).
+
+    @ExcludeFromCodeCoverage
+    public void someMethodThatShouldNotHaveCoverage() {
+      ...
+    }
+
 ## Filters based on excludes configuration
 
 Agent "excludes" property should manage the '#' separator to exclude some members.
