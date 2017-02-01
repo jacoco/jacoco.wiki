@@ -1,5 +1,10 @@
 This is a list of OpenJDK issues which has been discovered while testing JaCoCo on different JDK releases. Most of the issues have been tagged with [jacoco-found](https://bugs.openjdk.java.net/secure/IssueNavigator.jspa?reset=true&jqlQuery=labels+%3D+jacoco-found).
 
+The JaCoCo project is part of the
+[OpenJDK Quality Outreach](https://wiki.openjdk.java.net/display/quality/Quality+Outreach) program
+and we [actively test](https://travis-ci.org/jacoco/jacoco) every published OpenJDK build.
+
+
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
 | 2017-01-23 | [JDK-8173253](https://bugs.openjdk.java.net/browse/JDK-8173253) | Some assertions can't be disabled using "-disableassertions"
