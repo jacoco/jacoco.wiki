@@ -1,0 +1,50 @@
+1. modify `org.jacoco.doc/docroot/doc/changes.html` (replace "Trunk Build" by "Release")
+
+2. modify versions in POMs
+
+3. commit (should be exactly 20 modified files, verify by `"git st -s | wc -l` or `git show --stat`)
+
+        git ci -a -m "Prepare release $releaseVersion"
+
+4. create tag
+
+        git tag -m "Release $releaseVersion" v$releaseVersion
+
+5. modify versions in POMs
+6. modify `org.jacoco.doc/docroot/doc/changes.html` (add "Trunk Build")
+7. commit (should be exactly 20 modified files, verify by `git st -s | wc -l` or `git show --stat`)
+
+        git ci -a -m "Prepare for next development iteration"
+
+8. checkout tag
+
+        git checkout v$releaseVersion
+
+9. verify build from tag
+
+        mvn clean install
+
+10. push
+
+        git push --tags master
+
+11. deploy from tag
+
+        mvn deploy -Prelease -Djdk.version=1.5
+
+12. close staging repository ( https://oss.sonatype.org/ )
+
+13. verify staging repository, following artifacts should be available:
+   - jacoco-maven-plugin
+   - org.jacoco.agent
+   - org.jacoco.ant
+   - org.jacoco.build
+   - org.jacoco.core
+   - org.jacoco.report
+   - jacoco
+
+14. release staging repository
+
+15. update site
+
+16. upload zip to corresponding GitHub release and update description with change information
