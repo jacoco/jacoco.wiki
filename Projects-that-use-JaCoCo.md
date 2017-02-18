@@ -14,3 +14,4 @@ This page contains a non-inclusive list of projects that use JaCoCo.
 - [Rhino](https://www.mozilla.org/rhino)
 - [Infinitest](http://infinitest.github.io)
 - [Jenkins](https://jenkins.io/)
+- [Infinispan](http://infinispan.org/)
