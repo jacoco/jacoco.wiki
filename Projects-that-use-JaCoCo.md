@@ -6,7 +6,6 @@ This page contains a non-inclusive list of projects that use JaCoCo.
 - [Eclipse Collections](https://www.eclipse.org/collections/)
 - [Mockito](http://mockito.org)
 - [EasyMock](http://easymock.org)
-- [Checkstyle](http://checkstyle.sourceforge.net)
 - [SonarQube](http://www.sonarqube.org)
 - [JOSM](https://josm.openstreetmap.de)
 - [RxJava](https://github.com/ReactiveX/RxJava)
