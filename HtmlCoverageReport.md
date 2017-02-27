@@ -1,4 +1,4 @@
-
+> Notebook for a new documentation chapter describing all features of JaCoCo HTML reports.
 
 # Features
 
