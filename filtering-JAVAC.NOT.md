@@ -24,6 +24,8 @@ javac 1.8.0_121
   ...
 ```
 
+Note that the same bytecode will be generated for `!x ? 1 : 0`
+
 ecj 4.6.1
 ```
   ...
