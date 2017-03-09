@@ -11,14 +11,17 @@ Starting from Java 7 possible to use `String` object in the expression of `switc
 ```
 switch (x) {
   case "AaAa":
+    // case 1
     break;
   case "BBBB":
+    // case 2
     break;
 }
 ```
 
 ## Bytecode Pattern
 
+javac 1.8.0_121
 ```
  ...
  INVOKEVIRTUAL java/lang/String.hashCode ()I
@@ -43,11 +46,39 @@ L3
 L2
  ILOAD 3
  LOOKUPSWITCH
-   0: L4
-   1: L5
-   default: L5
+   0: C1
+   1: C2
+   default: L4
+C1:
+ // case 1
+ goto L4
+C2:
+ // case 2
 L4
- GOTO L5
-L5
+ ...
+```
+
+ecj 4.6.1
+```
+ INVOKEVIRTUAL java/lang/String.hashCode ()I
+ LOOKUPSWITCH
+   2031744: L1
+   default: L2
+L1:
+ ALOAD 2
+ LDC "AaAa"
+ INVOKEVIRTUAL java/lang/String.equals (Ljava/lang/Object;)Z
+ IFNE C1
+ ALOAD 2
+ LDC "BBBB"
+ INVOKEVIRTUAL java/lang/String.equals (Ljava/lang/Object;)Z
+ IFNE C2
+ GOTO L2 
+C1:
+ // case 1
+ GOTO L2
+C2:
+ // case 2
+L2:
  ...
 ```
