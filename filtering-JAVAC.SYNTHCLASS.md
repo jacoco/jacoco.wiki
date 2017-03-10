@@ -10,11 +10,24 @@ Synthetic classes are completely removed.
 
 ## Source Example
 
-    switch (orientation) {
-        case NORTH: ... ;
-        case EAST: ... ;
-        case SOUTH: ... ;
-        case WEST: ... ;
+This results in instructions partial coverage of switch statement, because static initializer in generated class refers to it:
+
+    class Fun {
+        enum E {
+            A, B
+        }
+
+        void fun(E e) {
+            switch (e) {
+                case A: ... ;
+                case B: ... ;
+            }
+        }
+
+        public static void main(String[] args) {
+            fun(E.A);
+            fun(E.B);
+        }
     }
 
 ## Bytecode Pattern
