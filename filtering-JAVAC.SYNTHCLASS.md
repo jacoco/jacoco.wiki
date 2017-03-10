@@ -2,7 +2,9 @@
 
 ## Description
 
-Synthetic class have no direct relationship to the classes defined in source code and are created by the compiler for technical reasons. For example switches on enums result in a synthetic class which holds a "switch map" to map the actual enum ordinals (which may change if the enum is modified) to constants int values which are used in the `lookupswitch` instruction.
+Synthetic class have no direct relationship to the classes defined in source code and are created by the compiler for technical reasons.
+
+For example switches on enums when compiled with javac results in a synthetic class which holds a "switch map" to map the actual enum ordinals (which may change if the enum is modified) to constants int values which are used in the `lookupswitch` instruction. Note that ECJ places "switch map" and [[synthetic method|filtering-JAVAC.SYNTHMETH]] for its initialization into the same class instead.
 
 ## Filtering
 
