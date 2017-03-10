@@ -66,15 +66,15 @@ Filtering out methods and classes based on attributes much like [.NET does it](h
 
 The following example creates an anonymous class Foo$1 when compiled with JDK 5.0, but does not with ECJ or JDK 6.0. Adding in the constructor also stops creation of the class.
 
-public class Test {
+    public class Test {
+      private class Foo {
+        /* public Foo() {} */
+        public void run() {
+        }
 
-    private class Foo {
-      /* public Foo() {} */
-      public void run() {}
-      }
-
-      public void execute() {
-        new Foo().run();
+        public void execute() {
+          new Foo().run();
+        }
       }
     }
 
