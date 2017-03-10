@@ -22,7 +22,7 @@ This results in instructions partial coverage of switch statement, because stati
         void fun(E e) {
             switch (e) {
                 case A: ... ;
-                case B: ... ;
+                default: ... ;
             }
         }
 
