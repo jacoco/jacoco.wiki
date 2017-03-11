@@ -8,6 +8,10 @@
 boolean example(boolean x) {
   return !x;
 }
+
+boolean pitfall(boolean a, boolean b) {
+  return !a && !b;
+}
 ```
 
 ## Bytecode Pattern
