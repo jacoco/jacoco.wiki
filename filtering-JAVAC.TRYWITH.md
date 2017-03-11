@@ -2,6 +2,8 @@
 
 ## Description
 
+[JLS 14.20.3. try-with-resources](http://docs.oracle.com/javase/specs/jls/se8/html/jls-14.html#jls-14.20.3.1)
+
 ## Filtering
 
 ## Source Example
