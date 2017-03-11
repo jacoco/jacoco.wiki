@@ -15,7 +15,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created by the Java assert statement
 * [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources from try/with statements
 * [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches due to implementation with hashcode and equals comparison
-* [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the not Operator ! on boolean values
+* [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
 * [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
 * [SCALAC.CASE](filtering-SCALAC.CASE) - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
 * [GROOVYC.METHODS](filtering-GROOVYC.METHODS) - methods from GroovyObject
