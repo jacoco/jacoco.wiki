@@ -4,6 +4,7 @@ This page contains a non-inclusive list of projects that use JaCoCo.
 - [TestNG](http://testng.org/)
 - [ByteBuddy](http://bytebuddy.net/)
 - [Eclipse Collections](https://www.eclipse.org/collections/)
+- [Eclipse JDT Language Server](https://github.com/eclipse/eclipse.jdt.ls)
 - [Mockito](http://mockito.org)
 - [EasyMock](http://easymock.org)
 - [SonarQube](http://www.sonarqube.org)
