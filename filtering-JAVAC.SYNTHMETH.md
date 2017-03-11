@@ -2,11 +2,11 @@
 
 ## Description
 
-Synthetic methods have no direct correspondence in source code and are created by the compiler for technical reasons. For example synthetic bridge methods are required to give inner classes access to private members of the containing class.
+Some synthetic methods have no direct correspondence in source code and are created by the compiler for technical reasons. For example synthetic bridge methods are required to give inner classes access to private members of the containing class. Also synthetic methods are required for lambda expressions and their code corresponds to body of lambda expression.
 
 ## Filtering
 
-Synthetic methods are completely removed.
+Synthetic methods whose name doesn't start from `lambda$` are completely removed.
 
 ## Source Example
 
