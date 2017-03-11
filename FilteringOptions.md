@@ -30,6 +30,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * Plain getters and setters
 * Blocks that throw `AssertionErrors` - Entire block should be ignored if a condition (`if !assertion throw new AssertionError`)
 * For `switch` statements which cover all values of a enum the default branch cannot be covered
+  * Godin: wouldn't this require an analysis of an enum class file, which might be unavailable at analysis time?
 
 ## Filters Based on Manual Tagging
 
