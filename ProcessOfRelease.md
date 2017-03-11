@@ -2,7 +2,7 @@
 
 2. modify versions in POMs
 
-3. commit (should be exactly 20 modified files, verify by `"git st -s | wc -l` or `git show --stat`)
+3. commit (should be exactly 20 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
         git ci -a -m "Prepare release $releaseVersion"
 
