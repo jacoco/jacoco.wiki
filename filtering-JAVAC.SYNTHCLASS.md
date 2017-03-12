@@ -12,7 +12,7 @@ Synthetic classes are completely removed.
 
 ## Source Example
 
-This results in instructions partial coverage of switch statement, because static initializer in generated class refers to it:
+This results in instructions partial coverage of switch statement, because static initializer with uncovered exception handler in generated class refers to it:
 
     class Fun {
         enum E {
