@@ -20,14 +20,19 @@ The identical blocks in exception handles should be merged blocks into a single 
 
 ## Source Example
 
-	void write(File file, byte[] contents) throws IOException {
-		OutputStream out = new FileOutputStream(file);
-		try {
-			out.write(contents);
-		} finally {
-			out.close(); // this block is emitted twice
-		}
-	}
+    void open() throws IOException;
+
+    void example() throws IOException {
+      Closeable resource = null;
+      try {
+          resource = open();
+          // do something with resource
+      } finally { // this block is emitted twice:
+        if (resource != null) {
+          resource.close(); // not executed on exception path from method `open`
+        }
+      }
+    }
 
 ## Bytecode Pattern
 
