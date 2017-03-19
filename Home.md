@@ -2,7 +2,7 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 
 ### Reference
 
-* [Projects that use JaCoCo](Projects that use JaCoCo)
+* [Projects that use JaCoCo](Projects-that-use-JaCoCo)
 * [Bibliography](Bibliography)
 * [Report Examples](ReportExamples)
 * [Usage Tips and Tricks](UsageTipsAndTricks)
