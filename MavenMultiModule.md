@@ -64,6 +64,7 @@ The problems with aggregator projects can be solved with an extra "reporting" mo
 * [Post: 
 Maven aggregate reports for multi-module projects
 ](http://blog.the-future-group.com/2014/01/28/maven-aggregate-reports-multi-module-projects/)
+* [Post: Maven aggregate reports for multi-module projects (post-0.7.7)](http://www.lorenzobettini.it/2017/02/jacoco-code-coverage-and-report-of-multiple-eclipse-plug-in-projects/)
 
 
 ## Implementation of Multi-Module Reports
