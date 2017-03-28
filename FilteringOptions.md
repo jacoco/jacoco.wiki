@@ -9,7 +9,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [JAVAC.SYNTHCLASS](filtering-JAVAC.SYNTHCLASS) - synthetic classes
 * [JAVAC.SYNTHMETH](filtering-JAVAC.SYNTHMETH) - synthetic methods
 * [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals
-* [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements
+* [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements - [Done](https://github.com/jacoco/jacoco/pull/501)
 * [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted twice
 * [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for enum types
 * [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created by the Java assert statement
