@@ -36,13 +36,13 @@ ATHROW
 
 ASTORE t
 ALOAD primaryExc
-IFNULL
+IFNULL L
 ALOAD r
 INVOKEINTERFACE close()V
 GOTO L
-ASTORE
+ASTORE t
 ALOAD primaryExc
-ALOAD
+ALOAD t
 INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V
 GOTO L
 ALOAD r
