@@ -11,10 +11,10 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals
 * [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements - [Done](https://github.com/jacoco/jacoco/pull/501)
 * [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted twice
-* [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for enum types
+* [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for enum types - [Done](https://github.com/jacoco/jacoco/pull/491)
 * [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created by the Java assert statement
-* [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources from try/with statements
-* [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches due to implementation with hashcode and equals comparison
+* [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources in try-with-resources statements - [WiP](https://github.com/jacoco/jacoco/pull/500)
+* [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches due to implementation with hashcode and equals comparison - [WiP](https://github.com/jacoco/jacoco/pull/496)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
 * [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
 * [SCALAC.CASE](filtering-SCALAC.CASE) - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
