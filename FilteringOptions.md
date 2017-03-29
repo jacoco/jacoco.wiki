@@ -20,7 +20,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [SCALAC.CASE](filtering-SCALAC.CASE) - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
 * [GROOVYC.METHODS](filtering-GROOVYC.METHODS) - methods from GroovyObject
 * [GROOVYC.ANNOTATIONS](filtering-GROOVYC.ANNOTATIONS) - methods from AST transformations
-* [LOMBOK.DATA](filtering-LOMBOK.DATA) - generated getters, setters, equals, hashcode, toString
+* [LOMBOK.DATA](filtering-LOMBOK.DATA) - generated getters, setters, equals, hashcode, toString - [WiP](https://github.com/jacoco/jacoco/pull/495)
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
