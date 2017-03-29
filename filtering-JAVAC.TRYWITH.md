@@ -157,7 +157,10 @@ E:
   ALOAD 1
   ATHROW
 
+// finally on exceptional path
 // additional handlers
 
 end:
+// finally on normal path
+
 ```
