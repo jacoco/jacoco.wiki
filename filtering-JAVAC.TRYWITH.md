@@ -173,5 +173,121 @@ E:
 
 end:
 // finally on normal path
+```
 
+ECJ for
+
+```
+try (r0 = ...; r1 = ...; r2 = ...) {
+  ...
+  return ...
+} finally {
+  ...
+}
+```
+
+generates
+
+```
+// body
+
+// close r0 on a normal path
+  ALOAD 5
+  IFNULL L
+  ALOAD 5
+  INVOKEVIRTUAL close()V
+L:
+// close r1 on a normal path
+  ALOAD 4
+  IFNULL L
+  ALOAD 4
+  INVOKEVIRTUAL close()V
+L:
+// close r2 on a normal path
+  ALOAD 3
+  IFNULL L
+  ALOAD 3
+  INVOKEVIRTUAL close()V
+L:
+
+// finally on a normal path
+  ARETURN
+
+// close r0 on exceptional path
+  ALOAD 5
+  IFNULL throwLabel
+  ALOAD 5
+  INVOKEVIRTUAL close()V
+L:
+  ALOAD, 1);
+  ATHROW);
+
+  ASTORE 2
+  ALOAD 1
+  IFNONNULL S
+  ALOAD 2
+  ASTORE 1
+  GOTO E
+S:
+  ALOAD 1
+  ALOAD 2
+  IF_ACMPEQ E
+  ALOAD 1
+  ALOAD 2
+  INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V
+E:
+
+// close r1 on exceptional path
+  ALOAD 4
+  IFNULL L
+  ALOAD 4
+  INVOKEVIRTUAL close()V
+L:
+  ALOAD 1
+  ATHROW
+
+  ASTORE 2
+  ALOAD 1
+  IFNONNULL S
+  ALOAD 2
+  ASTORE 1
+  GOTO E
+S:
+  ALOAD 1
+  ALOAD 2
+  IF_ACMPEQ E
+  ALOAD 1
+  ALOAD 2
+  INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V
+E:
+
+// close r2 on exceptional path
+  ALOAD 3
+  IFNULL L
+  ALOAD 3
+  INVOKEVIRTUAL close()V
+L:
+  ALOAD 1
+  ATHROW
+
+  ASTORE 2
+  ALOAD 1
+  IFNONNULL S
+  ALOAD 2
+  ASTORE 1
+  GOTO E
+S:
+  ALOAD 1
+  ALOAD 2
+  IF_ACMPEQ E
+  ALOAD 1
+  ALOAD 2
+  INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V
+E:
+
+  // throw primaryExc
+  ALOAD 1
+  ATHROW
+
+// additional handlers for `catch` blocks and finally on exceptional path
 ```
