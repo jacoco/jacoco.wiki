@@ -73,7 +73,6 @@ L:
   ATHROW
 
 r1.close:
-// nextIsEcjClose("r1")
   ALOAD 4
   IFNULL r2.close
   ALOAD 4
