@@ -10,6 +10,8 @@ javac from JDK 9 EA b160 does the same, but with some optimizations (see [JDK-70
 * `null` check for resource is omitted, when it is initialized as `new ...`
 * when number of copies of closing logic reaches threshold, this logic is extracted into synthetic method `$closeResource`, `null` check for resource (if present - see above) is done before call of this method
 
+ECJ on the other hand generates contiguous block to close all resources and uses single variable `primaryExc`.
+
 ## Filtering
 
 ## Source Example
