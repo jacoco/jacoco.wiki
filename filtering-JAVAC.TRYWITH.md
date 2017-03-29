@@ -16,7 +16,7 @@ In general:
 * body block
 * closing resources on a non-exceptional path
 * `finally` block on a non-exceptional path
-* `return` (note that this instruction belongs to a line of original `return` statement, also note that in this case ECJ won't generate `jump`s between between blocks that close different resources) or `goto`
+* `return` (note that this instruction belongs to a line of original `return` statement, also note that in this case ECJ won't generate `jump`s between blocks that close different resources) or `goto`
 * handlers to close resources on exceptional path
 * `finally` block on exceptional path and additional handlers for `catch` blocks
 
