@@ -169,8 +169,7 @@ E:
   ALOAD 1
   ATHROW
 
-// finally on exceptional path
-// additional handlers
+// additional handlers for `catch` blocks and finally on exceptional path
 
 end:
 // finally on normal path
