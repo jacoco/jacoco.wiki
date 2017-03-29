@@ -13,7 +13,7 @@ javac from JDK 9 EA b160 does the same, but with some optimizations (see [JDK-70
 ECJ on the other hand generates contiguous block to close all resources and uses single variable `primaryExc`.
 
 In general:
-* body
+* body block
 * closing resources on a non-exceptional path
 * `finally` block on a non-exceptional path
 * `return` (note that this instruction belongs to a line of original `return` statement, also note that in this case ECJ won't generate `jump`s between between blocks that close different resources) or `goto`
