@@ -28,32 +28,34 @@ In general:
 
 To close resource on exceptional path javac 7-8 generates
 ```
-ASTORE t
-ALOAD t
-ASTORE primaryExc
-ALOAD t
-ATHROW
+  ASTORE t
+  ALOAD t
+  ASTORE primaryExc
+  ALOAD t
+  ATHROW
 
-ASTORE t
-ALOAD primaryExc
-IFNULL L
-ALOAD r
-INVOKEINTERFACE close()V
-GOTO L
-ASTORE t
-ALOAD primaryExc
-ALOAD t
-INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V
-GOTO L
-ALOAD r
-INVOKEINTERFACE close()V
-ALOAD t
-ATHROW
+  ASTORE t
+  ALOAD primaryExc
+  IFNULL L
+  ALOAD r
+  INVOKEINTERFACE close()V
+  GOTO L
+  ASTORE t
+  ALOAD primaryExc
+  ALOAD t
+  INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V
+  GOTO L
+  ALOAD r
+  INVOKEINTERFACE close()V
+  ALOAD t
+  ATHROW
 L:
 ```
 
 ECJ generates:
 ```
+// body
+
 r0.close:
 // normal path
   ALOAD 5
@@ -153,6 +155,8 @@ E:
   // throw primaryExc
   ALOAD 1
   ATHROW
+
+// additional handlers
 
 end:
 ```
