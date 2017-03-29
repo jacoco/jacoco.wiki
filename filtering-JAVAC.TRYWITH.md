@@ -54,7 +54,18 @@ To close resource on exceptional path javac 7-8 generates
 L:
 ```
 
-ECJ generates:
+ECJ for
+
+```
+try (r0 = ...; r1 = ...; r2 = ...) {
+  ...
+} finally {
+  ...
+}
+```
+
+generates
+
 ```
 // body
 
