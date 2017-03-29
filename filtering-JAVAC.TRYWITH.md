@@ -25,3 +25,29 @@ In general:
 ## Source Example
 
 ## Bytecode Pattern
+
+To close resource on exceptional path javac 7-8 generates
+```
+ASTORE t
+ALOAD t
+ASTORE primaryExc
+ALOAD t
+ATHROW
+
+ASTORE t
+ALOAD primaryExc
+IFNULL
+ALOAD r
+INVOKEINTERFACE close()V
+GOTO L
+ASTORE
+ALOAD primaryExc
+ALOAD
+INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V
+GOTO L
+ALOAD r
+INVOKEINTERFACE close()V
+ALOAD t
+ATHROW
+L:
+```
