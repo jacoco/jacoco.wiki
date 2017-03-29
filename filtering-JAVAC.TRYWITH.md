@@ -219,8 +219,8 @@ L:
   ALOAD 5
   INVOKEVIRTUAL close()V
 L:
-  ALOAD, 1);
-  ATHROW);
+  ALOAD 1
+  ATHROW
 
   ASTORE 2
   ALOAD 1
