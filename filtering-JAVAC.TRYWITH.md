@@ -60,7 +60,6 @@ r0.close:
   IFNULL r1.close
   ALOAD 5
   INVOKEVIRTUAL close()V
-
   GOTO r1.close
   ASTORE 1
 
