@@ -51,3 +51,110 @@ ALOAD t
 ATHROW
 L:
 ```
+
+ECJ generates:
+```
+r0.close:
+// normal path
+  ALOAD 5
+  IFNULL r1.close
+  ALOAD 5
+  INVOKEVIRTUAL close()V
+
+  GOTO r1.close
+  ASTORE 1
+
+// exceptional path
+  ALOAD 5
+  IFNULL l11
+  ALOAD 5
+  INVOKEVIRTUAL close()V
+l11:
+  ALOAD 1
+  ATHROW
+
+r1.close:
+// nextIsEcjClose("r1")
+  ALOAD 4
+  IFNULL r2.close
+  ALOAD 4
+  INVOKEVIRTUAL close()V
+  GOTO r2.close
+
+// exceptional path
+  ASTORE 2
+  ALOAD 1
+  IFNONNULL S
+  ALOAD 2 
+  ASTORE 1
+  GOTO E
+S:
+  ALOAD 1
+  ALOAD 2
+  IF_ACMPEQ E
+  ALOAD 1
+  ALOAD 2
+  INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V;
+E:
+
+  ALOAD 4
+  IFNULL l14
+  ALOAD 4
+  INVOKEVIRTUAL close()V
+l14:
+  ALOAD 1
+  ATHROW
+
+r2.close:
+  ALOAD 3
+  IFNULL end
+  ALOAD 3
+  INVOKEVIRTUAL close()V
+  GOTO end
+
+// exceptional path
+  ASTORE 2
+  ALOAD 1
+  IFNONNULL S
+  ALOAD 2
+  ASTORE 1
+  GOTO E
+S:
+  ALOAD 1
+  ALOAD 2
+  IF_ACMPEQ E
+  ALOAD 1
+  ALOAD 2
+  INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V
+E:
+
+  ALOAD 3
+  IFNULL l18
+  ALOAD 3
+  INVOKEVIRTUAL close()V
+l18:
+  Opcodes.ALOAD 1
+  Opcodes.ATHROW
+
+// exceptional path
+  ASTORE 2
+  ALOAD 1
+  IFNONNULL S
+  ALOAD 2
+  ASTORE 1
+  GOTO E
+S:
+  ALOAD 1
+  ALOAD 2
+  IF_ACMPEQ E
+  ALOAD 1
+  ALOAD 2
+  INVOKEVIRTUAL java/lang/Throwable#addSuppressed(Ljava/lang/Throwable;)V
+E:
+
+  // throw primaryExc
+  ALOAD 1
+  ATHROW
+
+end:
+```
