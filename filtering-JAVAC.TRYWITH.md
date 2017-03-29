@@ -15,7 +15,7 @@ In general:
 * closing resource on a non-exceptional path
 * `finally` block on a non-exceptional path
 * `return` (note that this instruction belongs to a line of original `return` statement) or `goto`
-* handlers to close resources on exceptional path
+* handler to close resource on exceptional path
 * `finally` block on exceptional path and additional handlers for `catch` blocks
 
 ECJ on the other hand generates "contiguous" block to close all resources and uses single variable `primaryExc`.
