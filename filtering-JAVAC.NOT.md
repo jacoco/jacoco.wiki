@@ -41,3 +41,5 @@ ecj 4.6.1
  L2
   ...
 ```
+
+Note that the same bytecode will be generated for `x ? 0 : 1`
