@@ -7,7 +7,7 @@ The JaCoCo Analyzer should allow to hook-in filters, that filters synthetic comp
 For technical reasons the Java compiler sometimes creates additional byte code, that seems to have no relation to the source code. Highlighting such code in coverage reports is confusing and therefore should be filtered out.
 
 * [JAVAC.SYNTHCLASS](filtering-JAVAC.SYNTHCLASS) - synthetic classes
-* [JAVAC.SYNTHMETH](filtering-JAVAC.SYNTHMETH) - synthetic methods
+* [JAVAC.SYNTHMETH](filtering-JAVAC.SYNTHMETH) - synthetic methods - Done
 * [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals
 * [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements - [Done](https://github.com/jacoco/jacoco/pull/501)
 * [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted twice
