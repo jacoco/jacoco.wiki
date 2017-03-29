@@ -65,10 +65,10 @@ r0.close:
 
 // exceptional path
   ALOAD 5
-  IFNULL l11
+  IFNULL L
   ALOAD 5
   INVOKEVIRTUAL close()V
-l11:
+L:
   ALOAD 1
   ATHROW
 
@@ -97,10 +97,10 @@ S:
 E:
 
   ALOAD 4
-  IFNULL l14
+  IFNULL L
   ALOAD 4
   INVOKEVIRTUAL close()V
-l14:
+L:
   ALOAD 1
   ATHROW
 
@@ -128,10 +128,10 @@ S:
 E:
 
   ALOAD 3
-  IFNULL l18
+  IFNULL L
   ALOAD 3
   INVOKEVIRTUAL close()V
-l18:
+L:
   Opcodes.ALOAD 1
   Opcodes.ATHROW
 
