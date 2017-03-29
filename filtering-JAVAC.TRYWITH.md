@@ -6,7 +6,9 @@ Based on source code of javac and practical observations - it generates bytecode
 
 Note that case of multiple resources looks like multiple nested try-with-resources statements.
 
-javac from JDK 9 EA b160 generates different bytecode than previous versions - see [JDK-7020499](https://bugs.openjdk.java.net/browse/JDK-7020499)
+javac from JDK 9 EA b160 does the same, but with some optimizations(see [JDK-7020499](https://bugs.openjdk.java.net/browse/JDK-7020499)):
+* `null` check for resource is omitted, when it is initialized as `new ...`
+* when number of copies of closing logic reaches threshold, this logic is extracted into synthetic method `$closeResource`, `null` check for resource (if present - see above) is done before call of this method
 
 ## Filtering
 
