@@ -23,7 +23,7 @@ Note that synthetic method either will be used for all resources, either for non
 
 @Godin: in current implementation association between resource and slot of variable is done on exceptional path and is used to find close of resource on a non-exceptional. Possibility that `null` check of resource comes after `null` check of `primaryException` implies that this order should be determined before doing association.
 
-ECJ on the other hand generates "contiguous" block to close all resources and uses single variable `primaryExc`.
+ECJ on the other hand generates "contiguous" block to close all resources that uses single variable `primaryExc`.
 Also note that in case of `return` from body ECJ won't generate `jump`s between blocks that close different resources.
 
 ## Filtering
