@@ -74,7 +74,6 @@ generates
 // body
 
 r0.close:
-// normal path
   ALOAD 5
   IFNULL r1.close
   ALOAD 5
@@ -82,7 +81,6 @@ r0.close:
   GOTO r1.close
   ASTORE 1
 
-// exceptional path
   ALOAD 5
   IFNULL L
   ALOAD 5
@@ -98,7 +96,6 @@ r1.close:
   INVOKEVIRTUAL close()V
   GOTO r2.close
 
-// exceptional path
   ASTORE 2
   ALOAD 1
   IFNONNULL S
@@ -129,7 +126,6 @@ r2.close:
   INVOKEVIRTUAL close()V
   GOTO end
 
-// exceptional path
   ASTORE 2
   ALOAD 1
   IFNONNULL S
@@ -153,7 +149,6 @@ L:
   Opcodes.ALOAD 1
   Opcodes.ATHROW
 
-// exceptional path
   ASTORE 2
   ALOAD 1
   IFNONNULL S
