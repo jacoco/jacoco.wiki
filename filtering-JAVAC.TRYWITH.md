@@ -19,6 +19,8 @@ In general:
 * `finally` block on exceptional path and additional handlers for `catch` blocks
 * `finally` block on a non-exceptional path in case of `goto` from body
 
+Note that synthetic method either will be used for all resources, either for none of them. However this is not the case for `null` check.
+
 ECJ on the other hand generates "contiguous" block to close all resources and uses single variable `primaryExc`.
 Also note that in case of `return` from body ECJ won't generate `jump`s between blocks that close different resources.
 
