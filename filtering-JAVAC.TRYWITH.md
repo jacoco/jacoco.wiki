@@ -146,8 +146,8 @@ E:
   ALOAD 3
   INVOKEVIRTUAL close()V
 L:
-  Opcodes.ALOAD 1
-  Opcodes.ATHROW
+  ALOAD 1
+  ATHROW
 
   ASTORE 2
   ALOAD 1
