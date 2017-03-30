@@ -217,7 +217,7 @@ L:
 
 // close r0 on exceptional path
   ALOAD 5
-  IFNULL throwLabel
+  IFNULL L
   ALOAD 5
   INVOKEVIRTUAL close()V
 L:
