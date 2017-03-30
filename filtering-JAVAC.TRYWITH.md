@@ -8,7 +8,7 @@ Note that case of multiple resources looks like multiple nested try-with-resourc
 
 javac from JDK 9 EA b160 does the same, but with some optimizations (see [JDK-7020499](https://bugs.openjdk.java.net/browse/JDK-7020499)):
 * `null` check for resource is omitted when it is initialized as `new ...`
-* when number of copies of closing logic reaches threshold, this logic is extracted into synthetic method `$closeResource` containing calls to methods `addSuppressed` and `close`, `null` check for resource (if present - see above) is done before call of this method
+* when number of copies of closing logic reaches threshold, this logic is extracted into synthetic method `$closeResource` containing calls to methods `addSuppressed` and `close`, `null` check for resource (if present - see above) is done before call of this method; when synthetic method not used `null` check of `primaryExc` comes before `null` check of resource
 
 In general:
 * body block
