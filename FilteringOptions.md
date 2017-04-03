@@ -26,7 +26,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
 * Private, empty default constructors - assuming no calls to it
-* Empty (non-constructor) methods, whether called or not
+* [@originalcvk](https://github.com/originalcvk): Empty (non-constructor) methods, whether called or not
 * Plain getters and setters
 * Blocks that throw `AssertionErrors` - Entire block should be ignored if a condition (`if !assertion throw new AssertionError`)
 * For `switch` statements which cover all values of a enum the default branch cannot be covered
