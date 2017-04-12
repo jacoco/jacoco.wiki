@@ -16,7 +16,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources in try-with-resources statements - [WiP](https://github.com/jacoco/jacoco/pull/500)
 * [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches due to implementation with hashcode and equals comparison - [WiP](https://github.com/jacoco/jacoco/pull/496)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
-* [LOMBOK.DATA](filtering-LOMBOK.DATA) - generated getters, setters, equals, hashcode, toString - [Done](https://github.com/jacoco/jacoco/pull/513)
+* Methods annotated with `@lombok.Generated` (generated getters, setters, equals, hashcode, toString, etc) - [Done](https://github.com/jacoco/jacoco/pull/513)
 * [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
 * [SCALAC.CASE](filtering-SCALAC.CASE) - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
 * [GROOVYC.METHODS](filtering-GROOVYC.METHODS) - methods from GroovyObject
