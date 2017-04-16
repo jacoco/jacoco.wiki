@@ -36,6 +36,8 @@ The identical blocks in exception handles should be merged blocks into a single 
 
 ## Bytecode Pattern
 
+ECJ:
+
     label_1:
       <associated code block>
       GOTO label_4
