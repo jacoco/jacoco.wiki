@@ -36,7 +36,7 @@ The identical blocks in exception handles should be merged blocks into a single 
 
 ## Bytecode Pattern
 
-ECJ:
+#### ECJ
 
     label_1:
       <associated code block>
@@ -51,6 +51,24 @@ ECJ:
     label_4:
       <finally code>
 
+    Exception Table:
+      [pc: label_1, label_2] -> label_3 when : any
+
+#### javac
+
+    label_1:
+      <associated code block>
+    label_2:
+      <finally code>
+      GOTO label_4
+      ...
+    label_3:
+      ASTORE n
+      <finally code>
+      ALOAD n
+      ATHROW
+    label_4:
+      ...
 
     Exception Table:
       [pc: label_1, label_2] -> label_3 when : any
