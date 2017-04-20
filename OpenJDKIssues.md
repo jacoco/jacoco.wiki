@@ -7,7 +7,7 @@ and we [actively test](https://travis-ci.org/jacoco/jacoco) every published Open
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
-| 2017-04-20 | | invokedynamic that bound to getstatic in a constructor of a class causes JVM crash
+| 2017-04-20 | [JDK-8178997](https://bugs.openjdk.java.net/browse/JDK-8178997) | invokedynamic that bound to getstatic in a constructor of a class causes JVM crash
 | 2017-01-23 | [JDK-8173253](https://bugs.openjdk.java.net/browse/JDK-8173253) | Some assertions can't be disabled using "-disableassertions"
 | 2016-11-14 | [JDK-8169629](https://bugs.openjdk.java.net/browse/JDK-8169629) | Annotations with lambda expressions cause "java.lang.annotation.AnnotationFormatError: Malformed method on an annotation type"
 | 2016-08-13 | [JDK-8164302](https://bugs.openjdk.java.net/browse/JDK-8164302) | No initialization for super interface with default method
