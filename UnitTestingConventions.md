@@ -6,7 +6,7 @@ All test classes which should be executed need a `Test` suffix. If a unit test t
 
     <SutClass>Test
 
-If there is no specific class (for example in case of componente/integration tests) the name should be
+If there is no specific class (for example in case of component/integration tests) the name should be
 
     <Topic>Test
 
@@ -20,7 +20,7 @@ The method names follow this pattern:
 
 | Part               | Description |
 |--------------------|-------------|
-| `sut`              | Name of the method which is tested if a specific method is tested. For constructors the name is `init`. If now specific method is tested (for example integration tests) this part can be omitted. |
+| `sut`              | Name of the method which is tested if a specific method is tested. For constructors the name is `init`. If no specific method is tested (for example integration tests) this part can be omitted. |
 | `expecteBehaviour` | Description of the expected behavior. |
 | `state`            | If the test is executed on a specific pre-condition, this should be named here. If the test does not require a specific state, this part can be omitted. |
 
