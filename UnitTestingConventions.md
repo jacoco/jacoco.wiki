@@ -24,6 +24,18 @@ The method names follow this pattern:
 | `expecteBehaviour` | Description of the expected behavior. |
 | `state`            | If the test is executed on a specific pre-condition, this should be named here. If the test does not require a specific state, this part can be omitted. |
 
+Examples:
+
+    @Test
+    public void hashCode_shouldReturnSameValue_whenAllAttributesAreIdentical()
+
+    @Test
+    public void visitField_shouldThrowIllegalStateException_whenJaCoCoInstrumentationFielsIsSupplied()
+
+    @Test
+    public void shouldInsertFrames_whenClassFileWithVersion16IsProvided()
+
+
 
 # Rules
 
