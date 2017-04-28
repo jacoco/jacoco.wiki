@@ -30,7 +30,7 @@ Examples:
     public void hashCode_shouldReturnSameValue_whenAllAttributesAreIdentical()
 
     @Test
-    public void visitField_shouldThrowIllegalStateException_whenJaCoCoInstrumentationFielsIsSupplied()
+    public void visitField_shouldThrowIllegalStateException_whenJaCoCoInstrumentationFieldIsSupplied()
 
     @Test
     public void shouldInsertFrames_whenClassFileWithVersion16IsProvided()
