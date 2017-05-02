@@ -16,7 +16,7 @@ If tests habe common base classes which should not be executed on its own, these
 
 The method names follow this pattern:
 
-    <sut>_should<expectedBehavior>_when<State>
+    <sut>_should_<expectedBehavior>_when_<State>
 
 | Part               | Description |
 |--------------------|-------------|
@@ -27,13 +27,13 @@ The method names follow this pattern:
 Examples:
 
     @Test
-    public void hashCode_shouldReturnSameValue_whenAllAttributesAreIdentical()
+    public void hashCode_should_return_same_value_when_all_attributes_are_identical()
 
     @Test
-    public void visitField_shouldThrowIllegalStateException_whenJaCoCoInstrumentationFieldIsSupplied()
+    public void visitField_should_throw_IllegalStateException_when_JaCoCo_instrumentation_field_is_present()
 
     @Test
-    public void shouldInsertFrames_whenClassFileWithVersion16IsProvided()
+    public void should_insert_frames_when_class_file_with_version_16_is_provided()
 
 
 
