@@ -13,6 +13,7 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 * [Execution Data File Versions](ExecFileVersions)
 * [OpenJDK Issues](OpenJDKIssues)
 * [Process of Release](ProcessOfRelease)
+* [Unit Testing Conventions](UnitTestingConventions)
 * [Maven Multi-Module](MavenMultiModule)
 * [Implicit Exceptions of JVM Opcodes](ImplicitExceptions)
 
