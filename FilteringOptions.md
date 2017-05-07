@@ -25,7 +25,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
-* Private, empty default constructors - assuming no calls to it
+* Private empty constructors that do not have arguments - [WiP](https://github.com/jacoco/jacoco/pull/529)
 * [@originalcvk](https://github.com/originalcvk): Empty (non-constructor) methods, whether called or not
 * Plain getters and setters
 * Blocks that throw `AssertionErrors` - Entire block should be ignored if a condition (`if !assertion throw new AssertionError`)
