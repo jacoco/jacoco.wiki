@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [Google Cloud Platform plugin for Eclipse](https://github.com/GoogleCloudPlatform/google-cloud-eclipse)
 - [Apache Groovy](http://groovy-lang.org/)
 - [Eclipse Jetty](https://www.eclipse.org/jetty/)
 - [TestNG](http://testng.org/)
