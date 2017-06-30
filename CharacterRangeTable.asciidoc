@@ -29,7 +29,7 @@ CharacterRangeTable_attribute {
 Each character_range encodes line and column as following:
 ----
 line = character_range >> 10
-column = character_range & 0x3ff
+column = character_range & 0x03ff
 ----
 
 Seems that flags CRT_ASSIGNMENT (0x0004), CRT_INVOKE (0x0020) and CRT_CREATE (0x0040) are never produced.
