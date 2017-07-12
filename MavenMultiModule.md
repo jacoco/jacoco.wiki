@@ -1,6 +1,16 @@
 # Maven Multi-Module Builds
 
-Support for Maven multi-module build is a long outstanding feature request for JaCoCo. This page tries to collect all information about this feature.
+Support for Maven multi-module build was a long outstanding feature request for JaCoCo. This page tries to collect all information about the history of this feature.
+
+## Problem statement
+
+JaCoCo Maven goals used to work on single modules only: Tests are executed within the module and contributed coverage only to code within the same module. Coverage reports were created for each module separately. There was no built-in support for cross-module coverage or combined reports for multiple modules.
+
+## Current status
+
+Jacoco version 0.7.7 implemented [a new maven goal `jacoco:report-aggregate`](http://www.eclemma.org/jacoco/trunk/doc/report-aggregate-mojo.html). This report aggregates coverage data across Maven modules.
+
+# Implementation history
 
 ## Related Feature Requests
 
@@ -8,10 +18,7 @@ Support for Maven multi-module build is a long outstanding feature request for J
 * [Issue #69 Multiply repot file merging with multimodule project reports aggregation](https://github.com/jacoco/jacoco/issues/69)
 * [Pull Request #97 Add aggregate-report that reports cross module code coverage for the maven plugin](https://github.com/jacoco/jacoco/pull/97)
 * [Pull Request #217 Allows the report mojo to reference binary/source files in other modules](https://github.com/jacoco/jacoco/pull/217)
-
-## Current Situation
-
-The current JaCoCo Maven goals work on single modules only: Tests are executed within the module and contribute coverage only to code within the same module. Coverage reports are created for each module separately. There is no built-in support for cross-module coverage or combined reports for multiple modules.
+* [Pull Request #388 Aggregate Report Maven Goal](https://github.com/jacoco/jacoco/pull/217) 
 
 ## Work-Arounds 
 
