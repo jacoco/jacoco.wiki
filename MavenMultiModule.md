@@ -8,7 +8,7 @@ JaCoCo Maven goals used to work on single modules only: Tests are executed withi
 
 ## Current status
 
-Jacoco version 0.7.7 implemented [a new maven goal `jacoco:report-aggregate`](http://www.eclemma.org/jacoco/trunk/doc/report-aggregate-mojo.html). This report aggregates coverage data across Maven modules.
+JaCoCo version 0.7.7 implemented [a new maven goal `jacoco:report-aggregate`](http://www.eclemma.org/jacoco/trunk/doc/report-aggregate-mojo.html). This report aggregates coverage data across Maven modules.
 
 ## Usage
 
