@@ -1,0 +1,1 @@
+During implementation design we often come up with new ideas which do finally not work out due to some issues. Sometimes we discuss an old and cannot remember why we dropped it the first time. This graveyard serves as notebook to avoid recurring discussions.
