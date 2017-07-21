@@ -16,6 +16,7 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 * [Unit Testing Conventions](UnitTestingConventions)
 * [Maven Multi-Module](MavenMultiModule)
 * [Implicit Exceptions of JVM Opcodes](ImplicitExceptions)
+* [Idea Graveyard](IdeaGraveYard)
 
 ### New Feature (experimental, not released)
 
