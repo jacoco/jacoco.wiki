@@ -1,5 +1,7 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [GraalVM](https://github.com/graalvm/graal)
+- [Sulong](https://github.com/graalvm/sulong)
 - [Google Cloud Platform plugin for Eclipse](https://github.com/GoogleCloudPlatform/google-cloud-eclipse)
 - [Apache Groovy](http://groovy-lang.org/)
 - [Eclipse Jetty](https://www.eclipse.org/jetty/)
