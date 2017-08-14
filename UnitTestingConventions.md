@@ -39,4 +39,4 @@ Examples:
 
 # Rules
 
-1. **One Aspect per Test Case:** Each test case should cover only ony aspect. This allows prcise documentation (see naming conventions). In case of test failures we have a list of all broken aspects.
+1. **One Aspect per Test Case:** Each test case should cover only one aspect. This allows prcise documentation (see naming conventions). In case of test failures we have a list of all broken aspects.
