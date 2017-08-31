@@ -22,6 +22,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [GROOVYC.METHODS](filtering-GROOVYC.METHODS) - methods from GroovyObject
 * [GROOVYC.ANNOTATIONS](filtering-GROOVYC.ANNOTATIONS) - methods from AST transformations
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
+* [KOTLIN.LATEINIT](filtering-KOTLIN.LATEINIT) - lateinit initialized checks
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
