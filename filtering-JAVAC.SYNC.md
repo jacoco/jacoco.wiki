@@ -10,6 +10,8 @@ installed which points to another `MONITOREXIT` instruction. This exception
 handler block typically causes partial line coverage which doesn't make sense
 from the source code point of view. 
 
+* https://docs.oracle.com/javase/specs/jvms/se9/html/jvms-3.html#jvms-3.14
+
 ## Filtering
 
 The exception handler block with the `MONITOREXIT` instruction should be
