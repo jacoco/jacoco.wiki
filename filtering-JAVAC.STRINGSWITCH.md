@@ -4,6 +4,8 @@
 
 Starting from Java 7 possible to use `String` object in the expression of `switch` statement. In such case compiler generates additional switch that uses `hashCode` and additional conditions that use `equals`.
 
+* https://stackoverflow.com/questions/25568639/why-switch-on-string-compiles-into-two-switches
+
 ## Filtering
 
 ## Source Example
