@@ -1,5 +1,14 @@
 > **This page discusses a not yet available feature!**
 
+## Related discussions
+
+* https://github.com/jacoco/jacoco/issues/55
+* https://github.com/jacoco/jacoco/issues/88
+* https://github.com/jacoco/jacoco/issues/238
+* https://github.com/jacoco/eclemma/issues/56
+* https://stackoverflow.com/questions/4841882/why-emma-doesnt-give-full-coverage-to-finally-blocks
+* https://stackoverflow.com/questions/32280087/code-coverage-finally-block
+
 ## Description
 
 A `finally` block is executed in the following situations:
