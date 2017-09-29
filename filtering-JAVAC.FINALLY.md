@@ -23,6 +23,9 @@ For this the Java compiler emits the code for the `finally` block multiple times
 
 This results in unexpected coverage results. E.g. a simple `if` statement within a `finally` block is reported as 4 branches.
 
+* https://docs.oracle.com/javase/specs/jvms/se8/html/jvms-3.html#jvms-3.12
+* https://docs.oracle.com/javase/specs/jvms/se8/html/jvms-3.html#jvms-3.13
+
 ## Filtering
 
 The identical blocks in exception handles should be merged blocks into a single one. Also probe information should be merged. For example if there are two branches A and B where A is covered in the normal case and B is covered in an exceptional case this should be reported as full branch coverage. 
