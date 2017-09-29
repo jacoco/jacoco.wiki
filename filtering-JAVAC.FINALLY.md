@@ -23,8 +23,8 @@ For this the Java compiler emits the code for the `finally` block multiple times
 
 This results in unexpected coverage results. E.g. a simple `if` statement within a `finally` block is reported as 4 branches.
 
-* https://docs.oracle.com/javase/specs/jvms/se8/html/jvms-3.html#jvms-3.12
-* https://docs.oracle.com/javase/specs/jvms/se8/html/jvms-3.html#jvms-3.13
+* https://docs.oracle.com/javase/specs/jvms/se9/html/jvms-3.html#jvms-3.12
+* https://docs.oracle.com/javase/specs/jvms/se9/html/jvms-3.html#jvms-3.13
 
 ## Filtering
 
