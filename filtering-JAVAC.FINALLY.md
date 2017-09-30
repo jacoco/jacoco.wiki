@@ -25,6 +25,7 @@ This results in unexpected coverage results. E.g. a simple `if` statement within
 
 * https://docs.oracle.com/javase/specs/jvms/se9/html/jvms-3.html#jvms-3.12
 * https://docs.oracle.com/javase/specs/jvms/se9/html/jvms-3.html#jvms-3.13
+* https://bugs.openjdk.java.net/browse/JDK-8180660
 
 ## Filtering
 
