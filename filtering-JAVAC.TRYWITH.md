@@ -28,6 +28,8 @@ Also note that in case of `return` from body ECJ won't generate `jump`s between 
 
 ## Filtering
 
+Uncovered corner cases - https://github.com/jacoco/jacoco/pull/500#issuecomment-296285412
+
 ## Source Example
 
 ## Bytecode Pattern
