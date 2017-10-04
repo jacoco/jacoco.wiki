@@ -1,4 +1,4 @@
-Kotlin supports lateinit properties which are particularly useful in situations, when constructor dependency injection is not available (e.g. using frameworks which support only field/method injection or on Android).
+Kotlin supports [lateinit properties](https://kotlinlang.org/docs/reference/properties.html#late-initialized-properties) which are particularly useful in situations, when constructor dependency injection is not available (e.g. using frameworks which support only field/method injection or on Android).
 
 Access to a lateinit property is done this way:
 ```
