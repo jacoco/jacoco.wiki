@@ -18,5 +18,5 @@ As you can see, under normal circumstances this part here will be always missed:
     LDC "wakeLock"
     INVOKESTATIC kotlin/jvm/internal/Intrinsics.throwUninitializedPropertyAccessException (Ljava/lang/String;)V
 ```
-In other words, IFNONNULL L2 else case always misses.
+In other words, `IFNONNULL L2` else case always misses.
 Perhaps it would be possible to exclude this assuming that no one uses throwUninitializedPropertyAccessException in their code.
