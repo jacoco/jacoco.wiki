@@ -104,3 +104,9 @@ The access flags reported by `ClassReader` does not include pseudo access flags 
 ## Filters based on a SCM changeset
 
 Filtering code coverage only for New and Modified lines on a specific branch can help to determine the coverage of a new feature before merging it on the "main/master/trunk" branch.
+
+## Testing
+
+Testing that filtering doesn't cause analysis failures can be done using Command Line Interface:
+
+    find ~/.m2 -type f -name "*.jar" -exec java -jar jacococli.jar report --quiet {} \;
