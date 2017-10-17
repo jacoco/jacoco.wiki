@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [Griffon](http://griffon-framework.org/)
 - [Apache Lucene and Solr](https://github.com/apache/lucene-solr)
 - [GraalVM](https://github.com/graalvm/graal)
 - [Sulong](https://github.com/graalvm/sulong)
