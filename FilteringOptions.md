@@ -22,7 +22,7 @@ Kotlin/Groovy/Scala/etc
 
 * [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
 * [SCALAC.CASE](filtering-SCALAC.CASE) - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
-* [GROOVYC.METHODS](filtering-GROOVYC.METHODS) - methods from GroovyObject - [WiP](https://github.com/jacoco/jacoco/pull/610)
+* [GROOVYC.METHODS](filtering-GROOVYC.METHODS) - methods from GroovyObject - [Done](https://github.com/jacoco/jacoco/pull/610) :white_check_mark:
 * [GROOVYC.ANNOTATIONS](filtering-GROOVYC.ANNOTATIONS) - methods from AST transformations
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
 * [KOTLIN.LATEINIT](filtering-KOTLIN.LATEINIT) - lateinit initialized checks
