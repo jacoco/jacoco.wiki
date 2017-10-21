@@ -12,7 +12,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements - [Done](https://github.com/jacoco/jacoco/pull/501) :white_check_mark:
 * [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted multiple times - [WiP](https://github.com/jacoco/jacoco/pull/604), [previous WiP](https://github.com/jacoco/jacoco/pull/521)
 * [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for enum types - [Done](https://github.com/jacoco/jacoco/pull/491) :white_check_mark:
-* [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created by the Java assert statement
+* [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created by the Java assert statement - [WiP](https://github.com/jacoco/jacoco/pull/613)
 * [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources in try-with-resources statements - [Done, except of some corner cases](https://github.com/jacoco/jacoco/pull/500) :white_check_mark:
 * [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches due to implementation with hashcode and equals comparison - [Done for javac](https://github.com/jacoco/jacoco/pull/596) :white_check_mark:, [WiP for ECJ](https://github.com/jacoco/jacoco/pull/496)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
