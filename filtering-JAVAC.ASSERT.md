@@ -3,6 +3,7 @@
 ## Related discussions
 
 * https://stackoverflow.com/a/41376332/244993
+* https://github.com/jacoco/jacoco/issues/324
 
 ## Description
 
