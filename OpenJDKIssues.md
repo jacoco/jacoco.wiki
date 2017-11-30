@@ -7,6 +7,7 @@ and we [actively test](https://travis-ci.org/jacoco/jacoco) every published Open
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
+| 2017-12-01 |                                                                 | Compiler in JDK 10-ea+33 misses to include entry in LineNumberTable for goto instruction of foreach loop
 | 2017-05-10 | [JDK-8180141](https://bugs.openjdk.java.net/browse/JDK-8180141) | Missing entry in LineNumberTable for break statement that jumps out of try-finally
 | 2017-04-20 | [JDK-8178997](https://bugs.openjdk.java.net/browse/JDK-8178997) | invokedynamic that bound to getstatic in a constructor of a class causes JVM crash
 | 2017-01-23 | [JDK-8173253](https://bugs.openjdk.java.net/browse/JDK-8173253) | Some assertions can't be disabled using "-disableassertions"
