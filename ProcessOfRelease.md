@@ -2,17 +2,17 @@
 
 2. modify versions in POMs
 
-3. commit (should be exactly 20 modified files, verify by `git st -s | wc -l` or `git show --stat`)
+3. commit (should be exactly 22 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
         git ci -a -m "Prepare release $releaseVersion"
 
 4. create tag
 
-        git tag -m "Release $releaseVersion" v$releaseVersion
+        git tag --sign -m "Release $releaseVersion" v$releaseVersion
 
 5. modify versions in POMs
 6. modify `org.jacoco.doc/docroot/doc/changes.html` (add "Trunk Build")
-7. commit (should be exactly 20 modified files, verify by `git st -s | wc -l` or `git show --stat`)
+7. commit (should be exactly 22 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
         git ci -a -m "Prepare for next development iteration"
 
@@ -39,6 +39,7 @@
    - org.jacoco.agent
    - org.jacoco.ant
    - org.jacoco.build
+   - org.jacoco.cli
    - org.jacoco.core
    - org.jacoco.report
    - jacoco
