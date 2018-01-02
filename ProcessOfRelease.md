@@ -34,7 +34,7 @@
 
 12. close staging repository ( https://oss.sonatype.org/ )
 
-13. verify staging repository, following artifacts should be available:
+13. verify staging repository, following artifacts should be available - http://www.jacoco.org/jacoco/trunk/doc/repo.html:
    - jacoco-maven-plugin
    - org.jacoco.agent
    - org.jacoco.ant
