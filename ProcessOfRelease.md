@@ -24,17 +24,13 @@
 
         mvn clean install
 
-10. push
-
-        git push --tags master
-
-11. deploy from tag
+10. deploy from tag
 
         mvn deploy -Prelease -Djdk.version=1.5
 
-12. close staging repository ( https://oss.sonatype.org/ )
+11. close staging repository ( https://oss.sonatype.org/ )
 
-13. verify staging repository, following artifacts should be available - http://www.jacoco.org/jacoco/trunk/doc/repo.html:
+12. verify staging repository, following artifacts should be available - http://www.jacoco.org/jacoco/trunk/doc/repo.html:
    - jacoco-maven-plugin
    - org.jacoco.agent
    - org.jacoco.ant
@@ -44,7 +40,11 @@
    - org.jacoco.report
    - jacoco
 
-14. release staging repository
+13. release staging repository
+
+14. push
+
+        git push --tags master
 
 15. update site
 
