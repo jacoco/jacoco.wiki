@@ -1,4 +1,4 @@
-> **This page discusses a not yet available feature!**
+> **This wiki is primarily used by JaCoCo developers to analyze and design new features. For users please see the latest [documentation](http://www.jacoco.org/jacoco/).**
 
 The JaCoCo Analyzer should allow to hook-in filters, that filters synthetic compiler constructs or code, that should not be considered for code coverage. This page is a collection of filters that might be useful.
 
