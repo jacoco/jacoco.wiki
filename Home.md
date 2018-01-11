@@ -10,6 +10,7 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 
 ### Developer Documentation
 
+* [Filtering Options](FilteringOptions)
 * [Execution Data File Versions](ExecFileVersions)
 * [OpenJDK Issues](OpenJDKIssues)
 * [Process of Release](ProcessOfRelease)
@@ -20,5 +21,4 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 
 ### New Feature (experimental, not released)
 
-* [Filtering Options](FilteringOptions)
 * [CharacterRangeTable](CharacterRangeTable)
