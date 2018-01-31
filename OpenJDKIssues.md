@@ -22,4 +22,4 @@ and we [actively test](https://travis-ci.org/jacoco/jacoco) every published Open
 | 2015-05-15 | [JDK-8080555](https://bugs.openjdk.java.net/browse/JDK-8080555) | Different bytecode between JDK8u45 and JDK8u60-ea-b12
 | 2015-05-15 | [JDK-8073658](https://bugs.openjdk.java.net/browse/JDK-8073658) | Invalid annotations in bridge methods
 | 2015-01-22 | [JDK-8071444](https://bugs.openjdk.java.net/browse/JDK-8071444) | Annotation of argument of enum constructor causes failure of compilation
-| 2013-07-16 | [JDK-8020689](https://bugs.openjdk.java.net/browse/JDK-8020689) | Missing LineNumberTable entries in compiled class files
+| 2013‑07‑16 | [JDK‑8020689](https://bugs.openjdk.java.net/browse/JDK-8020689) | Missing LineNumberTable entries in compiled class files
