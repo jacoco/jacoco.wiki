@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [Apache Kafka](http://kafka.apache.org/)
 - [PMD](https://pmd.github.io/)
 - [Golo](http://golo-lang.org/)
 - [ASM](https://gitlab.ow2.org/asm/asm)
