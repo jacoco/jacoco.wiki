@@ -8,7 +8,7 @@ Filters implemented in version 0.8.0 are enabled unconditionally and take place 
 
 For technical reasons the Java compiler sometimes creates additional byte code, that seems to have no relation to the source code. Highlighting such code in coverage reports is confusing and therefore should be filtered out.
 
-* [JAVAC.SYNTHCLASS](filtering-JAVAC.SYNTHCLASS) - synthetic classes - [WiP](https://github.com/jacoco/jacoco/pull/668)
+* :white_check_mark: [JAVAC.SYNTHCLASS](filtering-JAVAC.SYNTHCLASS) - synthetic classes - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/668)
 * :white_check_mark: [JAVAC.SYNTHMETH](filtering-JAVAC.SYNTHMETH) - synthetic methods - Done
 * [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals
 * :white_check_mark: [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/501)
