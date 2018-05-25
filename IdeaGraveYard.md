@@ -4,3 +4,8 @@ During implementation design we often come up with new ideas which do finally no
 But will dramatically increase size of constant pool.
 https://twitter.com/_godin_/status/889089219309821952
 
+
+### Use `javax.annotation.Generated` to exclude generated Code from reports
+But this annotation has `SOURCE` retention and is therefore not available in class files.
+
+
