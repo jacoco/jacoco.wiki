@@ -29,6 +29,7 @@ Kotlin/Groovy/Scala/etc
 * [GROOVYC.ANNOTATIONS](filtering-GROOVYC.ANNOTATIONS) - methods from AST transformations
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
 * [KOTLIN.LATEINIT](filtering-KOTLIN.LATEINIT) - lateinit initialized checks
+* Kotlin `when` expression with `sealed` classes - https://github.com/jacoco/jacoco/issues/704
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
