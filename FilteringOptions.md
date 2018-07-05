@@ -28,7 +28,7 @@ Kotlin/Groovy/Scala/etc
 * :white_check_mark: [GROOVYC.METHODS](filtering-GROOVYC.METHODS) - methods from GroovyObject - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/610)
 * [GROOVYC.ANNOTATIONS](filtering-GROOVYC.ANNOTATIONS) - methods from AST transformations
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
-* [KOTLIN.LATEINIT](filtering-KOTLIN.LATEINIT) - lateinit initialized checks
+* [KOTLIN.LATEINIT](filtering-KOTLIN.LATEINIT) - lateinit initialized checks - [WiP|https://github.com/jacoco/jacoco/pull/707]
 * Kotlin `when` expression with `sealed` classes - https://github.com/jacoco/jacoco/issues/704
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
