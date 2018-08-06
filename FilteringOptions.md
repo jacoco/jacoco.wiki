@@ -10,7 +10,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 
 * :white_check_mark: [JAVAC.SYNTHCLASS](filtering-JAVAC.SYNTHCLASS) - synthetic classes - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/668)
 * :white_check_mark: [JAVAC.SYNTHMETH](filtering-JAVAC.SYNTHMETH) - synthetic methods - Done
-* [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals
+* [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals (<= Java 1.4)
 * :white_check_mark: [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/501)
 * :white_check_mark: [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted multiple times - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/604), [previous WiP](https://github.com/jacoco/jacoco/pull/521)
 * :white_check_mark: [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for enum types - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/491)
