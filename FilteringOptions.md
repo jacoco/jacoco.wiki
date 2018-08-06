@@ -30,9 +30,9 @@ Kotlin/Groovy/Scala/etc
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
 * :white_check_mark: [KOTLIN.LATEINIT](filtering-KOTLIN.LATEINIT) - lateinit initialized checks - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/707)
 * Kotlin `when` expressions
-** with `sealed class`es - [WiP](https://github.com/jacoco/jacoco/pull/721)
-** with `enum`s
-** with `String`s
+  * with `sealed class`es - [WiP](https://github.com/jacoco/jacoco/pull/721)
+  * with `enum`s
+  * with `String`s
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
