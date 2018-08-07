@@ -93,7 +93,7 @@ Godin: what this example demonstrates? To me seems that generated class has no e
 
 ===
 
-Constructor of anonymous classes when compiled with ECJ contains reference to a first line of source code:
+Constructor of anonymous classes when compiled with ECJ 3.12.3 contains reference to a first line of source code:
 
     package org.example;
     class Fun {
