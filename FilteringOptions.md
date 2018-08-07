@@ -114,6 +114,7 @@ Filtering code coverage only for New and Modified lines on a specific branch can
 
 ## Testing
 
-Testing that filtering doesn't cause analysis failures can be done using Command Line Interface:
+Testing that filtering doesn't cause analysis failures can be done using [Command Line Interface](https://www.jacoco.org/jacoco/trunk/doc/cli.html):
 
-    find ~/.m2 -type f -name "*.jar" -exec java -jar jacococli.jar report --quiet --classfiles {} \; 
+    find ~/.m2 -type f -name "*.jar" -exec \
+        java -jar jacococli.jar report --quiet --classfiles {} \; 
