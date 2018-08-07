@@ -103,6 +103,7 @@ Constructor of anonymous classes when compiled with ECJ 3.12.3 contains referenc
       }
     }
 
+Seems that this was fixed in ECJ 3.14.0
 
 ## Pitfalls
 
