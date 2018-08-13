@@ -31,7 +31,7 @@ Kotlin/Groovy/Scala/etc
 * :white_check_mark: [KOTLIN.LATEINIT](filtering-KOTLIN.LATEINIT) - lateinit initialized checks - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/707)
 * Kotlin `when` expressions
   * :white_check_mark: that list all cases of `sealed class` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
-  * that list all cases of `enum`
+  * that list all cases of `enum` - [WiP in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
   * with `String`s
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
