@@ -32,7 +32,7 @@ Kotlin/Groovy/Scala/etc
 * Kotlin `when` expressions
   * :white_check_mark: that list all cases of `sealed class` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
   * that list all cases of `enum` - [WiP in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
-  * with `String`s
+  * with `String` - [WiP](https://github.com/jacoco/jacoco/pull/737)
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
