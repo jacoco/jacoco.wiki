@@ -19,6 +19,7 @@ For technical reasons the Java compiler sometimes creates additional byte code, 
 * :white_check_mark: [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches due to implementation with hashcode and equals comparison - [Done for javac in 0.8.0](https://github.com/jacoco/jacoco/pull/596), [improved in 0.8.2](https://github.com/jacoco/jacoco/pull/730), [Done for ECJ in 0.8.2](https://github.com/jacoco/jacoco/pull/735), [previous WiP for ECJ](https://github.com/jacoco/jacoco/pull/496)
 * :white_check_mark: empty constructor without parameters in enum - [Done in 0.8.1](https://github.com/jacoco/jacoco/pull/649)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
+* [Exhaustive switch-expression](https://github.com/jacoco/jacoco/issues/771)
 
 Kotlin/Groovy/Scala/etc
 
