@@ -35,6 +35,7 @@ Kotlin/Groovy/Scala/etc
   * that list all cases of `enum` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
   * with `String` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
 * :white_check_mark: Kotlin `as` operator - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
+* Kotlin default arguments should not be filtered out - [WiP](https://github.com/jacoco/jacoco/pull/774)
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
