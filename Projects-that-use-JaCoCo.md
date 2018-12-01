@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [picocli](https://github.com/remkop/picocli)
 - [Spock Framework](http://spockframework.org/)
 - [JUnit](https://junit.org/)
 - [Apache Kafka](http://kafka.apache.org/)
