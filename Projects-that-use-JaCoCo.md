@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [asciidoctor-maven-plugin](https://github.com/asciidoctor/asciidoctor-maven-plugin)
 - [asciidoctor-gradle-plugin](https://github.com/asciidoctor/asciidoctor-gradle-plugin)
 - [picocli](https://github.com/remkop/picocli)
 - [Spock Framework](http://spockframework.org/)
