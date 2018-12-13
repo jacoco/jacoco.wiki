@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [http4k](https://github.com/http4k/http4k)
 - [asciidoctor-maven-plugin](https://github.com/asciidoctor/asciidoctor-maven-plugin)
 - [asciidoctor-gradle-plugin](https://github.com/asciidoctor/asciidoctor-gradle-plugin)
 - [picocli](https://github.com/remkop/picocli)
