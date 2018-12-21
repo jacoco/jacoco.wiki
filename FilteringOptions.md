@@ -67,6 +67,8 @@ Filtering out methods and classes based on attributes much like [.NET does it](h
       ...
     }
 
+* :white_check_mark: Classes and methods annotated with runtime visible and invisible annotation whose simple name is `Generated` are filtered out during generation of report - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/731)
+
 ## Filters based on excludes configuration
 
 ~~Agent "excludes" property should manage the '#' separator to exclude some members.~~
