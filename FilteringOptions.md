@@ -51,12 +51,13 @@ Kotlin/Groovy/Scala/etc
 
 Filters might parse source code to find lines with with special tags like
 
-
     } catch (SomeException e) {
       dohandle(e); // $COVERAGE-IGNORE$
     }
 
 In such a case all blocks overlapping with the tagged line could be ignored.
+
+> As of today JaCoCo core only works on class files, there is no source processing. This would require a major rework of the architecture and adds additional configuration hassles.
 
 ### Annotation-Based Filtering
 
