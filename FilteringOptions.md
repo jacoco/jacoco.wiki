@@ -72,14 +72,13 @@ Filtering out methods and classes based on attributes much like [.NET does it](h
 
 ## Filters based on excludes configuration
 
-~~Agent "excludes" property should manage the '#' separator to exclude some members.~~
-
-**No**, citing [a comment that explains why](https://github.com/jacoco/jacoco/issues/15#issuecomment-285302964):
-> The agent always instruments all methods. Whether a method is included in the coverage report is a plain decision at analysis time. If we would adjust instrumentation in addition, we would need to always configure both places (agent and analysis) always the exact way. Note: Exec files do not come with any meta information about the probes. Probes are derived from the structure of the class file only. Therefore this process must create the same results at instrumentation and analysis time.
+Agent "excludes" property should manage the '#' separator to exclude some members.
 
     com.sample.MyEnum#valueOf(String)
     com.sample.MyEnum#valueOf(*)
     com.sample.MyEnum#values()
+
+> As of today the filter parameters have inconsistent semantics. For report generation they apply on files only. See [issue #34](https://github.com/jacoco/jacoco/issues/34). 
 
 # Examples
 
