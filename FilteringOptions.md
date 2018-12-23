@@ -26,7 +26,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 ### Kotlin
 
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
-* :white_check_mark: [KOTLIN.LATEINIT](filtering-KOTLIN.LATEINIT) - lateinit initialized checks - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/707)
+* :white_check_mark: [`lateinit` initialized checks](filtering-KOTLIN.LATEINIT) - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/707)
 * :white_check_mark: `when` expressions
   * that list all cases of `sealed class` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
   * that list all cases of `enum` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
