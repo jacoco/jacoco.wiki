@@ -37,6 +37,7 @@ Kotlin/Groovy/Scala/etc
 * :white_check_mark: Kotlin `as` operator - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
 * :white_check_mark: Kotlin default arguments should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
 * :white_check_mark: Kotlin coroutines - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/802)
+* Kotlin `private` `suspend` functions should not be filtered out - [ToDo](https://github.com/jacoco/jacoco/issues/804)
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
