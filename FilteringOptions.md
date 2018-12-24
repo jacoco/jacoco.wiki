@@ -19,7 +19,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created for `assert` statement - [WiP](https://github.com/jacoco/jacoco/pull/613)
 * :white_check_mark: [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources in try-with-resources statements - [Done in 0.8.0, except of some corner cases](https://github.com/jacoco/jacoco/pull/500)
 * :white_check_mark: [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches for `String` in `switch` due to implementation with `hashCode` and `equals` comparison - [Done for javac in 0.8.0](https://github.com/jacoco/jacoco/pull/596), [improved in 0.8.2](https://github.com/jacoco/jacoco/pull/730), [Done for ECJ in 0.8.2](https://github.com/jacoco/jacoco/pull/735), [previous WiP for ECJ](https://github.com/jacoco/jacoco/pull/496)
-* :white_check_mark: empty constructor without parameters in enum - [Done in 0.8.1](https://github.com/jacoco/jacoco/pull/649)
+* :white_check_mark: empty constructor without parameters in `enum`s - [Done in 0.8.1](https://github.com/jacoco/jacoco/pull/649)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
 * [Exhaustive switch-expression](https://github.com/jacoco/jacoco/issues/771)
 
