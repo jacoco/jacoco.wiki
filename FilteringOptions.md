@@ -34,7 +34,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: `as` operator - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
 * :white_check_mark: default arguments should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
 * :white_check_mark: coroutines - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/802)
-* `private` `suspend` functions should not be filtered out - [ToDo](https://github.com/jacoco/jacoco/issues/804)
+* `suspend` functions should not be filtered out - [ToDo](https://github.com/jacoco/jacoco/issues/804)
 
 ### Groovy/Scala/etc
 
