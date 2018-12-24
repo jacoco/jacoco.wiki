@@ -15,7 +15,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals (<= Java 1.4)
 * :white_check_mark: [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/501)
 * :white_check_mark: [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted multiple times - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/604), [previous WiP](https://github.com/jacoco/jacoco/pull/521)
-* :white_check_mark: [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for enum types - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/491)
+* :white_check_mark: [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for `enum` types - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/491)
 * [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created for `assert` statement - [WiP](https://github.com/jacoco/jacoco/pull/613)
 * :white_check_mark: [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources in try-with-resources statements - [Done in 0.8.0, except of some corner cases](https://github.com/jacoco/jacoco/pull/500)
 * :white_check_mark: [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches for `String` in `switch` due to implementation with `hashCode` and `equals` comparison - [Done for javac in 0.8.0](https://github.com/jacoco/jacoco/pull/596), [improved in 0.8.2](https://github.com/jacoco/jacoco/pull/730), [Done for ECJ in 0.8.2](https://github.com/jacoco/jacoco/pull/735), [previous WiP for ECJ](https://github.com/jacoco/jacoco/pull/496)
