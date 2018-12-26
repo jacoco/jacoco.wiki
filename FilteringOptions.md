@@ -82,7 +82,7 @@ Remark: A `Generated` annotation should only be used for code actually generated
 
 ## Filters based on excludes configuration
 
-The `excludes` property of the report goals/tasks may interpret the '#' separator to exclude members:
+The `excludes` property of the report goals/tasks may interpret the `#` separator to exclude members:
 
     com.sample.MyEnum#valueOf(String)
     com.sample.MyEnum#valueOf(*)
