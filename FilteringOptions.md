@@ -37,7 +37,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
 * :white_check_mark: inlined instructions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
 * :white_check_mark: suspending lambdas - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/802), [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803)
-* suspending functions - [WiP](https://github.com/jacoco/jacoco/pull/809)
+* :white_check_mark: suspending functions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/809)
 * :white_check_mark: `suspend` functions should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/issues/804)
 
 ### Groovy/Scala/etc
