@@ -31,7 +31,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * that list all cases of `sealed class` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
   * that list all cases of `enum` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
   * with `String` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
-* :white_check_mark: `as` operator - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
+* :white_check_mark: "unsafe" cast operator (`as`) - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
 * not-null assertion operator (`!!`) - [WiP](https://github.com/jacoco/jacoco/pull/802)
 * :white_check_mark: default arguments should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
