@@ -5,7 +5,7 @@ This page deals with the issues in supporting JVM languages in Eclipse that are 
 * The IDE tooling for Groovy is quite advanced
 * Mixed Java and Groovy projects are possible
 * Split isn't by package fragment root, but by individual class (a package can contain Groovy and Java code at the same time)
-* There is no Groovy compiler, so I assume groovy asks JDT to compile the code
+* ~There is no Groovy compiler, so I assume groovy asks JDT to compile the code~
 * Groovy tooling depends on JDT (so a Groovy project *is* a Java project)
 * Groovy types appear as part of the Java Model
 * Groovy Compilation Units (source files) do have their own type, but methods, classes, etc re-use JDT classes
