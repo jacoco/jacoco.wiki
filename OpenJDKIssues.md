@@ -7,6 +7,7 @@ and we [actively test](https://travis-ci.org/jacoco/jacoco) every published Open
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
+| 2019-01-14 | [JDK-8216970](https://bugs.openjdk.java.net/browse/JDK-8216970) | Condy causes JVM crash
 | 2017-12-12 | [JDK-8193449](https://bugs.openjdk.java.net/browse/JDK-8193449) | Fix for JDK-8192885 resulted in extra entry in LineNumberTable
 | 2017-12-01 | [JDK-8192885](https://bugs.openjdk.java.net/browse/JDK-8192885) | Compiler in JDK 10-ea+33 misses to include entry in LineNumberTable for goto instruction of foreach loop
 | 2017-05-10 | [JDK-8180141](https://bugs.openjdk.java.net/browse/JDK-8180141) | Missing entry in LineNumberTable for break statement that jumps out of try-finally
