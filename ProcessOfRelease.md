@@ -2,7 +2,7 @@
 
 2. modify versions in POMs from SNAPSHOT to `$releaseVersion`
 
-3. commit (should be exactly 27 modified files, verify by `git st -s | wc -l` or `git show --stat`)
+3. commit (should be exactly 28 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
         git ci -a -m "Prepare release $releaseVersion"
 
@@ -12,7 +12,7 @@
 
 5. modify versions in POMs to next SNAPSHOT
 6. modify `org.jacoco.doc/docroot/doc/changes.html` (add "Trunk Build")
-7. commit (should be exactly 27 modified files, verify by `git st -s | wc -l` or `git show --stat`)
+7. commit (should be exactly 28 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
         git ci -a -m "Prepare for next development iteration"
 
