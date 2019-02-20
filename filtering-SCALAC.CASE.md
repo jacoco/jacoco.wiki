@@ -34,5 +34,8 @@ public Foo Foo$.apply(int,java.lang.String)
 public scala.Option Foo$.unapply(Foo)
 ```
 
-These can be recognized by the fact that they are emitted on a single line, which is the same as the one of the constructors.
-The auto-generated methods that have the same line number as a constructor can be removed using the SCALAC.MIXIN filter. The other auto-generated methods will be either "curried()" or "tupled()" (neither of which is emitted with a source line number) or will follow the pattern "(\w|$)+$default$\d+". Currently the filter in use in the jacoco-scala-maven-plugin (https://github.com/timezra/jacoco-scala-maven-plugin) can be used as a reference.
+[@retronym](https://github.com/retronym): These can be recognized by the fact that they are emitted on a single line, which is the same as the one of the constructors.
+
+[@timezra](https://github.com/timezra): The auto-generated methods that have the same line number as a constructor can be removed using the SCALAC.MIXIN filter. The other auto-generated methods will be either "curried()" or "tupled()" (neither of which is emitted with a source line number) or will follow the pattern "(\w|$)+$default$\d+". Currently the filter in use in the jacoco-scala-maven-plugin (https://github.com/timezra/jacoco-scala-maven-plugin) can be used as a reference.
+
+⚠️ [@Godin](https://github.com/Godin): line numbers are not totally reliable, because their generation can be disabled, which will lead to inconsistency between reports created with and without debug information.
