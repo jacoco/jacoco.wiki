@@ -36,8 +36,8 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: default arguments should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
 * :white_check_mark: inlined instructions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
-* :white_check_mark: suspending lambdas - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/802), [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803)
-* :white_check_mark: suspending functions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/809)
+* :white_check_mark: suspending lambdas - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/802), [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803), [:exclamation: requires update for Kotlin 1.3.30 because of KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
+* :white_check_mark: suspending functions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/809), [:exclamation: requires update for Kotlin 1.3.30 because of KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
 * :white_check_mark: `suspend` functions should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/issues/804)
 * anonymous classes for callable references - [WiP](https://github.com/jacoco/jacoco/issues/791), see https://youtrack.jetbrains.com/issue/KT-28453
 
