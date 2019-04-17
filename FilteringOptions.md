@@ -39,7 +39,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: suspending lambdas - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/802), [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803), [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849)  for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
 * :white_check_mark: suspending functions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/809), [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
 * :white_check_mark: `suspend` functions should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/issues/804)
-* anonymous classes for callable references - [WiP](https://github.com/jacoco/jacoco/issues/791), see https://youtrack.jetbrains.com/issue/KT-28453
+* :white_check_mark: anonymous classes for callable references - [KT-28453](https://youtrack.jetbrains.com/issue/KT-28453) [fixed](https://github.com/jacoco/jacoco/issues/791) in Kotlin 1.3.30
 
 ### Groovy/Scala/etc
 
