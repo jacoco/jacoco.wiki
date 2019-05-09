@@ -2,6 +2,8 @@
 
 2. modify versions in POMs from SNAPSHOT to `$releaseVersion`
 
+        mvn versions:set -DgenerateBackupPoms=false -DprocessAllModules -DnewVersion=$releaseVersion
+
 3. commit (should be exactly 28 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
         git ci -a -m "Prepare release $releaseVersion"
