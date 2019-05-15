@@ -34,6 +34,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: "unsafe" cast operator (`as`) - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
 * :white_check_mark: not-null assertion operator (`!!`) - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/815)
 * :white_check_mark: default arguments should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
+* default arguments in `open` functions - [ToDo](https://github.com/jacoco/jacoco/issues/882)
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
 * :white_check_mark: inlined instructions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
 * :white_check_mark: suspending lambdas - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/802), [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803), [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849)  for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
