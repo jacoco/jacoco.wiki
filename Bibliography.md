@@ -1,6 +1,6 @@
 ## Papers
 
-* [McCabe, "Structured Testing: A Testing Methodology Using the Cyclomatic Complexity Metric", NIST, 1996](http://hissa.nist.gov/HHRFdata/Artifacts/ITLdoc/235/sttoc.htm Watson)
+* [McCabe, "Structured Testing: A Testing Methodology Using the Cyclomatic Complexity Metric", NIST, 1996](http://www.mccabe.com/pdf/mccabe-nist235r.pdf)
 * [Jan Wloka, Barbara Ryder, Frank Tip, and Xiaoxia Ren, "Safe-Commit Analysis to Facilitate Team Software Development"](https://www.researchgate.net/publication/221554547_Safe-commit_analysis_to_facilitate_team_software_development/download)
 * [Henderson-Sellers, Tegarden, "The theoretical extension of two versions of cyclomatic complexity to multiple entry/exit modules"](http://www.acis.pamplin.vt.edu/faculty/tegarden/wrk-pap/SQJ.PDF)
 
