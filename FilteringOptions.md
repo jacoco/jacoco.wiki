@@ -33,7 +33,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * with `String` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
 * :white_check_mark: "unsafe" cast operator (`as`) - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
 * :white_check_mark: not-null assertion operator (`!!`) - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/815)
-* :white_check_mark: default arguments should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
+* :white_check_mark: default arguments should not be filtered out - [Done in 0.8.3 for functions](https://github.com/jacoco/jacoco/pull/774), [improved in 0.8.5 for open function](https://github.com/jacoco/jacoco/pull/887), [WiP in 0.8.5 for constructors](https://github.com/jacoco/jacoco/pull/888)
 * default arguments in `open` functions - [WiP](https://github.com/jacoco/jacoco/pull/887)
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
 * :white_check_mark: inlined instructions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
