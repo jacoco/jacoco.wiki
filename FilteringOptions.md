@@ -34,7 +34,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: "unsafe" cast operator (`as`) - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
 * :white_check_mark: not-null assertion operator (`!!`) - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/815)
 * :white_check_mark: default arguments in functions should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
-* default arguments in constructors should not be filtered out - [WiP in 0.8.5](https://github.com/jacoco/jacoco/pull/888)
+* default arguments in constructors should not be filtered out - [Done in 0.8.5](https://github.com/jacoco/jacoco/pull/888)
 * :white_check_mark: default arguments in `open` functions - [Done in 0.8.5](https://github.com/jacoco/jacoco/pull/887)
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
 * :white_check_mark: inlined instructions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
