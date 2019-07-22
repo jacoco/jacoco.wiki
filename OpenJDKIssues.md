@@ -7,6 +7,7 @@ and we [actively test](https://travis-ci.org/jacoco/jacoco) every published Open
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
+| 2019-07-22 | [JDK-8228485](https://bugs.openjdk.java.net/browse/JDK-8228485) | JVM crashes when bootstrap method for condy triggers loading of class whose static initializer throws exception
 | 2019-01-14 | [JDK-8216970](https://bugs.openjdk.java.net/browse/JDK-8216970) | Condy causes JVM crash
 | 2017-12-12 | [JDK-8193449](https://bugs.openjdk.java.net/browse/JDK-8193449) | Fix for JDK-8192885 resulted in extra entry in LineNumberTable
 | 2017-12-01 | [JDK-8192885](https://bugs.openjdk.java.net/browse/JDK-8192885) | Compiler in JDK 10-ea+33 misses to include entry in LineNumberTable for goto instruction of foreach loop
