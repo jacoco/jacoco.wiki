@@ -14,3 +14,8 @@ This annotation has `SOURCE` retention and is therefore not available in class f
 
 Will be [impossible to use version of JaCoCo which is result of the build for JaCoCo itself](https://github.com/jacoco/jacoco/issues/312#issuecomment-282526475).
 Seems possible with Gradle because of smaller granularity of tasks and dependencies between them.
+
+
+### Ignore file lock
+
+https://groups.google.com/d/msg/jacoco/CR6ujwppu4Y/IEB9YIwXCAAJ
