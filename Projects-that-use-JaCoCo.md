@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [StreamEx](https://github.com/amaembo/streamex)
 - [MyBatis](https://github.com/mybatis/mybatis-3)
 - [mockk](https://github.com/mockk/mockk)
 - [http4k](https://github.com/http4k/http4k)
