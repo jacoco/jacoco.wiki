@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [AssertJ](https://github.com/joel-costigliola/assertj-core)
 - [StreamEx](https://github.com/amaembo/streamex)
 - [SpotBugs](https://github.com/spotbugs/spotbugs)
 - [MyBatis](https://github.com/mybatis/mybatis-3)
