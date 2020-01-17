@@ -25,6 +25,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 
 ### Kotlin
 
+* :white_check_mark: methods without line numbers, e.g. `equals` and `hashCode` in `data class`es - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/689)
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
 * :white_check_mark: [`lateinit` initialized checks](filtering-KOTLIN.LATEINIT) - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/707)
 * :white_check_mark: `when` expressions
