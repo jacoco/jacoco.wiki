@@ -45,7 +45,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: `suspend` functions should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/issues/804)
 * :white_check_mark: anonymous classes for callable references - [KT-28453](https://youtrack.jetbrains.com/issue/KT-28453) [fixed](https://github.com/jacoco/jacoco/issues/791) in Kotlin 1.3.30
 * :white_check_mark: bridge methods not marked as synthetic - [Done in 0.8.6](https://github.com/jacoco/jacoco/pull/1010)
-* [methods generated for non-overridden non-abstract methods of interfaces](https://github.com/jacoco/jacoco/issues/905)
+* methods generated for non-overridden non-abstract methods of interfaces - [WiP in 0.8.6](https://github.com/jacoco/jacoco/pull/1012)
 
 ### Groovy
 
