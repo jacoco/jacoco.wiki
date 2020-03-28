@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [Netty](https://github.com/netty/netty)
 - [docker-java](https://github.com/docker-java/docker-java)
 - [AssertJ](https://github.com/joel-costigliola/assertj-core)
 - [StreamEx](https://github.com/amaembo/streamex)
