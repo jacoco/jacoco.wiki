@@ -9,6 +9,8 @@ and we [actively test](https://travis-ci.org/jacoco/jacoco) every published Open
 |------------|-----------------------------------------------------------------|---------
 | 2020-04-24 | [JDK-8243574](https://bugs.openjdk.java.net/browse/JDK-8243574) | java.lang.invoke.InvokerBytecodeGenerator.ClassData should be package-private
 | 2020-01-20 | [JDK-8237528](https://bugs.openjdk.java.net/browse/JDK-8237528) | Inefficient compilation of Pattern Matching for instanceof
+| 2019-12-19 | [JDK-8236251](https://bugs.openjdk.java.net/browse/JDK-8236251) | ARM32: build failure after JDK-8234794
+| 2019-11-26 | [JDK-8234945](https://bugs.openjdk.java.net/browse/JDK-8234945) | Build on arm32 broken since changeset 57111:dff8053bdb74
 | 2019-07-22 | [JDK-8228485](https://bugs.openjdk.java.net/browse/JDK-8228485) | JVM crashes when bootstrap method for condy triggers loading of class whose static initializer throws exception
 | 2019-01-14 | [JDK-8216970](https://bugs.openjdk.java.net/browse/JDK-8216970) | Condy causes JVM crash
 | 2017-12-12 | [JDK-8193449](https://bugs.openjdk.java.net/browse/JDK-8193449) | Fix for JDK-8192885 resulted in extra entry in LineNumberTable
