@@ -7,6 +7,7 @@ and we [actively test](https://travis-ci.org/jacoco/jacoco) every published Open
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
+| 2020-05-15 | [JDK-8245070](https://bugs.openjdk.java.net/browse/JDK-8245070) | 32-bit builds are broken after JDK-8242524
 | 2020-04-24 | [JDK-8243574](https://bugs.openjdk.java.net/browse/JDK-8243574) | java.lang.invoke.InvokerBytecodeGenerator.ClassData should be package-private
 | 2020-01-20 | [JDK-8237528](https://bugs.openjdk.java.net/browse/JDK-8237528) | Inefficient compilation of Pattern Matching for instanceof
 | 2019-12-19 | [JDK-8236251](https://bugs.openjdk.java.net/browse/JDK-8236251) | ARM32: build failure after JDK-8234794
