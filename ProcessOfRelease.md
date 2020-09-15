@@ -1,4 +1,4 @@
-1. modify `org.jacoco.doc/docroot/doc/changes.html` (replace "Trunk Build" by "Release")
+1. modify `org.jacoco.doc/docroot/doc/changes.html` (replace "Snapshot Build" by "Release")
 
 2. modify versions in POMs from SNAPSHOT to `$releaseVersion`
 
