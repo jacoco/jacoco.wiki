@@ -10,42 +10,55 @@ For technical reasons compilers sometime create additional byte code, that seems
 
 ### Java
 
-* :white_check_mark: [JAVAC.SYNTHCLASS](filtering-JAVAC.SYNTHCLASS) - synthetic classes - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/668)
-* :white_check_mark: [JAVAC.SYNTHMETH](filtering-JAVAC.SYNTHMETH) - synthetic methods - Done
+* :white_check_mark: [JAVAC.SYNTHCLASS](filtering-JAVAC.SYNTHCLASS) - synthetic classes - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/668)
+* :white_check_mark: [JAVAC.SYNTHMETH](filtering-JAVAC.SYNTHMETH) - synthetic methods - implemented
 * [JAVAC.CLASS](filtering-JAVAC.CLASS) - try/catch blocks for class literals (<= Java 1.4)
-* :white_check_mark: [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/501)
-* :white_check_mark: [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted multiple times - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/604), [previous WiP](https://github.com/jacoco/jacoco/pull/521)
-* :white_check_mark: [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for `enum` types - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/491)
+* :white_check_mark: [JAVAC.SYNC](filtering-JAVAC.SYNC) - release lock code in synchronized statements - [implemented in 0.8.0](https://github.com/jacoco/jacoco/pull/501)
+* :white_check_mark: [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted multiple times - [implemented in 0.8.0](https://github.com/jacoco/jacoco/pull/604), [previous WiP](https://github.com/jacoco/jacoco/pull/521)
+* :white_check_mark: [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for `enum` types - [implemented in 0.8.0](https://github.com/jacoco/jacoco/pull/491)
 * [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created for `assert` statement - [WiP](https://github.com/jacoco/jacoco/pull/613)
-* :white_check_mark: [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources in try-with-resources statements - [Done in 0.8.0, except of some corner cases](https://github.com/jacoco/jacoco/pull/500)
-* :white_check_mark: [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches for `String` in `switch` due to implementation with `hashCode` and `equals` comparison - [Done for javac in 0.8.0](https://github.com/jacoco/jacoco/pull/596), [improved in 0.8.2](https://github.com/jacoco/jacoco/pull/730), [Done for ECJ in 0.8.2](https://github.com/jacoco/jacoco/pull/735), [previous WiP for ECJ](https://github.com/jacoco/jacoco/pull/496)
-* :white_check_mark: empty constructor without parameters in `enum`s - [Done in 0.8.1](https://github.com/jacoco/jacoco/pull/649)
+* :white_check_mark: [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources in try-with-resources statements - [implemented in 0.8.0, except of some corner cases](https://github.com/jacoco/jacoco/pull/500)
+* :white_check_mark: [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches for `String` in `switch` due to implementation with `hashCode` and `equals` comparison
+  * [implemented for javac in 0.8.0](https://github.com/jacoco/jacoco/pull/596)
+  * [improved in 0.8.2](https://github.com/jacoco/jacoco/pull/730)
+  * [implemented for ECJ in 0.8.2](https://github.com/jacoco/jacoco/pull/735), [previous WiP for ECJ](https://github.com/jacoco/jacoco/pull/496)
+* :white_check_mark: empty constructor without parameters in `enum`s - [implemented in 0.8.1](https://github.com/jacoco/jacoco/pull/649)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
 * [Exhaustive switch-expression](https://github.com/jacoco/jacoco/issues/771)
-* :white_check_mark: `toString`, `hashCode` and `equals` in [records](https://openjdk.java.net/jeps/359) - [Done in 0.8.6](https://github.com/jacoco/jacoco/issues/990)
+* :white_check_mark: `toString`, `hashCode` and `equals` in [records](https://openjdk.java.net/jeps/359) - [implemented in 0.8.6](https://github.com/jacoco/jacoco/issues/990)
 
 ### Kotlin
 
-* :white_check_mark: methods without line numbers, e.g. `equals` and `hashCode` in `data class`es - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/689)
+* :white_check_mark: methods without line numbers, e.g. `equals` and `hashCode` in `data class`es - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/689)
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
-* :white_check_mark: [`lateinit` initialized checks](filtering-KOTLIN.LATEINIT) - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/707)
+* :white_check_mark: [`lateinit` initialized checks](filtering-KOTLIN.LATEINIT) - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/707)
 * :white_check_mark: `when` expressions
-  * that list all cases of `sealed class` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
-  * that list all cases of `enum` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
-  * with `String` - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
-* :white_check_mark: "unsafe" cast operator (`as`) - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/761), [WiP update in 0.8.7 for Kotlin 1.4.0](https://github.com/jacoco/jacoco/pull/1143)
-* :white_check_mark: not-null assertion operator (`!!`) - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/815)
-* :white_check_mark: default arguments in functions should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
-* :white_check_mark: default arguments in constructors should not be filtered out - [Done in 0.8.5](https://github.com/jacoco/jacoco/pull/888)
-* :white_check_mark: default arguments in `open` functions - [Done in 0.8.5](https://github.com/jacoco/jacoco/pull/887)
+  * that list all cases of `sealed class` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
+  * that list all cases of `enum` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
+  * with `String` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
+* :white_check_mark: "unsafe" cast operator (`as`)
+  * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
+  * [WiP update in 0.8.7](https://github.com/jacoco/jacoco/pull/1143) for Kotlin 1.4.0
+* :white_check_mark: not-null assertion operator (`!!`) - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/815)
+* :white_check_mark: default arguments in functions should not be filtered out - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
+* :white_check_mark: default arguments in constructors should not be filtered out - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/888)
+* :white_check_mark: default arguments in `open` functions - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/887)
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
-* :white_check_mark: inlined instructions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
-* :white_check_mark: suspending lambdas - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/802), [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803), [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
-* :white_check_mark: suspending functions - [Done in 0.8.3](https://github.com/jacoco/jacoco/pull/809), [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015), [updated in 0.8.6](https://github.com/jacoco/jacoco/pull/1016) for Kotlin 1.3.60
-* :white_check_mark: `suspend` functions should not be filtered out - [Done in 0.8.3](https://github.com/jacoco/jacoco/issues/804)
+* :white_check_mark: inlined instructions - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
+* :white_check_mark: suspending lambdas
+  * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/802)
+  * [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803)
+  * [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
+* :white_check_mark: suspending functions
+  * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/809)
+  * [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
+  * [updated in 0.8.6](https://github.com/jacoco/jacoco/pull/1016) for Kotlin 1.3.60
+* :white_check_mark: `suspend` functions should not be filtered out - [implemented in 0.8.3](https://github.com/jacoco/jacoco/issues/804)
 * :white_check_mark: anonymous classes for callable references - [KT-28453](https://youtrack.jetbrains.com/issue/KT-28453) [fixed](https://github.com/jacoco/jacoco/issues/791) in Kotlin 1.3.30
-* :white_check_mark: bridge methods not marked as synthetic - [Done in 0.8.6](https://github.com/jacoco/jacoco/pull/1010)
-* :white_check_mark: methods generated for non-overridden non-abstract methods of interfaces - [Done in 0.8.6](https://github.com/jacoco/jacoco/pull/1012), [WiP in 0.8.7](https://github.com/jacoco/jacoco/pull/1137)
+* :white_check_mark: bridge methods not marked as synthetic - [implemented in 0.8.6](https://github.com/jacoco/jacoco/pull/1010)
+* :white_check_mark: methods generated for non-overridden non-abstract methods of interfaces
+  * [implemented in 0.8.6](https://github.com/jacoco/jacoco/pull/1012)
+  * [WiP in 0.8.7](https://github.com/jacoco/jacoco/pull/1137)
 
 ### Groovy
 
@@ -65,16 +78,16 @@ For technical reasons compilers sometime create additional byte code, that seems
 
 * [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
 * [SCALAC.CASE](filtering-SCALAC.CASE) - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
-* :white_check_mark: synthetic methods containing bodies of anonymous functions should not be filtered out - [Done in 0.8.5](https://github.com/jacoco/jacoco/pull/912)
+* :white_check_mark: synthetic methods containing bodies of anonymous functions should not be filtered out - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/912)
 * lazy initializers
 
 ### Lombok
 
-* :white_check_mark: Methods annotated with `@lombok.Generated` (generated by Lombok getters, setters, equals, hashcode, toString, etc) - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/513)
+* :white_check_mark: Methods annotated with `@lombok.Generated` (generated by Lombok getters, setters, equals, hashcode, toString, etc) - [implemented in 0.8.0](https://github.com/jacoco/jacoco/pull/513)
 
 ## Filters for Code where Test Execution is Questionable or Impossible by Design
 
-* :white_check_mark: Private empty constructors that do not have arguments - [Done in 0.8.0](https://github.com/jacoco/jacoco/pull/529)
+* :white_check_mark: Private empty constructors that do not have arguments - [implemented in 0.8.0](https://github.com/jacoco/jacoco/pull/529)
 * [@originalcvk](https://github.com/originalcvk): Empty (non-constructor) methods, whether called or not
 * Plain getters and setters
 * Blocks that throw `AssertionErrors` - Entire block should be ignored if a condition (`if !assertion throw new AssertionError`)
@@ -102,7 +115,7 @@ Filtering out methods and classes based on attributes much like [.NET does it](h
       ...
     }
 
-* :white_check_mark: Classes and methods with annotation whose [retention policy is runtime or class](https://docs.oracle.com/javase/7/docs/api/java/lang/annotation/RetentionPolicy.html) and whose simple name contains "Generated" are filtered out during generation of report - [Done in 0.8.2](https://github.com/jacoco/jacoco/pull/731)
+* :white_check_mark: Classes and methods with annotation whose [retention policy is runtime or class](https://docs.oracle.com/javase/7/docs/api/java/lang/annotation/RetentionPolicy.html) and whose simple name contains "Generated" are filtered out during generation of report - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/731)
 
 Remark: A `Generated` annotation should only be used for code actually generated by compilers or tools, never for manual exclusion.
 
