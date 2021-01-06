@@ -38,7 +38,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * with `String` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
 * :white_check_mark: "unsafe" cast operator (`as`)
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
-  * [WiP update in 0.8.7](https://github.com/jacoco/jacoco/pull/1143) for Kotlin 1.4.0 because of [KT-22275](https://youtrack.jetbrains.com/issue/KT-22275)
+  * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1143) for Kotlin 1.4.0 because of [KT-22275](https://youtrack.jetbrains.com/issue/KT-22275)
 * :white_check_mark: not-null assertion operator (`!!`) - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/815)
 * :white_check_mark: default arguments in functions should not be filtered out - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
 * :white_check_mark: default arguments in constructors should not be filtered out - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/888)
