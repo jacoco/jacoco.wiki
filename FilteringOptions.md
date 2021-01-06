@@ -49,7 +49,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/802)
   * [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803)
   * [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
-  * WiP in 0.8.7 for Kotlin 1.4.20
+  * [WiP update in 0.8.7](https://github.com/jacoco/jacoco/pull/1149) for Kotlin 1.4.20
 * :white_check_mark: suspending functions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/809)
   * [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
