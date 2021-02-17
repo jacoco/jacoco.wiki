@@ -44,7 +44,9 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: default arguments in constructors should not be filtered out - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/888)
 * :white_check_mark: default arguments in `open` functions - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/887)
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
-* :white_check_mark: inlined instructions - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
+* :white_check_mark: inlined instructions
+  * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
+  * [ToDo](https://github.com/jacoco/jacoco/issues/1155) because of [KT-37704](https://youtrack.jetbrains.com/issue/KT-37704)
 * :white_check_mark: suspending lambdas
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/802)
   * [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803)
