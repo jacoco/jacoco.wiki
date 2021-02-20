@@ -35,7 +35,9 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: `when` expressions
   * that list all cases of `sealed class` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
   * that list all cases of `enum` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
-  * with `String` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
+  * with `String`
+    * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
+    * [WiP improvement in 0.8.7](https://github.com/jacoco/jacoco/issues/1156)
 * :white_check_mark: "unsafe" cast operator (`as`)
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1143) for Kotlin 1.4.0 because of [KT-22275](https://youtrack.jetbrains.com/issue/KT-22275)
