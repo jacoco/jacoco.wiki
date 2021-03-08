@@ -48,6 +48,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * in functions should not be filtered out - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
   * in constructors should not be filtered out - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/888)
   * default arguments in `open` functions - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/887)
+  * ToDo for Kotlin 1.5.0
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
 * :white_check_mark: inlined instructions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
