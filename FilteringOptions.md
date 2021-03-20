@@ -33,7 +33,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * [KOTLIN.PROPERTIES](filtering-KOTLIN.PROPERTIES) - generated getters and setters
 * :white_check_mark: [`lateinit` initialized checks](filtering-KOTLIN.LATEINIT)
   * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/707)
-  * [WiP](https://github.com/jacoco/jacoco/pull/1166) for Kotlin 1.5.0
+  * [WiP in 0.8.7](https://github.com/jacoco/jacoco/pull/1166) for Kotlin 1.5.0
 * :white_check_mark: `when` expressions
   * that list all cases of `sealed class` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
   * that list all cases of `enum` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
@@ -53,7 +53,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
 * :white_check_mark: inlined instructions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
-  * [WiP in 0.8.7](https://github.com/jacoco/jacoco/pull/1164) for Kotlin 1.5.0 because of [KT-37704](https://youtrack.jetbrains.com/issue/KT-37704)
+  * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1164) for Kotlin 1.5.0 because of [KT-37704](https://youtrack.jetbrains.com/issue/KT-37704)
 * :white_check_mark: suspending lambdas
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/802)
   * [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803)
