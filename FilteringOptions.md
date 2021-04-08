@@ -40,7 +40,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * with `String`
     * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
     * [improved in 0.8.7](https://github.com/jacoco/jacoco/issues/1156)
-    * [WiP in 0.8.7](https://github.com/jacoco/jacoco/pull/1172) for Kotlin 1.5.0
+    * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1172) for Kotlin 1.5.0
 * :white_check_mark: "unsafe" cast operator (`as`)
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1143) for Kotlin 1.4.0 because of [KT-22275](https://youtrack.jetbrains.com/issue/KT-22275)
