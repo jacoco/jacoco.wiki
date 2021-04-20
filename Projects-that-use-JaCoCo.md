@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [detekt](https://github.com/detekt/detekt)
 - [Helidon](https://github.com/oracle/helidon)
 - [Netty](https://github.com/netty/netty)
 - [docker-java](https://github.com/docker-java/docker-java)
