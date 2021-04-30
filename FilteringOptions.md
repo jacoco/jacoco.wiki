@@ -44,7 +44,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: "unsafe" cast operator (`as`)
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1143) for Kotlin 1.4.0 because of [KT-22275](https://youtrack.jetbrains.com/issue/KT-22275)
-  * [WiP update in 0.8.7](https://github.com/jacoco/jacoco/pull/1178) for Kotlin 1.5.0
+  * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1178) for Kotlin 1.5.0
 * :white_check_mark: not-null assertion operator (`!!`) - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/815)
 * :white_check_mark: default arguments
   * in functions should not be filtered out - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
