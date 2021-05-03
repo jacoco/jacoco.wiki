@@ -70,7 +70,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: bridge methods not marked as synthetic - [implemented in 0.8.6](https://github.com/jacoco/jacoco/pull/1010)
 * :white_check_mark: methods generated for non-overridden non-abstract methods of interfaces
   * [implemented in 0.8.6](https://github.com/jacoco/jacoco/pull/1012)
-  * [WiP improvement in 0.8.7](https://github.com/jacoco/jacoco/pull/1137)
+  * [WiP improvement](https://github.com/jacoco/jacoco/pull/1137)
 
 ### Groovy
 
