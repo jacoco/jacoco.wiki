@@ -13,6 +13,9 @@
         git tag --sign -m "Release $releaseVersion" v$releaseVersion
 
 5. modify versions in POMs to next SNAPSHOT
+
+        mvn versions:set -DgenerateBackupPoms=false -DprocessAllModules -DnewVersion=$snapshotVersion
+
 6. modify `org.jacoco.doc/docroot/doc/changes.html` (add "Snapshot Build")
 7. commit (should be exactly 30 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
