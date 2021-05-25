@@ -2,7 +2,7 @@ This is a list of OpenJDK issues which has been discovered while testing JaCoCo 
 
 The JaCoCo project is part of the
 [OpenJDK Quality Outreach](https://wiki.openjdk.java.net/display/quality/Quality+Outreach) program
-and we [actively test](https://travis-ci.org/jacoco/jacoco) every published OpenJDK build.
+and we [actively test](https://dev.azure.com/JaCoCo-org/JaCoCo/_build) every published OpenJDK build.
 
 
 | Date       | Issue                                                           | Summary
