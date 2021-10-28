@@ -47,6 +47,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1143) for Kotlin 1.4.0 because of [KT-22275](https://youtrack.jetbrains.com/issue/KT-22275)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1178) for Kotlin 1.5.0
+  * TODO for Kotlin 1.6.0
 * :white_check_mark: not-null assertion operator (`!!`) - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/815)
 * :white_check_mark: default arguments
   * in functions should not be filtered out - [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/774)
@@ -73,6 +74,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: methods generated for non-overridden non-abstract methods of interfaces
   * [implemented in 0.8.6](https://github.com/jacoco/jacoco/pull/1012)
   * [WiP improvement](https://github.com/jacoco/jacoco/pull/1137)
+  * TODO for Kotlin 1.6.0
 
 ### Groovy
 
