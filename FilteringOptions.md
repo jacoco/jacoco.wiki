@@ -35,7 +35,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/707)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1166) for Kotlin 1.5.0
   * [ToDo](https://github.com/jacoco/jacoco/issues/1182) for Kotlin 1.5.0
-  * [WiP](https://github.com/jacoco/jacoco/pull/1238) for Kotlin 1.5.30 because of [KT-46267](https://youtrack.jetbrains.com/issue/KT-46267)
+  * [WiP](https://github.com/jacoco/jacoco/pull/1238) for Kotlin 1.5.30 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/81b09ca09f012ed42bb9e90d4b6d802c697c07b6) ([KT-46267](https://youtrack.jetbrains.com/issue/KT-46267))
   * [WiP](https://github.com/jacoco/jacoco/pull/1238) for Kotlin 1.6.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/041773fd2584bc279813361eb7fc11ae84c214fd)
 * :white_check_mark: `when` expressions
   * that list all cases of `sealed class` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
