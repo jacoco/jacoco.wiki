@@ -64,12 +64,12 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803)
   * [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1149) for Kotlin 1.4.20
+  * [WiP](https://github.com/jacoco/jacoco/pull/1258) for Kotlin 1.6.0 because of [change in compiler](https://github.com/jetbrains/kotlin/commit/f4a1e27124f77b2ffca576f7393218373c6ae085)
 * :white_check_mark: suspending functions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/809)
   * [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
   * [updated in 0.8.6](https://github.com/jacoco/jacoco/pull/1016) for Kotlin 1.3.60 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/cc06798e2c64f573192ee2300b074fbcf046254c)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1174) for Kotlin 1.5.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/85b9b5b85f204a141dda7974ccb9e897a8a3e3d2)
-  * [WiP](https://github.com/jacoco/jacoco/pull/1258) for Kotlin 1.6.0 because of [change in compiler](https://github.com/jetbrains/kotlin/commit/f4a1e27124f77b2ffca576f7393218373c6ae085)
 * :white_check_mark: `suspend` functions should not be filtered out - [implemented in 0.8.3](https://github.com/jacoco/jacoco/issues/804)
 * :white_check_mark: anonymous classes for callable references - [KT-28453](https://youtrack.jetbrains.com/issue/KT-28453) [fixed](https://github.com/jacoco/jacoco/issues/791) in Kotlin 1.3.30
 * :white_check_mark: bridge methods not marked as synthetic - [implemented in 0.8.6](https://github.com/jacoco/jacoco/pull/1010)
