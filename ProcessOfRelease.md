@@ -49,7 +49,7 @@
 
 14. push
 
-        git push --tags master
+        git push --tags origin
 
 15. update site
 
