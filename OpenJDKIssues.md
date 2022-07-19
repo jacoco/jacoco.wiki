@@ -9,6 +9,7 @@ and we [actively test](https://dev.azure.com/JaCoCo-org/JaCoCo/_build) every pub
 |------------|-----------------------------------------------------------------|---------
 | 2022-04-20 | [JDK-8284997](https://bugs.openjdk.java.net/browse/JDK-8284997) | arm32 build crashes since JDK-8283326
 | 2021-07-08 | [JDK-8270090](https://bugs.openjdk.java.net/browse/JDK-8270090) | C2: LCM may prioritize CheckCastPP nodes over projections
+| 2021-05-25 | [GitHub#3863](https://github.com/openjdk/jdk/pull/3863#issuecomment-847711414) | incorrect LineNumberTable for Pattern Matching for switch
 | 2020-06-08 | [JDK-8246770](https://bugs.openjdk.java.net/browse/JDK-8246770) | Atomic::add() with 64 bit value fails to link on 32-bit platforms
 | 2020-05-15 | [JDK-8245070](https://bugs.openjdk.java.net/browse/JDK-8245070) | 32-bit builds are broken after JDK-8242524
 | 2020-04-24 | [JDK-8243574](https://bugs.openjdk.java.net/browse/JDK-8243574) | java.lang.invoke.InvokerBytecodeGenerator.ClassData should be package-private
