@@ -12,6 +12,7 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 
 * [Filtering Options](FilteringOptions)
 * [Execution Data File Versions](ExecFileVersions)
+* [Agent Package Names](AgentPackageNames)
 * [OpenJDK Issues](OpenJDKIssues)
 * [Process of Release](ProcessOfRelease)
 * [Unit Testing Conventions](UnitTestingConventions)
