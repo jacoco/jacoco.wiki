@@ -25,8 +25,8 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: empty constructor without parameters in `enum`s - [implemented in 0.8.1](https://github.com/jacoco/jacoco/pull/649)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
 * [Exhaustive switch-expression](https://github.com/jacoco/jacoco/issues/771)
-* [records](https://openjdk.java.net/jeps/359)
-  * :white_check_mark: `toString`, `hashCode` and `equals` - [implemented in 0.8.6](https://github.com/jacoco/jacoco/issues/990)
+* :white_check_mark: [Records](https://openjdk.java.net/jeps/359)
+  * `toString`, `hashCode` and `equals` - [implemented in 0.8.6](https://github.com/jacoco/jacoco/issues/990)
   * accessors - [implemented in 0.8.9](https://github.com/jacoco/jacoco/pull/1393)
 
 ### Kotlin
