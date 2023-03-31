@@ -4,7 +4,7 @@
 
         mvn versions:set -DgenerateBackupPoms=false -DprocessAllModules -DnewVersion=$releaseVersion
 
-3. commit (should be exactly 31 modified files, verify by `git st -s | wc -l` or `git show --stat`)
+3. commit (should be exactly 32 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
         git ci -a -m "Prepare release $releaseVersion"
 
@@ -17,7 +17,7 @@
         mvn versions:set -DgenerateBackupPoms=false -DprocessAllModules -DnewVersion=$snapshotVersion
 
 6. modify `org.jacoco.doc/docroot/doc/changes.html` (add "Snapshot Build")
-7. commit (should be exactly 31 modified files, verify by `git st -s | wc -l` or `git show --stat`)
+7. commit (should be exactly 32 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
         git ci -a -m "Prepare for next development iteration"
 
