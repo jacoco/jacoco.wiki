@@ -31,7 +31,7 @@
 
 10. deploy from tag
 
-        mvn deploy -Prelease -Djdk.version=5
+        mvn deploy -Prelease -Djdk.version=5 -Dbytecode.version=5
 
 11. close staging repository ( https://oss.sonatype.org/ )
 
