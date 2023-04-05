@@ -40,6 +40,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [ToDo](https://github.com/jacoco/jacoco/issues/1182) for Kotlin 1.5.0
   * [WiP](https://github.com/jacoco/jacoco/pull/1238) for Kotlin 1.5.30 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/81b09ca09f012ed42bb9e90d4b6d802c697c07b6) ([KT-46267](https://youtrack.jetbrains.com/issue/KT-46267))
   * [WiP](https://github.com/jacoco/jacoco/pull/1238) for Kotlin 1.6.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/041773fd2584bc279813361eb7fc11ae84c214fd)
+  * [WiP](https://github.com/jacoco/jacoco/pull/1238) for Kotlin 1.6.20 because of [change in compiler](https://github.com/jetBrains/kotlin/commit/0a67ab54fec635f82e0507cbdd4299ae0dbe71b0)
 * :white_check_mark: `when` expressions
   * that list all cases of `sealed class` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
   * that list all cases of `enum` - [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
