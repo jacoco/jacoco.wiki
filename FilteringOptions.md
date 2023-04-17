@@ -82,6 +82,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [implemented in 0.8.6](https://github.com/jacoco/jacoco/pull/1012)
   * [WiP improvement](https://github.com/jacoco/jacoco/pull/1137)
   * TODO for Kotlin 1.6.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/1c74a86e63eb10c5c0cbeb7d44d435990cb35cc2)
+* TODO [`Enum.entries`](https://github.com/Kotlin/KEEP/blob/master/proposals/enum-entries.md) for Kotlin 1.9
 
 ### Groovy
 
