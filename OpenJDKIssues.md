@@ -7,6 +7,7 @@ and we [actively test](https://dev.azure.com/JaCoCo-org/JaCoCo/_build) every pub
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
+| 2023-05-10 | [JDK-8307814](https://bugs.openjdk.org/browse/JDK-8307814)      | In the case of two methods with Record Patterns, the second one contains line numbers of first
 | 2022-04-20 | [JDK-8284997](https://bugs.openjdk.java.net/browse/JDK-8284997) | arm32 build crashes since JDK-8283326
 | 2021-07-08 | [JDK-8270090](https://bugs.openjdk.java.net/browse/JDK-8270090) | C2: LCM may prioritize CheckCastPP nodes over projections
 | 2021-05-25 | [GitHub#3863](https://github.com/openjdk/jdk/pull/3863#issuecomment-847711414) | incorrect LineNumberTable for Pattern Matching for switch
