@@ -104,7 +104,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * [SCALAC.MIXIN](filtering-SCALAC.MIXIN) - methods from mixin-classes
 * [SCALAC.CASE](filtering-SCALAC.CASE) - synthetic methods from Scala case classes. Like mixin, these appear on the same line number as the constructor. [idea from @retronym]
 * :white_check_mark: synthetic methods containing bodies of anonymous functions should not be filtered out - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/912)
-  * [TODO](https://github.com/jacoco/jacoco/issues/1432) for Scala 3
+  * [ToDo](https://github.com/jacoco/jacoco/issues/1432) for Scala 3
 * lazy initializers
 * `match` with `String`
 
