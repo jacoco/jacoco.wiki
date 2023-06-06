@@ -28,7 +28,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: [Records](https://openjdk.java.net/jeps/359)
   * `toString`, `hashCode` and `equals` - [implemented in 0.8.6](https://github.com/jacoco/jacoco/issues/990)
   * accessors - [implemented in 0.8.9](https://github.com/jacoco/jacoco/pull/1393)
-* [Record Patterns](https://openjdk.org/jeps/440) - [WiP in 0.8.11](https://github.com/jacoco/jacoco/pull/1473)
+* :white_check_mark: [Record Patterns](https://openjdk.org/jeps/440) - [implemented in 0.8.11](https://github.com/jacoco/jacoco/pull/1473)
 
 ### Kotlin
 
