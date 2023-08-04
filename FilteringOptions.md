@@ -84,6 +84,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * ToDo for Kotlin 1.6.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/1c74a86e63eb10c5c0cbeb7d44d435990cb35cc2)
 * ToDo [`Enum.entries`](https://github.com/Kotlin/KEEP/blob/master/proposals/enum-entries.md) for Kotlin 1.9
 * ToDo inline classes
+* [ToDo](https://github.com/jacoco/jacoco/issues/1208) `@Composable` functions
 
 ### Groovy
 
