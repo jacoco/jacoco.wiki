@@ -1,5 +1,6 @@
 This page contains a non-inclusive list of projects that use JaCoCo.
 
+- [Lettuce](https://github.com/lettuce-io/lettuce-core/)
 - [detekt](https://github.com/detekt/detekt)
 - [Helidon](https://github.com/oracle/helidon)
 - [Netty](https://github.com/netty/netty)
