@@ -61,11 +61,11 @@ For technical reasons compilers sometime create additional byte code, that seems
   * default arguments in `open` functions - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/887)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1162) for Kotlin 1.5.0
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
-* :white_check_mark: inlined instructions
+* :white_check_mark: `inline`d instructions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1164) for Kotlin 1.5.0 because of [KT-37704](https://youtrack.jetbrains.com/issue/KT-37704)
+  * [WiP](https://github.com/jacoco/jacoco/issues/1525)
   * [ToDo](https://github.com/jacoco/jacoco/issues/1523) for `crossinline`
-  * [ToDo](https://github.com/jacoco/jacoco/issues/1525)
 * :white_check_mark: suspending lambdas
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/802)
   * [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803)
