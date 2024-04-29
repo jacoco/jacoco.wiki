@@ -85,6 +85,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * [WiP investigation](https://github.com/jacoco/jacoco/issues/1557) of [`Enum.entries`](https://github.com/Kotlin/KEEP/blob/master/proposals/enum-entries.md) for Kotlin 2.0
 * ToDo inline classes
 * [ToDo](https://github.com/jacoco/jacoco/issues/1208) `@Composable` functions
+* [ToDo](https://github.com/jacoco/jacoco/issues/1351) safe call operator (`?.`)
 
 ### Groovy
 
