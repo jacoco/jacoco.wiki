@@ -13,7 +13,8 @@ This annotation has `SOURCE` retention and is therefore not available in class f
 ### Use "standard" Maven layout where tests located in the same module as code under tests
 
 Will be [impossible to use version of JaCoCo which is result of the build for JaCoCo itself](https://github.com/jacoco/jacoco/issues/312#issuecomment-282526475).
-Seems possible with Gradle because of smaller granularity of tasks and dependencies between them.
+It seems possible with Gradle because of the smaller granularity of tasks and dependencies between them.
+However [Gradle has a lag in support for running tests using EA JDKs](https://github.com/gradle/gradle/issues/29014).
 
 
 ### Ignore file lock
