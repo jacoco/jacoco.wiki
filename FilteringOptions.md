@@ -84,7 +84,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [WiP improvement](https://github.com/jacoco/jacoco/pull/1137)
   * ToDo for Kotlin 1.6.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/1c74a86e63eb10c5c0cbeb7d44d435990cb35cc2)
 * [WiP investigation](https://github.com/jacoco/jacoco/issues/1557) of [`Enum.entries`](https://github.com/Kotlin/KEEP/blob/master/proposals/enum-entries.md) for Kotlin 2.0
-* [WiP](https://github.com/jacoco/jacoco/pull/1475) inline classes
+* :white_check_mark: inline classes - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1475)
 * :white_check_mark: `@Composable` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1616)
 * [ToDo](https://github.com/jacoco/jacoco/issues/1351) safe call operator (`?.`)
 
