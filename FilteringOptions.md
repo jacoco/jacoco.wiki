@@ -87,6 +87,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: [`Enum.entries`](https://github.com/Kotlin/KEEP/blob/master/proposals/enum-entries.md) in Kotlin 2.0 - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1625)
 * :white_check_mark: inline classes - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1475)
 * :white_check_mark: `@Composable` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1616)
+* ToDo `@Serializable` classes
 * [ToDo](https://github.com/jacoco/jacoco/issues/1351) safe call operator (`?.`)
 
 ### Groovy
