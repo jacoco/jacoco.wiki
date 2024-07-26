@@ -59,6 +59,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * default arguments in `open` functions - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/887)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1162) for Kotlin 1.5.0
   * [improved in 0.8.12](https://github.com/jacoco/jacoco/pull/1556) for methods and constructors with more than 32 parameters
+  * ToDo for more than 32 parameters
   * ToDo in `@Composable` functions
 * `inline` functions - [ToDo](https://github.com/jacoco/jacoco/issues/654)
 * :white_check_mark: inlined instructions
