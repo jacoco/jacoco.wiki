@@ -17,7 +17,9 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: [JAVAC.FINALLY](filtering-JAVAC.FINALLY) - finally block emitted multiple times - [implemented in 0.8.0](https://github.com/jacoco/jacoco/pull/604), [previous WiP](https://github.com/jacoco/jacoco/pull/521)
 * :white_check_mark: [JAVAC.ENUM](filtering-JAVAC.ENUM) - static methods and initializer generated for `enum` types - [implemented in 0.8.0](https://github.com/jacoco/jacoco/pull/491)
 * :white_check_mark: [JAVAC.ASSERT](filtering-JAVAC.ASSERT) - branches created for `assert` statement - [implemented in 0.8.8](https://github.com/jacoco/jacoco/pull/1196)
-* :white_check_mark: [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources in try-with-resources statements - [implemented in 0.8.0, except of some corner cases](https://github.com/jacoco/jacoco/pull/500)
+* :white_check_mark: [JAVAC.TRYWITH](filtering-JAVAC.TRYWITH) - extra exception handlers installed to close resources in try-with-resources statements
+  * [implemented in 0.8.0, except of some corner cases](https://github.com/jacoco/jacoco/pull/500)
+  * [ToDo improvement](https://github.com/jacoco/jacoco/issues/1662)
 * :white_check_mark: [JAVAC.STRINGSWITCH](filtering-JAVAC.STRINGSWITCH) - extra branches for `String` in `switch` due to implementation with `hashCode` and `equals` comparison
   * [implemented for javac in 0.8.0](https://github.com/jacoco/jacoco/pull/596)
   * [improved in 0.8.2](https://github.com/jacoco/jacoco/pull/730)
