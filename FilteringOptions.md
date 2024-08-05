@@ -69,8 +69,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: inlined instructions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1164) for Kotlin 1.5.0 because of [KT-37704](https://youtrack.jetbrains.com/issue/KT-37704)
-  * [WiP in 0.8.13](https://github.com/jacoco/jacoco/issues/1525)
-  * [ToDo](https://github.com/jacoco/jacoco/issues/1523) for `crossinline`
+  * [improved in 0.8.13](https://github.com/jacoco/jacoco/pull/1525)
 * :white_check_mark: suspending lambdas
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/802)
   * [improved in 0.8.3](https://github.com/jacoco/jacoco/pull/803)
