@@ -6,7 +6,7 @@
 
 3. commit (should be exactly 32 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
-        git ci -a -m "Prepare release $releaseVersion"
+        git ci --gpg-sign -a -m "Prepare release $releaseVersion"
 
 4. create tag
 
@@ -19,7 +19,7 @@
 6. modify `org.jacoco.doc/docroot/doc/changes.html` (add "Snapshot Build")
 7. commit (should be exactly 32 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
-        git ci -a -m "Prepare for next development iteration"
+        git ci --gpg-sign -a -m "Prepare for next development iteration"
 
 8. checkout tag
 
