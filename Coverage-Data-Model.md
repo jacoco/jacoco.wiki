@@ -2,6 +2,7 @@
 ```mermaid
 classDiagram
     class ISourceNode
+    <<Abstract>> ISourceNode
     class IBundleCoverage
     class IPackageCoverage
     class ISourceFileCoverage
