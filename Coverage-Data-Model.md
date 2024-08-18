@@ -1,4 +1,21 @@
 
+```mermaid
+classDiagram
+    class ISourceNode
+    class IBundleCoverage
+    class IPackageCoverage
+    class ISourceFileCoverage
+    class IClassCoverage
+    class IMethodCoverage
+    ISourceNode <|-- IClassCoverage
+    ISourceNode <|-- IMethodCoverage
+    ISourceNode <|-- ISourceFileCoverage
+    IPackageCoverage "*" *-- IBundleCoverage
+    IClassCoverage "*" *-- IPackageCoverage
+    ISourceFileCoverage "*" *-- IPackageCoverage
+    IMethodCoverage "*" *-- IClassCoverage
+```
+
 
 | Entity     | Identity within Scope  | References   |
 | ---------- | ---------------------- | ------------ |
