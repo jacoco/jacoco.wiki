@@ -16,6 +16,8 @@ fun example() {
 
 In this case the compiler inserts the bytecode complied for `inlineIntoExample()` directly `example()` instead of calling `inlineIntoExample()` at runtime. Indeed the bytecode of `inlineIntoExample()` will never be executed.
 
+**TODO:** Describe structure of SMAP. What exactly is mapped? 
+
 # Expectation from a User's Point of View
 
 * The user want to see the combined coverage of all usages of `inlineIntoExample()` in the coverage reports as if the method was actually called.
