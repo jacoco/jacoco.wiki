@@ -10,6 +10,7 @@ Welcome to the JaCoCo wiki! This wiki is primarly used by JaCoCo developers to a
 
 ### Developer Documentation
 
+* [Coverage Data Model](CoverageDataModel)
 * [Filtering Options](FilteringOptions)
 * [Execution Data File Versions](ExecFileVersions)
 * [Agent Package Names](AgentPackageNames)
