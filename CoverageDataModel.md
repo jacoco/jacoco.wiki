@@ -50,10 +50,10 @@ classDiagram
 
 The analysis process is performed in two main steps for each bundle:
 
-1. Analyze all class files of a bundle one after the other. For each visited class file a `IClassCoverage` object holding `0..n` `IMethodCoverage` objects is created.
+1. Analyze all class files of a bundle one after the other. For each visited class file a `IClassCoverage` object holding `0..n` `IMethodCoverage` objects is created. In the process Java debug information is used to assign each instruction and branch of a method to a line of source code (assuming all methods in a class are solely compiled from the same source file).
 2. Create a `IBundleCoverage` instance by with the following algorithm:
-   1. Aggregate all `IClassCoverage` objects with the same source reference into a `ISourceFileCoverage` object
-   2. Aggregate all `IClassCoverage` and `ISourceFileCoverage` with the same package reference to a `IPackageCoverage` object
-   3. Aggregate all `IPackageCoverage` objects into a `IBundleCoverage` instance
+   1. Aggregate all `IClassCoverage` objects with the same source reference into a `ISourceFileCoverage` object.
+   2. Aggregate all `IClassCoverage` and `ISourceFileCoverage` with the same package reference to a `IPackageCoverage` object.
+   3. Aggregate all `IPackageCoverage` objects into a `IBundleCoverage` instance.
 
 When aggregating `ISourceNode` model elements referring to the same source file line coverage counters cannot simply be added. Instead coverage has to be evaluated line by line as instructions from different classes or methods my result from the same line of source code.
