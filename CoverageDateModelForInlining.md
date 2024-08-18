@@ -25,4 +25,9 @@ In this case the compiler inserts the bytecode complied for `inlineIntoExample()
 
 # Challenges
 
+The following assumptions of [today's coverage model](CoverageDateModel) do not hold true any more with inlining:
+
+* A single methods can have multiple sources (other methods, classes and source files).
+
+
 # Implementation and Model extensions
