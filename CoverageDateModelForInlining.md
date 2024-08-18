@@ -2,6 +2,25 @@ This page describes the additional requirements and possible solution approaches
 
 # Compilation with Inlining
 
+Functions can be designated to be inlined when used in the same or in another class:
+
+```kotlin
+inline fun inlineIntoExample() {
+    println("inline into example")
+}
+
+fun example() {
+    inlineIntoExample()
+}
+```
+
+In this case the compiler inserts the bytecode complied for `inlineIntoExample()` directly `example()` instead of calling `inlineIntoExample()` at runtime. Indeed the bytecode of `inlineIntoExample()` will never be executed.
+
 # Expectation from a User's Point of View
+
+* The user want to see the combined coverage of all usages of `inlineIntoExample()` in the coverage reports as if the method was actually called.
+* The user does not want to see coverage counters for inlined code at the call sites, otherwise the same code will be counted again for every call site.
+
+# Challenges
 
 # Implementation and Model extensions
