@@ -68,7 +68,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [WiP](https://github.com/jacoco/jacoco/issues/1655) for more than 32 parameters
   * ToDo in `@Composable` functions
 * `inline` functions
-  * [WiP](https://github.com/jacoco/jacoco/pull/1670)
+  * [line coverage implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1670)
   * with reified type parameters - [ToDo](https://github.com/jacoco/jacoco/issues/1669)
 * :white_check_mark: inlined instructions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
