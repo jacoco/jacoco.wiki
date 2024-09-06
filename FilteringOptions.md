@@ -67,9 +67,9 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [improved in 0.8.12](https://github.com/jacoco/jacoco/pull/1556) for methods and constructors with more than 32 parameters
   * [WiP](https://github.com/jacoco/jacoco/issues/1655) for more than 32 parameters
   * ToDo in `@Composable` functions
-* `inline` functions
+* :white_check_mark: `inline` functions
   * [line coverage implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1670)
-  * with reified type parameters - [ToDo](https://github.com/jacoco/jacoco/issues/1669)
+  * with `reified` type parameters - [ToDo](https://github.com/jacoco/jacoco/issues/1669)
 * :white_check_mark: inlined instructions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1164) for Kotlin 1.5.0 because of [KT-37704](https://youtrack.jetbrains.com/issue/KT-37704)
