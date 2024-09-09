@@ -96,7 +96,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: inline classes - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1475)
 * :white_check_mark: `@Composable` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1616)
 * [ToDo](https://github.com/jacoco/jacoco/issues/1351) safe call operator (`?.`)
-* `@JvmSynthetic` - [WiP in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
+* `@JvmSynthetic` functions - [WiP in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
 
 ### Groovy
 
