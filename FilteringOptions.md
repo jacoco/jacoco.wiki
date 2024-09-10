@@ -69,7 +69,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * ToDo in `@Composable` functions
 * :white_check_mark: `inline` functions
   * [line coverage implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1670)
-  * with `reified` type parameters - [WiP in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
+  * with `reified` type parameters - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
 * :white_check_mark: inlined instructions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1164) for Kotlin 1.5.0 because of [KT-37704](https://youtrack.jetbrains.com/issue/KT-37704)
@@ -96,7 +96,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: inline classes - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1475)
 * :white_check_mark: `@Composable` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1616)
 * [ToDo](https://github.com/jacoco/jacoco/issues/1351) safe call operator (`?.`)
-* `@JvmSynthetic` functions - [WiP in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
+* :white_check_mark: `@JvmSynthetic` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
 
 ### Groovy
 
