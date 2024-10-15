@@ -48,6 +48,8 @@ For technical reasons compilers sometime create additional byte code, that seems
   * that list all cases of `enum`
     * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
     * [ToDo improvement](https://github.com/jacoco/jacoco/issues/1679)
+  * that list all cases of `Boolean`
+    * [ToDo](https://github.com/jacoco/jacoco/issues/1747)
   * with `String`
     * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
     * [improved in 0.8.7](https://github.com/jacoco/jacoco/issues/1156)
