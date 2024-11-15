@@ -44,10 +44,10 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: `when` expressions
   * that list all cases of `sealed` type
     * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/721)
-    * [improved for nullable in 0.8.13](https://github.com/jacoco/jacoco/pull/1756)
+    * [WiP improvement for nullable in 0.8.13](https://github.com/jacoco/jacoco/pull/1756)
   * that list all cases of `enum`
     * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
-    * [WiP improvement for nullable in 0.8.13](https://github.com/jacoco/jacoco/pull/1774)
+    * [improved for nullable in 0.8.13](https://github.com/jacoco/jacoco/pull/1774)
   * that list all cases of `Boolean`
     * [WiP in 0.8.13](https://github.com/jacoco/jacoco/pull/1756)
   * with `String`
