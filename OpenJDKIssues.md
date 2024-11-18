@@ -7,6 +7,7 @@ and we [actively test](https://dev.azure.com/JaCoCo-org/JaCoCo/_build) every pub
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
+| 2024-11-18 | [JDK-8344352](https://bugs.openjdk.org/browse/JDK-8344352)      | 32-bit builds crash after JDK-8305895
 | 2023-05-10 | [JDK-8307814](https://bugs.openjdk.org/browse/JDK-8307814)      | In the case of two methods with Record Patterns, the second one contains a line number from the first method
 | 2022-04-20 | [JDK-8284997](https://bugs.openjdk.java.net/browse/JDK-8284997) | arm32 build crashes since JDK-8283326
 | 2021-07-08 | [JDK-8270090](https://bugs.openjdk.java.net/browse/JDK-8270090) | C2: LCM may prioritize CheckCastPP nodes over projections
