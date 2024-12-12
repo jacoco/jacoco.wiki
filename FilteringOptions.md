@@ -105,7 +105,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: `@Composable` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1616)
 * safe call operator (`?.`)
   * [WiP](https://github.com/jacoco/jacoco/pull/1810) for chain
-  * [ToDo](https://github.com/jacoco/jacoco/issues/1351) when followed by elvis operator (`?:`)
+  * when followed by elvis operator (`?:`) - [WiP](https://github.com/jacoco/jacoco/pull/1814)
 * :white_check_mark: `@JvmSynthetic` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
 
 ### Groovy
