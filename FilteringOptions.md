@@ -48,7 +48,7 @@ For technical reasons compilers sometime create additional byte code, that seems
     * [fixed for statements in Kotlin compiler 2.0.0](https://github.com/jacoco/jacoco/pull/1791)
   * that list all cases of `enum`
     * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
-    * [improved for nullable in 0.8.13](https://github.com/jacoco/jacoco/pull/1774)
+    * [improved in 0.8.13](https://github.com/jacoco/jacoco/pull/1774) for nullable
     * fixed for statements in Kotlin compiler 2.0.0
   * that list all cases of `Boolean`
     * [WiP in 0.8.13](https://github.com/jacoco/jacoco/pull/1756)
