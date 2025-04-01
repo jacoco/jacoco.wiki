@@ -51,6 +51,6 @@
 
         git push --tags origin
 
-15. update site
+15. update https://github.com/jacoco/www.eclemma.org
 
 16. upload zip to corresponding GitHub release and update description with change information
