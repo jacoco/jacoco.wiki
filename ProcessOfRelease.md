@@ -2,7 +2,7 @@
 
 2. modify versions in POMs from SNAPSHOT to `$releaseVersion`
 
-        mvnw versions:set -DgenerateBackupPoms=false -DprocessAllModules -DnewVersion=$releaseVersion
+        ./mvnw versions:set -DgenerateBackupPoms=false -DprocessAllModules -DnewVersion=$releaseVersion
 
 3. commit (should be exactly 32 modified files, verify by `git st -s | wc -l` or `git show --stat`)
 
@@ -14,7 +14,7 @@
 
 5. modify versions in POMs to next SNAPSHOT
 
-        mvnw versions:set -DgenerateBackupPoms=false -DprocessAllModules -DnewVersion=$snapshotVersion
+        ./mvnw versions:set -DgenerateBackupPoms=false -DprocessAllModules -DnewVersion=$snapshotVersion
 
 6. modify `org.jacoco.doc/docroot/doc/changes.html` (add "Snapshot Build")
 7. commit (should be exactly 32 modified files, verify by `git st -s | wc -l` or `git show --stat`)
@@ -27,11 +27,11 @@
 
 9. verify build from tag
 
-        mvnw clean install
+        ./mvnw clean install
 
 10. deploy from tag
 
-        mvnw deploy -Prelease -Djdk.version=5 -Dbytecode.version=5
+        ./mvnw deploy -Prelease -Djdk.version=5 -Dbytecode.version=5
 
 11. close staging repository ( https://oss.sonatype.org/ )
 
