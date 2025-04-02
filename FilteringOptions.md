@@ -24,7 +24,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [implemented for javac in 0.8.0](https://github.com/jacoco/jacoco/pull/596)
   * [improved in 0.8.2](https://github.com/jacoco/jacoco/pull/730)
   * [implemented for ECJ in 0.8.2](https://github.com/jacoco/jacoco/pull/735), [previous WiP for ECJ](https://github.com/jacoco/jacoco/pull/496)
-  * [WiP in 0.8.13](https://github.com/jacoco/jacoco/pull/1813)
+  * [WiP](https://github.com/jacoco/jacoco/pull/1813)
 * :white_check_mark: empty constructor without parameters in `enum`s - [implemented in 0.8.1](https://github.com/jacoco/jacoco/pull/649)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
 * :white_check_mark: [exhaustive switch-expression](https://github.com/jacoco/jacoco/issues/771) - [implemented in 0.8.11](https://github.com/jacoco/jacoco/pull/1472)
@@ -52,14 +52,14 @@ For technical reasons compilers sometime create additional byte code, that seems
     * [improved in 0.8.13](https://github.com/jacoco/jacoco/pull/1774) for nullable
     * fixed for statements in Kotlin compiler 2.0.0
   * that list all cases of `Boolean`
-    * [WiP in 0.8.13](https://github.com/jacoco/jacoco/pull/1756)
+    * [WiP](https://github.com/jacoco/jacoco/pull/1756)
   * with `String`
     * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/737)
     * [improved in 0.8.7](https://github.com/jacoco/jacoco/issues/1156)
     * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1172) for Kotlin 1.5.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/f6cf4346502aeb13b67eb275a34b3068d533da05#diff-cb731b8e74d763b1baf22c9169ea3a25fccf100683163cb2fab94294bf88e197R350-R352)
     * [ToDo](https://github.com/jacoco/jacoco/issues/1295) for Kotlin 1.6.20 because of [change in compiler](https://github.com/jetbrains/kotlin/commit/1c1b9547c1420a502689888211d8ded98956c982)
     * [improved in 0.8.13](https://github.com/jacoco/jacoco/pull/1769) for nullable
-    * [WiP in 0.8.13](https://github.com/jacoco/jacoco/pull/1813)
+    * [WiP](https://github.com/jacoco/jacoco/pull/1813)
 * :white_check_mark: "unsafe" cast operator (`as`)
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1143) for Kotlin 1.4.0 because of [KT-22275](https://youtrack.jetbrains.com/issue/KT-22275)
@@ -72,7 +72,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * default arguments in `open` functions - [implemented in 0.8.5](https://github.com/jacoco/jacoco/pull/887)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1162) for Kotlin 1.5.0
   * [improved in 0.8.12](https://github.com/jacoco/jacoco/pull/1556) for methods and constructors with more than 32 parameters
-  * [WiP in 0.8.13](https://github.com/jacoco/jacoco/issues/1655) for more than 32 parameters
+  * [WiP](https://github.com/jacoco/jacoco/issues/1655) for more than 32 parameters
   * `@JvmOverloads` - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1768) because of [regression in Kotlin compiler version 2.0](https://youtrack.jetbrains.com/issue/KT-74091)
   * ToDo in `@Composable` functions
 * :white_check_mark: `inline` functions
