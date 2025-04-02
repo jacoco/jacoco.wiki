@@ -47,10 +47,15 @@
 
 13. release staging repository
 
-14. push
+14. push tag
 
-        git push --tags origin
+        git push origin v$releaseVersion
 
-15. update https://github.com/jacoco/www.eclemma.org
+15. remove previous snapshot ( https://oss.sonatype.org/ )
 
-16. upload zip to corresponding GitHub release and update description with change information
+> [!NOTE]
+> For some reason in presence of snapshots for multiple versions [query for latest](https://github.com/jacoco/www.eclemma.org/blob/83400e38b3b4f3d1f58ce4c4ccba9494cb65e44c/.github/workflows/ci.yml#L27) still returns previous.
+
+16. update https://github.com/jacoco/www.eclemma.org
+
+17. upload zip to corresponding GitHub release and update description with change information
