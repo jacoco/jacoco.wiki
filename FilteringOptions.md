@@ -110,7 +110,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: `@Composable` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1616)
 * :white_check_mark: safe call operator (`?.`)
   * [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1810) for chain
-  * [WiP](https://github.com/jacoco/jacoco/pull/1819) improvement for chains that throw exceptions
+  * [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1819) for chains that throw exceptions
   * when followed by elvis operator (`?:`) - [WiP](https://github.com/jacoco/jacoco/pull/1814)
 * :white_check_mark: `@JvmSynthetic`
   * functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
