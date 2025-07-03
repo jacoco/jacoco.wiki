@@ -7,6 +7,7 @@ and we [actively test](https://dev.azure.com/JaCoCo-org/JaCoCo/_build) every pub
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
+| 2025-07-03 | [JDK-8361380](https://bugs.openjdk.org/browse/JDK-8361380)      | [arm32] SIGSEGV in Klass::restore_unshareable_info
 | 2024-11-26 | [JDK-8345015](https://bugs.openjdk.org/browse/JDK-8345015)      | Remove unused lookup_time_t_function
 | 2024-11-18 | [JDK-8344352](https://bugs.openjdk.org/browse/JDK-8344352)      | 32-bit builds crash after JDK-8305895
 | 2023-05-10 | [JDK-8307814](https://bugs.openjdk.org/browse/JDK-8307814)      | In the case of two methods with Record Patterns, the second one contains a line number from the first method
