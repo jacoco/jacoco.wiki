@@ -89,6 +89,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1149) for Kotlin 1.4.20
   * [updated in 0.8.13](https://github.com/jacoco/jacoco/pull/1283) for Kotlin 1.6.0 because of [change in compiler](https://github.com/jetbrains/kotlin/commit/f4a1e27124f77b2ffca576f7393218373c6ae085)
+  * [ToDo](https://github.com/jacoco/jacoco/issues/1924) because of change in compiler
 * :white_check_mark: suspending functions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/809)
   * [updated in 0.8.4](https://github.com/jacoco/jacoco/issues/849) for Kotlin 1.3.30 because of [KT-28015](https://youtrack.jetbrains.com/issue/KT-28015)
