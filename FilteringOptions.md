@@ -59,7 +59,7 @@ For technical reasons compilers sometime create additional byte code, that seems
     * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1172) for Kotlin 1.5.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/f6cf4346502aeb13b67eb275a34b3068d533da05#diff-cb731b8e74d763b1baf22c9169ea3a25fccf100683163cb2fab94294bf88e197R350-R352)
     * [ToDo](https://github.com/jacoco/jacoco/issues/1295) for Kotlin 1.6.20 because of [change in compiler](https://github.com/jetbrains/kotlin/commit/1c1b9547c1420a502689888211d8ded98956c982)
     * [improved in 0.8.13](https://github.com/jacoco/jacoco/pull/1769) for nullable
-    * [WiP](https://github.com/jacoco/jacoco/pull/1813)
+    * [improved in 0.8.13](https://github.com/jacoco/jacoco/pull/1813) - handling of implicit else clause
 * :white_check_mark: "unsafe" cast operator (`as`)
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/761)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1143) for Kotlin 1.4.0 because of [KT-22275](https://youtrack.jetbrains.com/issue/KT-22275)
