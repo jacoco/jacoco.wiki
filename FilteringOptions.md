@@ -98,7 +98,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [WiP](https://github.com/jacoco/jacoco/pull/1758) for `inline` functions
   * [WiP](https://github.com/jacoco/jacoco/pull/1871) improvement for functions that return inline value classes
   * [WiP](https://github.com/jacoco/jacoco/pull/1875) tail call optimization
-* [WiP](https://github.com/jacoco/jacoco/pull/1871) `suspendCoroutineUninterceptedOrReturn` intrinsic
+* [WiP](https://github.com/jacoco/jacoco/pull/1929) `suspendCoroutineUninterceptedOrReturn` intrinsic
 * :white_check_mark: `suspend` functions should not be filtered out - [implemented in 0.8.3](https://github.com/jacoco/jacoco/issues/804)
 * :white_check_mark: anonymous classes for callable references - [KT-28453](https://youtrack.jetbrains.com/issue/KT-28453) [fixed](https://github.com/jacoco/jacoco/issues/791) in Kotlin 1.3.30
 * :white_check_mark: bridge methods not marked as synthetic - [implemented in 0.8.6](https://github.com/jacoco/jacoco/pull/1010)
