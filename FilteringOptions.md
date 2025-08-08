@@ -78,6 +78,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: `inline` functions
   * [line coverage implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1670)
   * with `reified` type parameters - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
+  * [regression in Kotlin compiler version 2.0 was fixed in 2.2](https://github.com/jacoco/jacoco/issues/1840) - [KT-74617](https://youtrack.jetbrains.com/issue/KT-74617)
   * ToDo branch coverage
 * :white_check_mark: inlined instructions
   * [implemented in 0.8.3](https://github.com/jacoco/jacoco/pull/764)
