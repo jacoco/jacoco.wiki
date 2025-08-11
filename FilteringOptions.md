@@ -115,7 +115,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: safe call operator (`?.`)
   * [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1810) for chain
   * [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1819) for chains that throw exceptions
-  * when followed by elvis operator (`?:`) - [WiP](https://github.com/jacoco/jacoco/pull/1814)
+  * when followed by elvis operator (`?:`) - [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1814)
 * :white_check_mark: `@JvmSynthetic`
   * functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
   * files - [ToDo](https://github.com/jacoco/jacoco/issues/1846)
