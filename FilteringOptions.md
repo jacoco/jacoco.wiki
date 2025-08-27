@@ -111,7 +111,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: [`Enum.entries`](https://github.com/Kotlin/KEEP/blob/master/proposals/enum-entries.md) - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1625) because of [regression in Kotlin compiler version 2.0](https://youtrack.jetbrains.com/issue/KT-74091)
 * :white_check_mark: inline value classes - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1475)
 * :white_check_mark: `@Composable` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1616)
-  * [ToDo](https://github.com/jacoco/jacoco/issues/1911) for [pausable composition](https://github.com/JetBrains/kotlin/commit/ee9217f8f0f37967684fbfe4a568c2b3c8707507)
+  * [WiP in 0.8.14](https://github.com/jacoco/jacoco/issues/1911) for [pausable composition](https://github.com/JetBrains/kotlin/commit/ee9217f8f0f37967684fbfe4a568c2b3c8707507)
 * :white_check_mark: safe call operator (`?.`)
   * [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1810) for chain
   * [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1819) for chains that throw exceptions
