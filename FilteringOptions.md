@@ -113,9 +113,9 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: `@Composable` functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1616)
   * [WiP in 0.8.14](https://github.com/jacoco/jacoco/issues/1911) for [pausable composition](https://github.com/JetBrains/kotlin/commit/ee9217f8f0f37967684fbfe4a568c2b3c8707507)
 * :white_check_mark: safe call operator (`?.`)
-  * [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1810) for chain
+  * implemented in 0.8.13 for ["optimized"](https://github.com/jacoco/jacoco/pull/1810) and ["unoptimized"](https://github.com/jacoco/jacoco/pull/1818) chains
   * [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1819) for chains that throw exceptions
-  * [WiP](https://github.com/jacoco/jacoco/pull/1956) improvement
+  * [WiP](https://github.com/jacoco/jacoco/pull/1956) improvement for "unoptimized" chains
   * when followed by elvis operator (`?:`) - [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1814)
   * [WiP](https://github.com/jacoco/jacoco/pull/1954) improvement
 * :white_check_mark: `@JvmSynthetic`
