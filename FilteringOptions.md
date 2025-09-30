@@ -116,8 +116,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * implemented in 0.8.13 for ["optimized"](https://github.com/jacoco/jacoco/pull/1810) and ["unoptimized"](https://github.com/jacoco/jacoco/pull/1818) chains
   * [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1819) for chains that throw exceptions
   * [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1956) for "unoptimized" chains
-  * when followed by elvis operator (`?:`) - [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1814)
-  * [WiP](https://github.com/jacoco/jacoco/pull/1954) improvement
+  * when followed by elvis operator (`?:`) - [implemented](https://github.com/jacoco/jacoco/pull/1814) and [improved](https://github.com/jacoco/jacoco/pull/1954) in 0.8.14
 * :white_check_mark: `@JvmSynthetic`
   * functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
   * files - [ToDo](https://github.com/jacoco/jacoco/issues/1846)
