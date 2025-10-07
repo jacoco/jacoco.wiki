@@ -121,7 +121,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
   * files - [ToDo](https://github.com/jacoco/jacoco/issues/1846)
 * ToDo `@JvmMultifileClass`
-* `kotlinx.serialization` - [WiP in 0.8.14](https://github.com/jacoco/jacoco/pull/1885)
+* `kotlinx.serialization` - [implemented in 0.8.14](https://github.com/jacoco/jacoco/pull/1885)
 * ToDo `DeprecationLevel.HIDDEN` and `DeprecationLevel.ERROR`
 
 ### Groovy
