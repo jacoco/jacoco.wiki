@@ -33,7 +33,13 @@
 
         ./mvnw deploy -Prelease -Djdk.version=5 -Dbytecode.version=5
 
-11. close staging repository ( https://oss.sonatype.org/ )
+11. transfer from the OSSRH Staging API compatibility service to the Central Publisher Portal
+
+        curl -H "Authorization: Bearer BASE64" -X POST 'https://ossrh-staging-api.central.sonatype.com/manual/upload/repository/org.jacoco'
+
+    See
+    * https://central.sonatype.org/publish/publish-portal-api/#authentication-authorization
+    * https://central.sonatype.org/publish/publish-portal-ossrh-staging-api/#2-make-separate-requests
 
 12. verify staging repository, following artifacts should be available - http://www.jacoco.org/jacoco/trunk/doc/repo.html:
    - jacoco-maven-plugin
