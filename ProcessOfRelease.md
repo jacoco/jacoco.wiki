@@ -35,11 +35,11 @@
 
 11. transfer from the OSSRH Staging API compatibility service to the Central Publisher Portal
 
-        curl -H "Authorization: Bearer BASE64" -X POST 'https://ossrh-staging-api.central.sonatype.com/manual/upload/repository/org.jacoco'
+        curl -H "Authorization: Bearer BASE64" -X POST 'https://ossrh-staging-api.central.sonatype.com//manual/upload/defaultRepository/org.jacoco'
 
     See
     * https://central.sonatype.org/publish/publish-portal-api/#authentication-authorization
-    * https://central.sonatype.org/publish/publish-portal-ossrh-staging-api/#2-make-separate-requests
+    * https://central.sonatype.org/publish/publish-portal-ossrh-staging-api/#1-modify-your-ci-script
 
 12. verify staging repository, following artifacts should be available - http://www.jacoco.org/jacoco/trunk/doc/repo.html:
    - jacoco-maven-plugin
