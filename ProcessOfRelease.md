@@ -41,7 +41,7 @@
     * https://central.sonatype.org/publish/publish-portal-api/#authentication-authorization
     * https://central.sonatype.org/publish/publish-portal-ossrh-staging-api/#1-modify-your-ci-script
 
-12. verify staging repository, following artifacts should be available - http://www.jacoco.org/jacoco/trunk/doc/repo.html:
+12. verify deployment (https://central.sonatype.org/publish/publish-portal-api/#manually-testing-a-deployment-bundle), following artifacts should be available - http://www.jacoco.org/jacoco/trunk/doc/repo.html:
    - jacoco-maven-plugin
    - org.jacoco.agent
    - org.jacoco.ant
@@ -51,12 +51,12 @@
    - org.jacoco.report
    - jacoco
 
-13. release staging repository
-
-14. push tag
+13. push tag
 
         git push origin v$releaseVersion
 
-15. update https://github.com/jacoco/www.eclemma.org
+14. upload zip to corresponding GitHub release and update description with change information
 
-16. upload zip to corresponding GitHub release and update description with change information
+15. publish deployment (https://central.sonatype.com/publishing/deployments)
+
+16. update https://github.com/jacoco/www.eclemma.org
