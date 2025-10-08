@@ -120,7 +120,9 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: `@JvmSynthetic`
   * functions - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
   * files - [ToDo](https://github.com/jacoco/jacoco/issues/1846)
-* :white_check_mark: `kotlinx.serialization` - [implemented](https://github.com/jacoco/jacoco/pull/1885) and [improved](https://github.com/jacoco/jacoco/pull/1970) in 0.8.14
+* :white_check_mark: `kotlinx.serialization.Serializable` 
+  * data classes - [implemented](https://github.com/jacoco/jacoco/pull/1885) and [improved](https://github.com/jacoco/jacoco/pull/1970) in 0.8.14
+  * ToDo enum and sealed classes
 * ToDo `@JvmMultifileClass`
 * ToDo `DeprecationLevel.HIDDEN` and `DeprecationLevel.ERROR`
 
