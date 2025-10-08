@@ -122,7 +122,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * files - [ToDo](https://github.com/jacoco/jacoco/issues/1846)
 * :white_check_mark: `kotlinx.serialization.Serializable` 
   * data classes - [implemented](https://github.com/jacoco/jacoco/pull/1885) and [improved](https://github.com/jacoco/jacoco/pull/1970) in 0.8.14
-  * ToDo enum and sealed classes
+  * enum and sealed classes - ToDo
 * ToDo `@JvmMultifileClass`
 * ToDo `DeprecationLevel.HIDDEN` and `DeprecationLevel.ERROR`
 
