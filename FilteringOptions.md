@@ -122,6 +122,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * files - [ToDo](https://github.com/jacoco/jacoco/issues/1846)
 * :white_check_mark: `kotlinx.serialization.Serializable` 
   * [implemented](https://github.com/jacoco/jacoco/pull/1885), [fixed](https://github.com/jacoco/jacoco/pull/1970) and [improved](https://github.com/jacoco/jacoco/pull/1971) in 0.8.14
+  * [ToDo improvement](https://github.com/jacoco/jacoco/issues/1972) for parameterized types
 * ToDo `@JvmMultifileClass`
 * ToDo `DeprecationLevel.HIDDEN` and `DeprecationLevel.ERROR`
 
