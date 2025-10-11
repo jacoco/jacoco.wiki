@@ -59,4 +59,4 @@
 
 15. publish deployment (https://central.sonatype.com/publishing/deployments)
 
-16. update https://github.com/jacoco/www.eclemma.org
+16. update https://github.com/jacoco/www.eclemma.org , don't forget version in `.github/workflows/ci.yml`
