@@ -33,7 +33,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * accessors - [implemented in 0.8.9](https://github.com/jacoco/jacoco/pull/1393)
 * :white_check_mark: [record patterns](https://openjdk.org/jeps/440) - [implemented in 0.8.11](https://github.com/jacoco/jacoco/pull/1473)
 * [ToDo](https://github.com/jacoco/jacoco/issues/1999) [unnamed patterns](https://openjdk.org/jeps/456)
-* [ToDo](https://github.com/jacoco/jacoco/blob/v0.8.12/org.jacoco.core.test.validation.java21/src/org/jacoco/core/test/validation/java21/RecordPatternsTest.java#L45-L46) [primitive types in patterns](https://openjdk.org/jeps/455)
+* [primitive types in patterns](https://openjdk.org/jeps/455) - [WiP in 0.8.15](https://github.com/jacoco/jacoco/pull/2005)
 
 ### Kotlin
 
