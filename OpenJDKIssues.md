@@ -7,6 +7,7 @@ and we [actively test](https://dev.azure.com/JaCoCo-org/JaCoCo/_build) every pub
 
 | Date       | Issue                                                           | Summary
 |------------|-----------------------------------------------------------------|---------
+| 2025-12-18 | [JDK-8374019](https://bugs.openjdk.org/browse/JDK-8374019)      | C1/C2 signature classes loading oddity
 | 2025-07-03 | [JDK-8361380](https://bugs.openjdk.org/browse/JDK-8361380)      | ARM32: Atomic stubs should be in pre-universe
 | 2024-11-26 | [JDK-8345015](https://bugs.openjdk.org/browse/JDK-8345015)      | Remove unused lookup_time_t_function
 | 2024-11-18 | [JDK-8344352](https://bugs.openjdk.org/browse/JDK-8344352)      | 32-bit builds crash after JDK-8305895
