@@ -129,6 +129,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [ToDo improvement](https://github.com/jacoco/jacoco/issues/1972) for parameterized types
 * ToDo `@JvmMultifileClass`
 * ToDo `DeprecationLevel.HIDDEN` and `DeprecationLevel.ERROR`
+* Preview [`@IntroducedAt`](https://github.com/Kotlin/KEEP/discussions/431)
 
 ### Groovy
 
