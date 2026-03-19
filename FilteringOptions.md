@@ -76,7 +76,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [improved in 0.8.12](https://github.com/jacoco/jacoco/pull/1556) for methods and constructors with more than 32 parameters
   * `@JvmOverloads` - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1768) because of [regression in Kotlin compiler version 2.0](https://youtrack.jetbrains.com/issue/KT-74091)
   * [improved in 0.8.14](https://github.com/jacoco/jacoco/issues/1655) for case when argument number 33 or higher has default value
-  * [WiP in 0.8.15](https://github.com/jacoco/jacoco/pull/2082) in `@Composable` functions
+  * [WiP in 0.8.15](https://github.com/jacoco/jacoco/pull/2082) for `@Composable` functions
 * :white_check_mark: `inline` functions
   * [line coverage implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1670)
   * with `reified` type parameters - [implemented in 0.8.13](https://github.com/jacoco/jacoco/pull/1700)
