@@ -131,6 +131,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * [ToDo](https://github.com/jacoco/jacoco/issues/1843) `@JvmMultifileClass`
 * ToDo `DeprecationLevel.HIDDEN` and `DeprecationLevel.ERROR`
 * Preview [`@IntroducedAt`](https://github.com/Kotlin/KEEP/discussions/431)
+* Preview companion blocks and extensions - [KT-84298](https://youtrack.jetbrains.com/issue/KT-84298)
 
 ### Groovy
 
