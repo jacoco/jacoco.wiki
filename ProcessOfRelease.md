@@ -35,7 +35,8 @@
 
 11. transfer from the OSSRH Staging API compatibility service to the Central Publisher Portal
 
-        curl -v -H "Authorization: Bearer BASE64" -X POST 'https://ossrh-staging-api.central.sonatype.com/manual/upload/defaultRepository/org.jacoco'
+        curl -v -H "Authorization: Bearer BASE64" 
+            \ -X POST 'https://ossrh-staging-api.central.sonatype.com/manual/upload/defaultRepository/org.jacoco'
 
     See
     * https://central.sonatype.org/publish/publish-portal-api/#authentication-authorization
