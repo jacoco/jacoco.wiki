@@ -34,7 +34,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * accessors - [implemented in 0.8.9](https://github.com/jacoco/jacoco/pull/1393)
 * :white_check_mark: [record patterns (Java 21 JEP 440)](https://openjdk.org/jeps/440)
   * [implemented in 0.8.11](https://github.com/jacoco/jacoco/pull/1473)
-  * ToDo improve for nested record patterns
+  * [ToDo improve](https://github.com/jacoco/jacoco/pull/2184) for nested record patterns
 * [ToDo](https://github.com/jacoco/jacoco/issues/1999) [unnamed patterns (Java 22 JEP 456)](https://openjdk.org/jeps/456)
 * [primitive types in patterns (Java 27 preview feature)](https://openjdk.org/jeps/455) - [WiP in 0.8.15](https://github.com/jacoco/jacoco/pull/2005)
 
