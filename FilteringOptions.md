@@ -29,7 +29,7 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: empty constructor without parameters in `enum`s - [implemented in 0.8.1](https://github.com/jacoco/jacoco/pull/649)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
 * :white_check_mark: [exhaustive switch-expression](https://github.com/jacoco/jacoco/issues/771) - [implemented in 0.8.11](https://github.com/jacoco/jacoco/pull/1472)
-* :white_check_mark: [records](https://openjdk.java.net/jeps/395)
+* :white_check_mark: [records (Java 16 JEP 395)](https://openjdk.java.net/jeps/395)
   * `toString`, `hashCode` and `equals` - [implemented in 0.8.6](https://github.com/jacoco/jacoco/issues/990)
   * accessors - [implemented in 0.8.9](https://github.com/jacoco/jacoco/pull/1393)
 * :white_check_mark: [record patterns (Java 21 JEP 440)](https://openjdk.org/jeps/440)
