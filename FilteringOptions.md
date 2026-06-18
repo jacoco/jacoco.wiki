@@ -28,7 +28,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [WiP update](https://github.com/jacoco/jacoco/issues/2011) because of bug in javac version from 24 to 26, which is fixed by [JDK-8372635](https://bugs.openjdk.org/browse/JDK-8372635)
 * :white_check_mark: empty constructor without parameters in `enum`s - [implemented in 0.8.1](https://github.com/jacoco/jacoco/pull/649)
 * [JAVAC.NOT](filtering-JAVAC.NOT) - branches created by the logical complement operator (`!`) on boolean values
-* :white_check_mark: [exhaustive switch-expression](https://github.com/jacoco/jacoco/issues/771) - [implemented in 0.8.11](https://github.com/jacoco/jacoco/pull/1472)
+* :white_check_mark: [exhaustive switch-expression (Java 14 JEP 361)](https://github.com/jacoco/jacoco/issues/771) - [implemented in 0.8.11](https://github.com/jacoco/jacoco/pull/1472)
 * :white_check_mark: [records (Java 16 JEP 395)](https://openjdk.java.net/jeps/395)
   * `toString`, `hashCode` and `equals` - [implemented in 0.8.6](https://github.com/jacoco/jacoco/issues/990)
   * accessors - [implemented in 0.8.9](https://github.com/jacoco/jacoco/pull/1393)
