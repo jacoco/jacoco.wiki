@@ -32,7 +32,9 @@ For technical reasons compilers sometime create additional byte code, that seems
 * :white_check_mark: [records](https://openjdk.java.net/jeps/395)
   * `toString`, `hashCode` and `equals` - [implemented in 0.8.6](https://github.com/jacoco/jacoco/issues/990)
   * accessors - [implemented in 0.8.9](https://github.com/jacoco/jacoco/pull/1393)
-* :white_check_mark: [record patterns](https://openjdk.org/jeps/440) - [implemented in 0.8.11](https://github.com/jacoco/jacoco/pull/1473)
+* :white_check_mark: [record patterns (JEP 440)](https://openjdk.org/jeps/440)
+  * [implemented in 0.8.11](https://github.com/jacoco/jacoco/pull/1473)
+  * ToDo improve for nested record patterns
 * [ToDo](https://github.com/jacoco/jacoco/issues/1999) [unnamed patterns](https://openjdk.org/jeps/456)
 * [primitive types in patterns](https://openjdk.org/jeps/455) - [WiP in 0.8.15](https://github.com/jacoco/jacoco/pull/2005)
 
