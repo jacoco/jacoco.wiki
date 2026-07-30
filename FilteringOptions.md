@@ -55,6 +55,7 @@ For technical reasons compilers sometime create additional byte code, that seems
     * [implemented in 0.8.2](https://github.com/jacoco/jacoco/pull/729)
     * [improved in 0.8.13](https://github.com/jacoco/jacoco/pull/1774) for nullable
     * fixed for statements in Kotlin compiler 2.0.0
+    * [ToDo](https://github.com/jacoco/jacoco/issues/2216) for Kotlin 2.5.0 because of change in compiler
   * that list all cases of `Boolean`
     * [WiP](https://github.com/jacoco/jacoco/pull/1756)
   * with `String`
