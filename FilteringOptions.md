@@ -102,6 +102,7 @@ For technical reasons compilers sometime create additional byte code, that seems
   * [updated in 0.8.6](https://github.com/jacoco/jacoco/pull/1016) for Kotlin 1.3.60 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/cc06798e2c64f573192ee2300b074fbcf046254c)
   * [updated in 0.8.7](https://github.com/jacoco/jacoco/pull/1174) for Kotlin 1.5.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/85b9b5b85f204a141dda7974ccb9e897a8a3e3d2)
   * [improved in 0.8.14](https://github.com/jacoco/jacoco/pull/1871) for suspension points that return inline value class
+  * ToDo for Kotlin 2.5.0 because of [change in compiler](https://github.com/JetBrains/kotlin/commit/a1c688e81e04bb7afa4722b3b1546b9e4bfee831)
   * [WiP](https://github.com/jacoco/jacoco/pull/1758) for `inline` functions
   * [WiP](https://github.com/jacoco/jacoco/pull/1875) tail call optimization
 * :white_check_mark: inlined invocations of `suspendCoroutineUninterceptedOrReturn` intrinsic - [implemented in 0.8.14](https://github.com/jacoco/jacoco/pull/1929)
